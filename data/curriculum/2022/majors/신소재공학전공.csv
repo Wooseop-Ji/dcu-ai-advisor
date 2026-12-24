@@ -1,0 +1,36 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,112647,공학길라잡이(신소재화학)I,Introduction to Engineering (Advanced Materials and Chemical)Ⅰ,2.0,2,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공필수,107693,일반화학실험Ⅰ,general chemistry laboratory Ⅰ,1.0,2,,school
+1,1,전공필수,111033,일반물리실험Ⅰ,General Physics Laboratory Ⅰ,1.0,2,,school
+1,2,전공필수,107697,일반화학실험Ⅱ,general chemistry laboratory Ⅱ,1.0,2,,school
+1,2,전공필수,111034,일반물리실험Ⅱ,General Physics Laboratory Ⅱ,1.0,2,,school
+1,2,전공필수,112648,공학길라잡이(신소재화학)Ⅱ,Introduction to Engineering (Advanced Materials and Chemical)Ⅱ,2.0,2,,school
+2,1,전공필수,112655,신소재공학실험I,Materials Science and Engineering Laboratory I,1.0,2,,major
+2,1,전공선택,110800,결정구조론,Crystal Structure of Solids,3.0,3,,major
+2,1,전공선택,110994,에너지환경공학I,Energy and Environmental Engineering I,3.0,3,,major
+2,1,전공선택,111054,재료과학I,Fundamentals of Materials Science I,3.0,3,,major
+2,1,전공선택,112661,현대재료물리I,Fundamental Materials Science I,3.0,3,,major
+2,2,전공필수,112656,신소재공학실험II,Materials Science and Engineering Laboratory II,1.0,2,,major
+2,2,전공선택,110995,에너지환경공학II,Energy and Environmental Engineering II,3.0,3,,major
+2,2,전공선택,111055,재료과학II,Fundamentals of Materials Science II,3.0,3,,major
+2,2,전공선택,111057,재료열역학,Thermodynamics of Materials,3.0,3,,major
+2,2,전공선택,112662,현대재료물리II,Modern Material Physics II,3.0,3,,major
+3,1,전공선택,109252,재료분석및평가,Materials Analysis and Evaluation,2.0,2,,major
+3,1,전공선택,110899,금속소재,Metallic Materials,3.0,3,,major
+3,1,전공선택,111056,재료상변태,Phase Transformations in Materials,3.0,3,,major
+3,1,전공선택,112649,고체반도체공학I,Solid State Semiconductor Engineering I,3.0,3,,major
+3,1,전공선택,112653,신소재공정실험I,Materials Processing Laboratory I,1.0,2,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,107993,나노재료공학,Nanomaterials engineering,2.0,2,,major
+3,2,전공선택,111025,이차전지및연료전지,Secondary Cell and Fuel Cell,3.0,3,,major
+3,2,전공선택,112650,고체반도체공학II,Solid State Semiconductor Engineering II,3.0,3,,major
+3,2,전공선택,112652,세라믹공학,Ceramic Engineering,3.0,3,,major
+3,2,전공선택,112654,신소재공정실험II,Materials Processing Laboratory II,1.0,2,,major
+4,1,전공선택,111066,전자소재및실습(캡스톤디자인),Electronic Materials and Lab(Capstone Design),3.0,4,,major
+4,1,전공선택,112659,전자세라믹스,Electroceramics,2.0,2,,major
+4,1,전공선택,112660,태양전지소재및실습(캡스톤디자인),Solar Cell Materials and Laboratory(Capstone Design),3.0,4,,major
+4,2,전공선택,112651,디스플레이소재및실습(캡스톤디자인),Display Materials and Laboratory(Capstone Design),3.0,4,,major
+4,2,전공선택,112657,자동차소재및실습(캡스톤디자인),Automobile Materials and Laboratory(Capstone Design),3.0,4,,major

@@ -1,0 +1,63 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105580,컴퓨터그래픽스1(컴퓨터그래픽),Computer Graphics 1,2.0,4,,major
+1,1,전공선택,110480,기초디지털표현,Basic Digital Expression,2.0,4,,major
+1,1,전공선택,110482,디지털타입페이스,Digital Typeface,2.0,4,,major
+1,1,전공선택,110484,디자인발상과리서치,Design Ideation and Research,2.0,4,,major
+1,2,전공선택,105584,컴퓨터그래픽스2,Computer Graphics 2,2.0,4,,major
+1,2,전공선택,110481,디지털조형,Digital form,2.0,4,,major
+1,2,전공선택,110483,스토리텔링과디자인,Storytelling and Design,2.0,4,,major
+1,2,전공선택,110485,타입페이스와뉴미디어,Typeface and New Media,2.0,4,,major
+2,1,전공선택,105591,인포메이션그래픽스,Information Graphics,2.0,4,,major
+2,1,전공선택,107776,디지털사진,Digital Photography,2.0,4,,major
+2,1,전공선택,108905,디지털애니메이션,Digital Animation,2.0,4,,major
+2,1,전공선택,108906,웹디자인,Web Design,2.0,4,,major
+2,1,전공선택,108912,3D컴퓨터그래픽스1(3D Computer Graphics 1),,2.0,4,,major
+2,2,전공선택,105599,디지털디자인1,Digital Design 1,2.0,4,,major
+2,2,전공선택,105602,디지털콘텐츠디자인1,Digital Contents Design 1,2.0,4,,major
+2,2,전공선택,108902,디지털비디오,Digital Video,2.0,4,,major
+2,2,전공선택,108913,3D컴퓨터그래픽스2(3D Computer Graphics 2),,2.0,4,,major
+2,2,전공선택,108915,엔터테인먼트디자인1,Entertainment Design1,2.0,4,,major
+3,1,전공선택,105612,사용자경험디자인,User Experience Design,2.0,4,,major
+3,1,전공선택,111460,디지털디자인리터러시,DigitalDesginliteracy,2.0,4,,major
+3,1,전공선택,111466,엔터테인먼트디자인2(캡스톤디자인),Entertainment Design2 (Capstone Design),2.0,4,,major
+3,1,전공선택,114558,게임디자인3,Game Design 3,2.0,4,,major
+3,1,전공선택,114561,브랜드경험디자인,Brand Experience Design,2.0,4,,major
+3,1,전공선택,114905,3D컴퓨터그래픽스3(3D Computer Graphics 3),,2.0,4,,major
+3,2,전공선택,110487,브랜딩과뉴미디어(캡스톤디자인),Branding and New Media(Capstone Design),2.0,4,,major
+3,2,전공선택,110488,고급디지털표현,Advanced Digital Expression,2.0,4,,major
+3,2,전공선택,111467,인터랙션디자인(캡스톤디자인),Interaction Design (Capston design),2.0,4,,major
+3,2,전공선택,114559,뉴미디어워크숍,Workshop for New Media Design,2.0,4,,major
+3,2,전공선택,114560,디지털콘텐츠디자인,Digital Contents Design,2.0,4,,major
+4,1,전공선택,108903,인포메이션디자인스튜디오1,Information Design Studio1,2.0,4,,major
+4,1,전공선택,108917,프로모션디자인,Promotion Design,2.0,4,,major
+4,1,전공선택,111461,디지털콘텐츠디자인스튜디오1(캡스톤디자인),Digital Contents Design Studio 1(Capstone Design),2.0,4,,major
+4,1,전공선택,111468,창의융합디자인1(캡스톤디자인),Creative Design1 (Capstone Design),2.0,4,,major
+4,2,전공선택,108904,인포메이션디자인스튜디오2,Information Design Studio2,2.0,4,,major
+4,2,전공선택,111465,디지털콘텐츠디자인스튜디오2(캡스톤디자인),Digital Contents Design Studio 2 (Capstone Design),2.0,4,,major
+4,2,전공선택,111469,창의융합디자인2(캡스톤디자인),Creative Design2 (Capstone Design),2.0,4,,major
+1,0,크로스리스팅,114279,한류와콘텐츠산업,Content Industry and Korean Wave,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114281,패키지디자인,Package Design,3.0,4,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114282,문화상품디자인,Cultural Product Design,3.0,4,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114283,미디어커뮤니케이션의기초,Introduction to Media and Communication Theory,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114285,레거시미디어와뉴미디어,Legacy Media and New Media,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114287,디자인문화콘텐츠,Design and Cultural Contents,3.0,4,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114305,한국문화1,Korean Culture1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114306,기초한국어,Basic Korean,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114291,컴퓨터그래픽스1,Computer Graphics1,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114575,한국의사회문화,Korean Society and Culture,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,112445,공간문화콘텐츠론입문,Introduction to spatial cultural contents,2.0,2,크로스리스팅(글로벌문화콘텐츠학과),major
+2,2,크로스리스팅,112472,문화콘텐츠와마케팅,Cultural Content Marketing,2.0,2,크로스리스팅(글로벌문화콘텐츠학과),major
+2,2,크로스리스팅,114293,대중문화연구,Cultural Studies,3.0,3,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114295,온라인저널리즘,Online Journalism,3.0,3,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114296,컴퓨터그래픽스2,Computer Graphics2,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114297,시각디자인아이디어,Visual Communication Design Idea,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114401,AI와콘텐츠,AI and Contents,2.0,2,크로스리스팅(글로벌문화콘텐츠학과),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major
+3,2,크로스리스팅,113240,영상문화의이해,Understanding of screen & culture,2.0,2,크로스리스팅(글로벌문화콘텐츠학과),major

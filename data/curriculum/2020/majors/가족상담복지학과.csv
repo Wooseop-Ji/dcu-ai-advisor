@@ -1,0 +1,38 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,102036,건강가정론,Strong Family,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,414211,사회복지개론,Introduction to Social Welfare,3.0,3,,major
+1,2,전공선택,102790,가족학,Family Studies,3.0,3,,major
+1,2,전공선택,110627,청소년복지론,Youth Welfare,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,108716,발달심리,Developmental Psychology,3.0,3,,major
+2,1,전공선택,114222,인간행동과사회환경,Human Behavior and Social Environment,3.0,3,,major
+2,1,전공선택,414321,지역사회복지론,Community Welfare,3.0,3,,major
+2,2,전공선택,030103,정신건강론,Mental Health,3.0,3,,major
+2,2,전공선택,106308,상담이론,Counseling Theory,3.0,3,,major
+2,2,전공선택,108713,노인복지론,Gerontology,3.0,3,,major
+2,2,전공선택,273423,부모교육,Parent Education,3.0,3,,major
+3,1,전공선택,102034,건강가정현장실습,Practicum in Strong Family,3.0,6,[현장] [DCU마스터],major
+3,1,전공선택,106304,가족상담,Family Counseling,3.0,3,,major
+3,1,전공선택,414312,사회복지실천론,Theories of Social Work Practice,3.0,3,,major
+3,1,전공선택,414314,가족복지론,Social Work with Families,3.0,3,,major
+3,1,전공선택,414421,사회복지행정론,Social Welfare Administration,3.0,3,,major
+3,1,교직,103860,가정교과교육론,Theory of Teaching Home Economics,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,102789,가족생활교육및실습,Family Life Education and Practice,3.0,4,,major
+3,2,전공선택,108717,심리측정및평가,Psychological,3.0,3,,major
+3,2,전공선택,110631,청소년이해론(캡스톤디자인),Adolescent comprehension(Capstone Desing),3.0,3,,major
+3,2,전공선택,414311,사회복지조사론,Research Methods in Social Welfare,3.0,3,,major
+3,2,교직,105165,가정교과교재및연구법,Instruction and Research of Subject Matter in Redagogy,3.0,3,,major
+3,2,교직,105196,가정교과논리및논술,Home Economics Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공선택,111397,집단상담(캡스톤디자인),group counseling(capstone design),3.0,3,,major
+4,1,전공선택,112345,가족과젠더,family and gender,3.0,3,,major
+4,1,전공선택,154272,학습이론,Hteories of Learning,3.0,3,,major
+4,2,전공선택,111396,가족자원관리,Family Resource Management,3.0,3,,major
+4,2,전공선택,112991,가족과문화,Family and Culture,3.0,3,,major
+2,1,크로스리스팅,414311,사회복지조사론,Research Methods in Social Welfare,3.0,3,크로스리스팅(사회복지학과),major
+3,1,크로스리스팅,414322,사회복지실천기술론,Skills and Techniques for Social Work Practice,3.0,3,크로스리스팅(사회복지학과),major
+3,1,크로스리스팅,414411,사회복지정책론,Social Welfare Policy,3.0,3,크로스리스팅(사회복지학과),major
+3,2,크로스리스팅,414422,사회복지현장실습,Social Work Practicum,3.0,3,크로스리스팅(사회복지학과),major
+4,1,크로스리스팅,112389,사회복지현장실습Ⅰ,Social Work Practicum Ⅰ,3.0,4,크로스리스팅(사회복지학과),major

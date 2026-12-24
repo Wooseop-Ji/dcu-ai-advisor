@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f3fbf">
+<title>수강계획 도우미</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="icon" href="/static/icon-192.png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="수강도우미">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#home">수강계획 도우미</a>
+    <div class="pick">
+      <select id="year" aria-label="학번(입학년도)"></select>
+      <select id="dept" aria-label="학과(전공) — 고른 학번 교육과정에 있는 학과만"></select>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="화면">
+    <a href="#home" data-v="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>홈</span></a>
+    <a href="#taken" data-v="taken"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/><path d="M17 17l2 2 4-4"/></svg><span>이수 입력</span></a>
+    <a href="#grad" data-v="grad"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><span>졸업요건</span></a>
+    <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>학기 플랜</span></a>
+    <a href="#courses" data-v="courses"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>과목 찾기</span></a>
+    <a href="#chat" data-v="chat"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg><span>AI 상담</span></a>
+  </nav>
+</header>
+
+<main>
+  <p id="offline" class="offline" hidden>오프라인이에요. 마지막으로 계산한 결과를 보여 주고 있어요. 연결되면 다시 계산합니다.</p>
+  <section id="v-home" class="view"></section>
+  <section id="v-taken" class="view"></section>
+  <section id="v-grad" class="view"></section>
+  <section id="v-plan" class="view"></section>
+  <section id="v-courses" class="view"></section>
+  <section id="v-chat" class="view"></section>
+  <p id="loading" class="loading">교육과정 자료를 불러오는 중…</p>
+</main>
+
+<footer class="foot">
+  학교 공식 서비스가 아닙니다. 교육과정편람(2020~2026)을 바탕으로 계산한 참고용 결과이며,
+  최종 졸업 판정은 DCU e-Advisor와 학과 사무실에서 확인하세요.
+  이수내역은 이 브라우저에만 저장되고 서버에 남지 않습니다.
+  AI 상담은 동의한 경우에만 질문과 필요한 판정 결과를 Google Gemini로 보냅니다.
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="welcome" aria-labelledby="welcome-h"></dialog>
+<dialog id="sheet" aria-labelledby="sheet-h"><h3 id="sheet-h"></h3><p id="sheet-p"></p>
+  <form method="dialog"><button class="btn primary">알겠어요</button></form></dialog>
+<script src="/static/transcript.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공필수,152110,유기화학,Organic Chemistry,3.0,3,,major
+1,2,전공선택,107047,영양학( Nutrition ),,3.0,3,,major
+2,1,전공필수,152223,생화학1,Biochemistry 1,3.0,3,,major
+2,1,전공선택,104502,식품학,Food Science,2.0,2,,major
+2,1,전공선택,106175,식품미생물학및실험,Food Microbiology and Laboratory,3.0,4,,major
+2,1,전공선택,152222,고급영양학,Advanced Nutrition,2.0,2,,major
+2,1,전공선택,152225,생리학1,Human Physiology 1,3.0,3,,major
+2,1,전공선택,152230,영양학실험,Nutrition Laboratory,1.0,2,,major
+2,2,전공필수,452313,생화학2,Biochemistry 2,2.0,2,,major
+2,2,전공선택,107043,조리원리및실습,Principles of Food Preparation or Laboratory,3.0,4,,major
+2,2,전공선택,107046,식품위생법규,Food Hygienics Regulations,1.0,1,,major
+2,2,전공선택,152421,식품위생학,Food Hygienics,3.0,3,,major
+2,2,전공선택,452216,식품재료학,Food Material,2.0,2,,major
+2,2,전공선택,452221,생리학2,Human Physiology 2,2.0,2,,major
+3,1,전공선택,103530,임상영양학,Clinical Nutrition,3.0,3,,major
+3,1,전공선택,107045,식생활관리학,Meal Management,2.0,3,,major
+3,1,전공선택,107496,생애주기영양학,Nutrition Through the Life Cycle,2.0,2,,major
+3,1,전공선택,152321,식품화학,Food Chemistry,3.0,3,,major
+3,1,전공선택,152413,공중보건학,Public Health,2.0,2,,major
+3,2,전공선택,104179,발효학,Fermentation Chemistry,2.0,2,,major
+3,2,전공선택,104497,지역사회영양학,Community Nutrition,2.0,2,,major
+3,2,전공선택,110609,식사요법및실습,Diet Therapy and Practice,3.0,4,,major
+3,2,전공선택,452516,식품분석학및실험,Food Analysis and Laboratory,3.0,4,,major
+3,2,전공선택,452518,급식경영학,Food Service Management,3.0,3,,major
+4,1,전공선택,102801,영양교육및상담실습,Laboratory in Nutritional Education and Counseling,3.0,4,,major
+4,1,전공선택,107042,식품가공학및실험,Food Processing or Laboratory,3.0,4,,major
+4,1,전공선택,110610,단체급식관리및실습,Meal Planning for Institution Control and Practice,3.0,4,,major
+4,2,전공선택,104178,영양사현장실습,Dietetic Field Study,2.0,4,[DCU마스터],major
+4,2,전공선택,104500,영양판정및실습,Nutritoonal Assessment and Practice,2.0,3,,major
+4,2,전공선택,114402,식품개발및품질관리(캡스톤디자인),Food Development and Quality Control,1.0,1,,major

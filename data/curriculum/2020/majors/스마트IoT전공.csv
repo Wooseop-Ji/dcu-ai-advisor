@@ -1,0 +1,41 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+2,1,전공필수,110571,자바프로그래밍,Java Programming,2.0,4,,major
+2,1,전공필수,111540,선형대수,Linear Algebra,2.0,2,,major
+2,1,전공필수,111542,소프트웨어영어커뮤니케이션,Software English Communication,1.0,2,,major
+2,1,전공선택,111538,리눅스,Linux,2.0,4,,major
+2,1,전공선택,111551,HCI이론및실무,Theoretical and Practical Approach for HCI,2.0,3,,major
+2,1,전공선택,111553,IoT논리설계,IoT Logic Design,2.0,3,,major
+2,1,전공선택,128323,자료구조,Data Structures,3.0,4,,major
+2,2,전공선택,104572,컴퓨터보안,Computer Security,2.0,2,,major
+2,2,전공선택,109088,웹/XML프로그래밍,Web/XML Programing,2.0,4,,major
+2,2,전공선택,111546,시스템프로그래밍,System Programming,2.0,3,,major
+2,2,전공선택,111558,IoT프로그래밍실습,IoT Programming Practice,2.0,4,,major
+2,2,전공선택,347321,컴퓨터구조,Computer Architecture,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공필수,111543,소프트웨어와기업가정신,Software and Entrepreneurship,1.0,2,,major
+3,1,전공선택,102604,데이터베이스,Database,3.0,4,,major
+3,1,전공선택,104135,알고리즘,Algorithms,3.0,4,,major
+3,1,전공선택,109089,컴퓨터네트워크,Computer Networks,2.0,3,,major
+3,1,전공선택,110628,IoT모바일융합앱프로그래밍,App Programming for IoT Mobile Convergence,3.0,4,,major
+3,1,전공선택,111554,IoT데이터마이닝,IoT Data Mining,2.0,3,,major
+3,1,전공선택,111556,IoT무선통신,IoT Wireless Communication,3.0,3,,major
+3,2,전공필수,111544,소프트웨어창의설계1(캡스톤디자인),Software Creative Design 1 (Capstone Design),1.0,2,[DCU마스터],major
+3,2,전공필수,111549,창업인턴프로젝트,Startup and Intern Project,1.0,2,,major
+3,2,전공선택,106388,운영체제,Operating System,3.0,4,,major
+3,2,전공선택,106866,소프트웨어공학(캡스톤디자인),Software Engineering(Capstone Design),3.0,4,,major
+3,2,전공선택,111552,IoT네트워크와프로토콜,IoT Network and Protocols,2.0,3,,major
+3,2,전공선택,111555,IoT데이터베이스응용,IoT Database Application,2.0,4,,major
+3,2,전공선택,111559,IoT플랫폼,IoT Platform,2.0,3,,major
+4,1,전공필수,111541,소프트웨어기술창업및지적재산권의이해,Understanding of Software Technology Startup and Intellectual Property,1.0,2,,major
+4,1,전공필수,111545,소프트웨어창의설계2(캡스톤디자인),Software Creative Design 2 (Capstone Design),1.0,2,[DCU마스터],major
+4,1,전공선택,111557,IoT와빅데이터,IoT and Big Data,2.0,3,,major
+4,1,전공선택,111560,분산병렬시스템,Distributed Parallel System,2.0,3,,major
+4,1,전공선택,111562,오토모티브임베디드시스템,Automotive Embedded System,3.0,3,,major
+4,2,전공선택,111537,딥러닝프로그래밍,Deep Learning Programming,2.0,4,,major
+4,2,전공선택,111539,블랜디드매시업프로젝트(캡스톤디자인),Blended Mesh-up Project (Capstone Design),2.0,4,,major
+4,2,전공선택,111561,오토모티브AI프로그래밍,Automotive AI Programming,2.0,3,,major
+4,1,크로스리스팅,110575,데이터마이닝실무,Data Mining Practice,2.0,3,크로스리스팅(인공지능·빅데이터공학과),major
+4,1,크로스리스팅,111550,컴퓨터비전기반오토모티브SW,Computer Vision-based Automotive Software,2.0,3,크로스리스팅(컴퓨터공학전공),major
+4,2,크로스리스팅,109852,소셜빅데이터분석,Social Big Data Analysis,2.0,3,크로스리스팅(인공지능·빅데이터공학과),major
+4,2,크로스리스팅,110580,빅데이터시각화,Big Data Visualization,3.0,4,크로스리스팅(인공지능·빅데이터공학과),major
+4,2,크로스리스팅,113492,게임인공지능,Game Artificial Intelligence,3.0,4,크로스리스팅(소프트웨어융합학과),major

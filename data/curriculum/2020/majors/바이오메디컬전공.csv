@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,111292,생명과학1( Biological Sciences 1),,3.0,3,,major
+1,1,전공선택,111294,생명과학실험,Experiment in Biological Sciences,1.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,111288,바이오메디컬용어,Biomedical Terminology,2.0,2,,major
+1,2,전공선택,111293,생명과학2( Biological Sciences 2),,3.0,3,,major
+2,1,전공선택,102735,미생물학및실험,Microbiology and Laboratory,3.0,4,,major
+2,1,전공선택,107549,분자의과학,Molecular Medicine,3.0,3,,major
+2,1,전공선택,108780,생활유전학,Life Genetics,2.0,2,,major
+2,1,전공선택,111298,의학바이러스와백신,Medical Virilogy and Vaccinology,2.0,2,,major
+2,1,전공선택,276267,생화학,Biochemistry,3.0,3,,major
+2,2,전공선택,104442,생리활성물질학,Bioactive Materials,3.0,3,,major
+2,2,전공선택,111295,생명산업및실습,Life and Industry,3.0,4,,major
+2,2,전공선택,111296,유전공학실험,Genetic Engineering and Laboratory,1.0,2,,major
+2,2,전공선택,137258,유전공학,Genetic Engineering,2.0,2,,major
+2,2,전공선택,276235,세포생물학,Cell Biology,3.0,3,,major
+3,1,전공선택,107557,분자세포생물학,molecular cell biology,3.0,3,,major
+3,1,전공선택,111287,바이오메디컬실험,Experiment in Biomedical Sciences,2.0,4,,major
+3,1,전공선택,111290,바이오의약품생산(캡스톤디자인),Development of a Novel Biopharmaceutical (Capstone Design),2.0,3,,major
+3,1,전공선택,276460,면역학,Immunology,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,105418,인체생리학,Human Physiology,3.0,3,,major
+3,2,전공선택,106820,바이오메디(캡스톤디자인),Bio-Medi(Capstone Design),2.0,3,,major
+3,2,전공선택,108042,병원미생물학,Pathogenic Microbiology,3.0,3,,major
+3,2,전공선택,109050,현장실습,Practice by Internship,3.0,5,[현장],major
+3,2,전공선택,111297,유전자재조합및응용,Recombinant DNA Technology and Application,2.0,2,,major
+4,1,전공선택,101793,생명공학,Biotechnology,2.0,2,,major
+4,1,전공선택,111289,바이오메디컬토픽,Biomedical Topic,3.0,3,,major
+4,1,전공선택,111300,호르몬학및실험,Endocrinology and Laboratory,3.0,4,,major
+4,2,전공선택,111286,바이오메디컬세미나,Biomedical Seminar,2.0,2,,major
+4,2,전공선택,111291,분자진단및법의학,Molecular Diagnostics and Forensic Science,2.0,2,,major
+4,2,전공선택,111299,종양생물학,Cancer Biology,3.0,3,,major

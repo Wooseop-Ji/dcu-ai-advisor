@@ -1,0 +1,45 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105723,컴퓨터디자인1,Computer Design1,2.0,4,,major
+1,1,전공선택,105724,디자인드로잉,Design Drawing,2.0,4,,major
+1,1,전공선택,110919,디자인마인드스튜디오,Design Mind Studio,2.0,4,,major
+1,2,전공필수,193358,색채학,Theory of Color,3.0,3,,major
+1,2,전공선택,105727,컴퓨터디자인2,Computer Design2,2.0,4,,major
+1,2,전공선택,106112,기초디자인,Basic Design,2.0,4,,major
+1,2,전공선택,110972,시각디자인아이디어,Visual Communication Design Idea,2.0,4,,major
+2,1,전공선택,103162,시각디자인,Visual Design,2.0,4,,major
+2,1,전공선택,103163,모션그래픽스,Motion Graphics,2.0,4,,major
+2,1,전공선택,104896,타이포그라피1,Typographic Design 1,2.0,4,,major
+2,1,전공선택,105729,디지털사진1,Digital Photography1,2.0,4,,major
+2,1,전공선택,105730,아이디어발상과표현,Idea Thinking and Expression,2.0,4,,major
+2,1,전공선택,108189,컴퓨터그래픽,Computer graphic,2.0,4,,major
+2,2,전공선택,104898,패키지디자인1,Package Design 1,2.0,4,,major
+2,2,전공선택,104899,타이포그라피2,Typographic Design 2,2.0,4,,major
+2,2,전공선택,105732,디지털사진2,Digital Photography2,2.0,4,,major
+2,2,전공선택,105735,디지털3D이미지,Digital 3D image,2.0,4,,major
+2,2,전공선택,110906,기초편집디자인,Basic Editorial Design,2.0,4,,major
+3,1,전공선택,103171,디지털영상편집,Digital Video Editing,2.0,4,,major
+3,1,전공선택,104904,에디토리얼디자인1,Editorial Design 1,2.0,4,,major
+3,1,전공선택,106113,웹디자인,Web Design,2.0,4,,major
+3,1,전공선택,110475,패키지디자인2(캡스톤디자인),Package Design2(Capstone Design),2.0,4,,major
+3,1,전공선택,110476,광고디자인1(캡스톤디자인),Advertisement Design1(Capstone Design),2.0,4,,major
+3,1,교직,103908,디자인·공예교과교육론,Design & Craft Teaching Theory,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,104907,에디토리얼디자인2,Editorial Design 2,2.0,4,,major
+3,2,전공선택,107730,문화상품디자인,Culture Product Design,2.0,4,,major
+3,2,전공선택,109647,기초아이덴티티디자인,Basic Identity Design,2.0,4,,major
+3,2,전공선택,110477,광고디자인2(캡스톤디자인),Advertisement Design2(Capstone Design),2.0,4,,major
+3,2,전공선택,111447,UXD프로젝트(캡스톤디자인),UXD Project(Capstone Design),2.0,4,,major
+3,2,교직,105183,디자인·공예교과교재및연구법,Studies in Design & Craft Teaching Materials & Methodology,3.0,3,,major
+3,2,교직,105215,디자인·공예교과논리및논술,Design & Craft Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공선택,106114,디자인스튜디오1,Design Studio 1,2.0,4,[DCU마스터],major
+4,1,전공선택,108193,아이덴티티디자인1(캡스톤디자인),Identity design 1(Capstone design),2.0,4,,major
+4,1,전공선택,110999,영상제작실습1,Practice on Film Making,2.0,4,,major
+4,1,전공선택,111123,포트폴리오와프리젠테이션,Portfolio and presentation(Capston design),2.0,4,,major
+4,2,전공선택,106115,디자인스튜디오2,Design Studio 2,2.0,4,[DCU마스터],major
+4,2,전공선택,108194,아이덴티티디자인2(캡스톤디자인),Identity design 2(Capstone design),2.0,4,,major
+4,2,전공선택,111000,영상제작실습2,Practice on Film Making2,2.0,4,,major
+1,1,크로스리스팅,105636,기초조형,Basic Design,2.0,4,크로스리스팅(금속·주얼리디자인과),major
+3,2,크로스리스팅,107949,비교문화론,Cross- Cultural Study,3.0,3,크로스리스팅(관광경영학과),major

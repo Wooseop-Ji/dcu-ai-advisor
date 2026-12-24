@@ -1,0 +1,31 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107300,호텔레스토랑경영,Hotel Restaurant Management,3.0,4,[실무심화모듈A],major
+1,1,전공선택,112095,호텔경영의이해,Hotel management understanding,3.0,3,[기초모듈],major
+1,2,전공선택,106270,호텔비즈니스영어,Engilish for Hotel Business,3.0,3,[기초모듈],major
+1,2,전공선택,107301,호텔객실서비스,Management of Hotel Room Division,3.0,4,[실무심화모듈A],major
+1,2,전공선택,112097,호텔상품기획,Hotel Product Planning,3.0,3,[실무심화모듈B],major
+2,1,전공선택,103644,호텔서비스마케팅,Hospitality Service Marketing,3.0,3,,major
+2,1,전공선택,112087,고객만족경영,Customer Satisfaction Management,3.0,3,,major
+2,1,전공선택,112091,서비스접점인간관계론,Service Interface Human Relationship Theory,3.0,3,,major
+2,1,전공선택,112106,호텔프런트오피스실무,Hotel front office practice,3.0,4,,major
+2,2,전공선택,103656,호텔인적자원관리,Human Resource Management in Hospitality,3.0,3,,major
+2,2,전공선택,104732,컨벤션산업론,Convention Industry Management,3.0,3,,major
+2,2,전공선택,112098,호텔소비자행동,Hotel Customer Behavior,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,108975,호텔융합비즈니스,Hotel Collaboration Business,3.0,3,,major
+3,1,전공선택,111268,호텔연회(캡스톤디자인)(( Hotel Banquet(Capstone Design) )),,3.0,3,,major
+3,1,전공선택,112093,컨벤션기획론,Convention Planning Theory,3.0,3,,major
+3,1,전공선택,112107,호텔프로젝트,Hotel Project,3.0,3,,major
+3,2,전공선택,111140,호텔경영사례,Hotel Case Studies,3.0,4,[DCU마스터],major
+3,2,전공선택,112092,서비스접점커뮤니케이션,Service Interface Communication,3.0,3,,major
+3,2,전공선택,112105,호텔촉진관리,Hotel Promotion Management,3.0,3,,major
+4,1,전공선택,112088,글로벌체인호텔의이해,Understanding Global Chain Hotel,3.0,3,,major
+4,1,전공선택,112096,호텔사업개발,Hotel Business Development,3.0,3,,major
+4,1,전공선택,112103,호텔조직행동관리,Hotel Organizational Action Management,3.0,3,,major
+4,2,전공선택,112090,서비스운영관리,Service Operation Management,3.0,3,,major
+4,2,전공선택,112094,프랜차이즈운영관리(캡스톤디자인),Franchise Operation Management (Capstone Design),3.0,3,,major
+1,1,크로스리스팅,108967,외식산업의이해,Understanding of Food Service Industry,3.0,3,크로스리스팅(외식·조리학과),major
+1,1,크로스리스팅,438211,관광학원론,Principles of Tourism,3.0,3,크로스리스팅(관광경영학과),major

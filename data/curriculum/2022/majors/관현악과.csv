@@ -1,0 +1,65 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,383111,관현악전공실기1-1,Instrument Major 1-1,2.0,4,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,106588,연주법1-1,Performance 1-1,1.0,2,,major
+1,1,전공선택,111146,화성학1,Harmony 1,2.0,2,,major
+1,1,전공선택,183121,합주1-1,Orchestra 1-1,2.0,4,,major
+1,1,전공선택,183115,현악합주1-1,String Ensemble 1-1,2.0,4,현악,major
+1,1,전공선택,183116,관악합주1-1,Wind Ensemble 1-1,2.0,4,관악,major
+1,2,전공필수,104989,관현악전공실기1-2,Intrument Major 1-2,2.0,4,,major
+1,2,전공선택,106589,연주법1-2,Performance 1-2,1.0,2,,major
+1,2,전공선택,183122,합주1-2,Orchestra 1-2,2.0,4,,major
+1,2,전공선택,183156,현악합주1-2,String Ensemble 1-2,2.0,4,현악,major
+1,2,전공선택,183157,관악합주1-2,Wind Ensemble 1-2,2.0,4,관악,major
+2,1,전공필수,104979,관현악전공실기2-1,Instrument Major2-1,2.0,4,,major
+2,1,전공필수,106590,연주법2-1,Performance 2-1,1.0,2,,major
+2,1,전공선택,102566,시창청음,Sight-Singing and Ear-Training,2.0,2,,major
+2,1,전공선택,183223,합주2-1,Orchestra 2-1,2.0,4,,major
+2,1,전공선택,383211,현악합주2-1,String Ensemble 2-1,2.0,4,현악,major
+2,1,전공선택,383212,관악합주2-1,Wind Ensemble 2-1,2.0,4,관악,major
+2,2,전공필수,104980,관현악전공실기2-2,Instrument Major 2-2,2.0,4,,major
+2,2,전공필수,106591,연주법2-2,Performance 2-2,1.0,2,,major
+2,2,전공선택,110984,실내악(현ㆍ관),Chamber Music (Stringsㆍ Winds),2.0,4,,major
+2,2,전공선택,183224,합주2-2,Orchestra 2-2,2.0,4,,major
+2,2,전공선택,383258,현악합주2-2,String Ensemble 2-2,2.0,4,현악,major
+2,2,전공선택,383259,관악합주2-2,Wind Ensemble 2-2,2.0,4,관악,major
+3,1,전공필수,104981,관현악전공실기3-1,Instrument Major 3-1,2.0,4,,major
+3,1,전공필수,106592,연주법3-1,Performance 3-1,1.0,2,,major
+3,1,전공선택,183323,합주3-1,Orchestra 3-1,2.0,4,,major
+3,1,교직,103902,음악교과교육론,Theory of Curriculum,3.0,3,,major
+3,1,전공선택,104982,현오케스트라스터디1,Orchestra Study for String Instrument 1,1.0,2,현악,major
+3,1,전공선택,383364,현악합주3-1,String Ensemble 3-1,2.0,4,현악,major
+3,1,전공선택,104983,관오케스트라스터디1,Orchestra Study for Wind Instrument 2,1.0,2,관악,major
+3,1,전공선택,383365,관악합주3-1,Wind Ensemble 3-1,2.0,4,관악,major
+3,2,전공필수,104986,관현악전공실기3-2,Instrument Major 3-2,2.0,4,,major
+3,2,전공필수,106593,연주법3-2,Performance 3-2,1.0,2,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,183324,합주3-2,Orchestra 3-2,2.0,4,,major
+3,2,전공선택,384366,서양음악사2,History of Western Music 2,2.0,2,,major
+3,2,교직,105181,음악교과교재및연구법,Instruction Planning & Teaching Practice,3.0,3,,major
+3,2,교직,105212,음악교과논리및논술,Music Teaching Theory & Essay Writing,2.0,2,,major
+3,2,전공선택,104984,현오케스트라스터디2,Orchestra Study for String Instrument 2,1.0,2,현악,major
+3,2,전공선택,383366,현악합주3-2,String Ensemble 3-2,2.0,4,현악,major
+3,2,전공선택,104985,관오케스트라스터디2,Orchestra Study for String Instrument 2,1.0,2,관악,major
+3,2,전공선택,383367,관악합주3-2,Wind Ensemble 3-2,2.0,4,관악,major
+4,1,전공필수,104987,관현악전공실기4-1,Instrument Major 4-1,2.0,4,,major
+4,1,전공선택,108771,합창·합주지도법,Teaching Method of Chorus & Orchestra,2.0,2,,major
+4,1,전공선택,111105,클래식음악의대중화,The Practical Application of Classical Music,2.0,2,,major
+4,1,전공선택,183423,합주4-1,Orchestra 4-1,2.0,4,,major
+4,1,전공선택,383557,현악합주4-1,String Ensemble 4-1,2.0,4,현악,major
+4,1,전공선택,383558,관악합주4-1,Wind Ensemble 4-1,2.0,4,관악,major
+4,2,전공필수,104988,관현악전공실기4-2,Instrument Major 4-2,2.0,4,,major
+4,2,전공선택,102838,국악실기,Practice of Korean Classical Music,2.0,2,,major
+4,2,전공선택,108772,지휘법,Conducting,2.0,2,,major
+4,2,전공선택,110963,생활악기:이해와활용,Instrumental Method Class: How to Teach Amateur Musicians,2.0,2,,major
+4,2,전공선택,183428,합주4-2,Orchestra 4-2,2.0,4,,major
+4,2,전공선택,383559,현악합주4-2,String Ensemble 4-2,2.0,4,현악,major
+4,2,전공선택,383560,관악합주4-2,Wind Ensemble 4-2,2.0,4,관악,major
+2,2,크로스리스팅,110903,기악반주법,Instrumental Piano Accompaniment,2.0,2,크로스리스팅(피아노과),major
+3,1,크로스리스팅,185233,서양음악사,History of Western Music,2.0,2,크로스리스팅(피아노과),major
+3,2,크로스리스팅,104141,음악교수법,Teaching Method of Music,3.0,3,크로스리스팅(성악과),major
+4,1,크로스리스팅,102842,국악개론,Introduction to Traditional Korean Music,2.0,2,크로스리스팅(피아노과),major
+4,1,크로스리스팅,111443,음악융합현장실습(캡스톤디자인)Ⅱ,Music Convergence Field Exercise (Capstone design),2.0,3,크로스리스팅(피아노과),major
+4,2,크로스리스팅,104149,음악분석및형식론,Analysis of Music and Musical Form,2.0,2,크로스리스팅(피아노과),major

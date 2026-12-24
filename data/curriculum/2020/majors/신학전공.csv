@@ -1,0 +1,60 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공선택,106707,영성입문1,Spiritual Introduction1,2.0,2,,school
+1,1,전공선택,106708,구약성경입문,Introduction to the Old Testament,2.0,2,,school
+1,1,전공선택,168106,고대철학사,History of Ancient Philosophy,3.0,3,,school
+1,1,전공선택,111276,가톨릭교리( Catholic Doctrine),,2.0,2,,school
+1,2,전공선택,106709,영성입문2,Spiritual Introduction2,2.0,2,,school
+1,2,전공선택,106710,신약성경입문,Introduction to the New Testament,2.0,2,,school
+1,2,전공선택,107000,신학입문1,Introduction Theology 1,2.0,2,,school
+1,2,전공선택,168109,중세철학사,History of Mediaeval Philosophy,3.0,3,,school
+1,2,전공선택,111277,사제생활입문,Introduction to the Priesthood,2.0,2,,school
+2,1,전공선택,107001,신학입문2,Introduction Theology 2,2.0,2,,major
+2,1,전공선택,107002,신학영어1,English for Theology 1,2.0,2,,major
+2,1,전공선택,111278,성경연구방법론,Biblical Criticisms and their Applications,2.0,2,,major
+2,1,전공선택,168209,근대철학사,History of Modern Philosophy,3.0,3,,major
+2,1,전공선택,168211,공관사도1,The Synoptics Ⅰ,2.0,2,,major
+2,1,전공선택,168221,희랍어,Greek,2.0,2,,major
+2,1,전공선택,168503,논리학,Logic,2.0,2,,major
+2,2,전공선택,107003,신학영어2,English for Theology 2,2.0,2,,major
+2,2,전공선택,168110,인식론,Epistemology,3.0,3,,major
+2,2,전공선택,168117,한국교회사,History of the Church in Korea,2.0,2,,major
+2,2,전공선택,168212,공관사도2,The Synoptics Ⅱ,2.0,2,,major
+2,2,전공선택,168218,현대철학사,History of Contemporary Philosophy,3.0,3,,major
+2,2,전공선택,168233,모세오경,The Pentateuch,3.0,3,,major
+2,2,전공선택,168305,히브리어,Hebrew,2.0,2,,major
+3,1,전공선택,106714,전례신학,Theology of Liturgy,2.0,2,,major
+3,1,전공선택,107005,동양철학1,Eastern Philosophy 1,2.0,2,,major
+3,1,전공선택,111802,가톨릭사회교리,Catholic Social Doctrine,2.0,2,,major
+3,1,전공선택,168210,윤리철학,Ethics,3.0,3,,major
+3,1,전공선택,168301,그리스도론,Christology,3.0,3,,major
+3,1,전공선택,168302,고대교회사,History of Early Church,2.0,2,,major
+3,1,전공선택,168325,역사서,The Historical Books,2.0,2,,major
+3,1,전공선택,168502,바오로서간,St. Paul,3.0,3,,major
+3,1,교직,103815,종교교과교육론,Religious Theory of Curriculum,3.0,3,,major
+3,2,전공선택,106712,논문작성법,Research Paper,1.0,1,,major
+3,2,전공선택,106713,신.삼위일체론,Theology of the Trinity,3.0,3,,major
+3,2,전공선택,106743,예언서,The Prophets,3.0,3,,major
+3,2,전공선택,107007,동양철학2,Eastern Philosophy 2,2.0,2,,major
+3,2,전공선택,168304,중세교회사,History of Mediaeval Church,2.0,2,,major
+3,2,전공선택,168324,형이상학,Metaphysics,3.0,3,,major
+3,2,전공선택,168423,창조종말론,Creation and Eschatology,3.0,3,,major
+3,2,전공선택,169315,기초윤리신학,Fundamental Moral Theology,3.0,3,,major
+3,2,교직,104545,종교교과교재및연구법,Religious Instruction Planning & Teaching Practice,3.0,3,,major
+3,2,교직,104546,종교교과논리및논술,Religious Logic and Discourse,2.0,2,,major
+4,1,전공선택,106715,지혜문학,Wisdom Literature,2.0,2,,major
+4,1,전공선택,106717,죄와은총론,Theology of Grace and Salvation,2.0,2,,major
+4,1,전공선택,112340,근.현대교회사,Modern.Contemporary Church History,2.0,2,,major
+4,1,전공선택,113259,성사론,Theory of the Sacraments,2.0,2,,major
+4,1,전공선택,168317,교부학1,Patrology 1,2.0,2,,major
+4,1,전공선택,168401,가톨릭서간,Catholic Epistles,2.0,2,,major
+4,1,전공선택,168411,교회론1,Ecclesiology 1,2.0,2,,major
+4,1,전공선택,168442,개인.대인윤리,Moral Theology to Humanity,2.0,2,,major
+4,1,전공선택,406425,철학적인간학,Philosophical Anthropology,2.0,2,,major
+4,2,전공선택,106719,요한계문헌,The Johannine Literature,3.0,3,,major
+4,2,전공선택,112341,미사전례,Liturgy of the Mass,2.0,2,,major
+4,2,전공선택,168318,교부학2,Patrology 2,2.0,2,,major
+4,2,전공선택,168402,시편,The Psalms,2.0,2,,major
+4,2,전공선택,168412,교회론2,Ecclesiology 2,2.0,2,,major
+4,2,전공선택,168428,대신윤리,Moral Theology to God,2.0,2,,major
+4,2,전공선택,168441,교회기초법,Fundamental Canon Law,2.0,2,,major
+4,2,전공선택,406428,종교철학,Philosophy of Religion,2.0,2,,major

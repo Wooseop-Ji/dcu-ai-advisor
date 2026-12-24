@@ -1,0 +1,27 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,114104,사회학개론,Introduction to Sociology,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공필수,111222,사회학사,History of Sociology,3.0,3,,major
+2,1,전공필수,111252,사회조사방법론,Social Survey Methodology,3.0,3,,major
+2,1,전공선택,108686,지구촌사회의이해:국제이주와사회통합,Understanding Global Society: International Migration and Social Integration,3.0,3,,major
+2,1,전공선택,110798,가족과성:이민다문화가족복지론( Family and Gender: Migration & Social Welfare of Multicultural Family ),,3.0,3,,major
+2,2,전공필수,110015,사회조사분석3,Social Survey Analysis 3,3.0,3,,major
+2,2,전공선택,108681,일과사회적경제,Work & Social Economy,3.0,3,,major
+2,2,전공선택,108685,의사소통과상호작용,Communication & Interaction,3.0,3,,major
+2,2,전공선택,108687,해외지역사회연구:아시아사회의이해,Study on World Region: Understanding Asian Society,3.0,3,,major
+3,"1,2",전공선택,112246,다문화사회지역인재양성과정(캡스톤디자인),Multicultural society local talent training process(capstone design),3.0,4,,major
+3,"1,2",전공선택,112247,사회적경제리더과정(캡스톤디자인),Social Economy Leader Course(Capstone Design),3.0,4,,major
+3,1,전공선택,108682,사회와경제조직론,Society & Economic Organization,3.0,3,,major
+3,1,전공선택,110954,사회학특강:한국사회의다문화현상이해,Seminar of Social History:Understanding Multicultural Phenomenon in Korean Society,3.0,3,,major
+3,1,전공선택,111083,지역사회와사회통합,Local Society and Social Integration,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,108683,시민사회와사회적경제,Civil Society & Social Economy,3.0,3,,major
+3,2,전공선택,108688,다문화와여성:국제이주와젠더,Multiculture & Women: International Migration & Gender,3.0,3,,major
+3,2,전공선택,111462,정치사회학,Sociology of Politics,3.0,3,,major
+4,1,전공선택,101853,사회문제와사회불평등론,Social Problem and Inequality,3.0,3,[DCU마스터],major
+4,1,전공선택,110889,국제이주와노동정책( International Migration & Labor Policy ),,3.0,3,,major
+4,1,전공선택,113591,지역문화코디네이터(캡스톤디자인),Local Cultural Coordinator,3.0,4,,major
+4,1,전공선택,311217,문화와사회,Culture and Society,3.0,3,,major
+4,2,전공선택,110911,다문화사회교수방법론( Teaching Method for Multicultural Society ),,3.0,3,,major

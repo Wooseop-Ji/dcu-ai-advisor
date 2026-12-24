@@ -1,0 +1,43 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113584,디자인의이해,Design Thinking,2.0,4,,major
+1,1,전공선택,113942,UI/UX화면설계및디자인Ⅰ,UI/UX Screen Design and Design Ⅰ,2.0,4,,major
+1,1,전공선택,113946,비주얼스토리텔링,Visual Storytelling,2.0,4,,major
+1,1,전공선택,113949,애니메이션드로잉I,Animation Drawing I,2.0,4,,major
+1,1,전공선택,190101,기초조형1,Basic of Plastic Art 1,2.0,4,,major
+1,2,전공선택,113943,UI/UX화면설계및디자인Ⅱ,UI/UX Screen Design and Design II,2.0,4,,major
+1,2,전공선택,113944,디자인컨버전스,Design Convergence,2.0,4,,major
+1,2,전공선택,113948,아트크리에이트,Art Create,2.0,4,,major
+1,2,전공선택,113950,애니메이션드로잉Ⅱ,Animation Drawing Ⅱ,2.0,4,,major
+1,2,전공선택,192259,색채학,Color Theory,2.0,3,,major
+1,2,전공선택,196152,기초조형2,Introduction to Plastic Art 2,2.0,4,,major
+2,1,전공선택,113587,크리에이티브디자인,creative design,2.0,4,,major
+2,1,전공선택,113939,3D디자인기초(3D Design Basic),,2.0,4,,major
+2,1,전공선택,113951,인터랙티브UI/UXⅠ,Interactive UI/UX I,2.0,4,,major
+2,1,전공선택,113959,콘티제작워크숍,Content Creation Workshop,2.0,4,,major
+2,1,전공선택,113960,페인팅테크닉Ⅰ,Painting Technique I,2.0,4,,major
+2,2,전공선택,113940,3D모델링(3D Modeling),,2.0,4,,major
+2,2,전공선택,113945,리서치&경험디자인,Research & Experience Design,2.0,4,,major
+2,2,전공선택,113952,인터랙티브UI/UXⅡ,Interactive UI/UX Ⅱ,2.0,4,,major
+2,2,전공선택,113953,일러스트레이션워크숍,Illustration Workshop,2.0,4,,major
+2,2,전공선택,113961,페인팅테크닉Ⅱ,Painting TechniqueⅡ,2.0,4,,major
+3,1,전공선택,109677,동서양미술사,Art History,2.0,2,,major
+3,1,전공선택,113941,3D애니메이션워크숍(3D Animation Workshop),,2.0,4,,major
+3,1,전공선택,113947,아트북디자인,Artbook Design,2.0,4,,major
+3,1,전공선택,113954,자기주도융합프로젝트I,Self-Directed Convergence Project I,2.0,4,,major
+3,2,전공필수,113958,콘셉트아트워크,Concept ArtWork,2.0,4,,major
+3,2,전공선택,112786,아트마케팅,Art Marketing,2.0,2,,major
+3,2,전공선택,113955,자기주도융합프로젝트Ⅱ,A Self-Directed Convergence Project Ⅱ,2.0,4,,major
+4,1,전공필수,113956,졸업프로젝트I,Graduation ProjectI,2.0,4,,major
+4,1,전공필수,113962,포트폴리오I,Portfolio I,2.0,4,,major
+4,2,전공필수,113957,졸업프로젝트Ⅱ,Graduation Project Ⅱ,2.0,4,,major
+4,2,전공필수,113963,포트폴리오II,Portfolio II,2.0,4,,major
+1,0,크로스리스팅,114199,글로벌물류전략,Global Logistics Strategy,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,0,크로스리스팅,114201,전시산업론,Theory of Trade Exhibition,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major

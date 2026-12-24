@@ -1,0 +1,32 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공선택,114054,에너지신소재공학개론,Introduction to Energy Materials,3.0,3,,school
+1,1,전공선택,114055,첨단산업과기술창업,Advanced Industry and Technology Startups,3.0,3,,school
+1,2,전공선택,114053,미래자동차공학입문,Introduction to Future Automotive Engineering,3.0,3,,school
+1,2,전공선택,114056,탄소중립과미래에너지,Carbon Net Zero and Future Energy,3.0,3,,school
+2,1,전공필수,114077,부품도면의이해,Understanding Parts Drawing,3.0,3,,major
+2,1,전공필수,114078,부품설계기초,Fundamental Component Design,3.0,3,,major
+2,1,전공선택,114081,자동차구조이론및실습,Automotive System Theory and Practice,3.0,4,,major
+2,1,전공선택,114086,자동차안전기준,Automotive Safety Regulations,3.0,3,,major
+2,2,전공필수,114076,미래차열유체공학,Future Automotive Thermodynamics and Fluid Dynamics,3.0,3,,major
+2,2,전공필수,114079,스마트생산공학,Smart production engineering,3.0,3,,major
+2,2,전공선택,114083,자동차모델링및실습,Computer Aided Automobile Modelling,3.0,4,,major
+2,2,전공선택,114087,자동차전기전자,Automotive Electrical and Electronics Engineering,3.0,3,,major
+3,1,전공선택,114082,자동차동역학,Automotive Dynamics,3.0,3,,major
+3,1,전공선택,114084,자동차부품요소설계,Element Design of Automotive Parts,3.0,3,,major
+3,1,전공선택,114085,자동차센서및실습,Automotive Sensors and Labs,3.0,4,,major
+3,1,전공선택,114930,부품재료역학,Mechanics of Parts Material,3.0,3,,major
+3,2,전공선택,108170,자동차재료,Automotive Materials,3.0,3,,major
+3,2,전공선택,114072,마이크로프로세서응용설계,Micro Processor Design,3.0,3,,major
+3,2,전공선택,114090,전기차구동시스템,Electric Vehicle Driving System,3.0,3,,major
+3,2,전공선택,114091,전기차섀시제어,Electric Vehicle Chassis Control,3.0,3,,major
+3,2,전공선택,114927,CNC가공및CAM,Computer Numerical Control & Computer Aided Manufacturing,3.0,4,,major
+4,1,전공선택,114928,모빌리티플랫폼설계,Mobility Platform Design,3.0,4,,major
+4,1,전공선택,115250,부품기구학,Kinematic of Parts,3.0,3,,major
+4,2,전공선택,115249,ADAS및자율주행기술,ADAS and Autonomous Driving,3.0,3,,major
+1,1,크로스리스팅,114139,생활과학기초(국어/기술),Basics of Life science(Korean language and technology),3.0,4,크로스리스팅(창의융합대학),major
+2,1,크로스리스팅,111054,재료과학I,Fundamentals of Materials Science I,3.0,4,크로스리스팅(에너지부품소재전공),major
+2,1,크로스리스팅,110800,결정구조론,Crystal Structure of Solids,3.0,3,크로스리스팅(에너지부품소재전공),major
+2,2,크로스리스팅,111055,재료과학II,Fundamentals of Materials Science II,3.0,4,크로스리스팅(에너지부품소재전공),major
+2,2,크로스리스팅,111057,재료열역학,Thermodynamics of Materials,3.0,3,크로스리스팅(에너지부품소재전공),major
+3,1,크로스리스팅,111056,재료상변태,Phase Transformations in Materials,3.0,4,크로스리스팅(에너지부품소재전공),major
+3,1,크로스리스팅,114067,재료전기화학,Electrochemistry for Materials Science,3.0,4,크로스리스팅(에너지부품소재전공),major

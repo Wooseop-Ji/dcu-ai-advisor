@@ -1,0 +1,33 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,111100,컴퓨터응용기법( Techniques of Computer),,2.0,3,,major
+1,1,전공선택,112787,일러스트페인팅,Illustration Painting,2.0,3,,major
+1,1,전공선택,190101,기초조형1,Basic of Plastic Art 1,2.0,3,,major
+1,1,전공선택,197123,드로잉1,Drawing 1,2.0,3,,major
+1,2,전공선택,109099,현대미술감상법,Contemporary Art Appreciation,2.0,2,,major
+1,2,전공선택,110921,디지털이미징,Digital Imaging,2.0,3,,major
+1,2,전공선택,112788,일러스트페인팅2,Illustration Painting2,2.0,3,,major
+1,2,전공선택,196152,기초조형2,Introduction to Plastic Art 2,2.0,3,,major
+1,2,전공선택,197154,드로잉2,Drawing 2,2.0,3,,major
+2,1,전공선택,110790,3D조형디자인1(3D build design1),,2.0,3,,major
+2,1,전공선택,110991,아트큐레이팅,Art Curating,2.0,3,,major
+2,1,전공선택,113586,콘텐츠아트,content art,2.0,4,,major
+2,1,전공선택,192259,색채학,Color Theory,2.0,3,,major
+2,1,전공선택,192365,표현기법1,Skills in Western Painting 1,2.0,4,,major
+2,2,전공선택,102299,회화실기2-2,Intermediate Painting 2-2,2.0,4,,major
+2,2,전공선택,110791,3D조형디자인2(3D build design2),,2.0,3,,major
+2,2,전공선택,113585,북아트디자인,bookart design,2.0,4,,major
+3,1,전공선택,109677,동서양미술사,Art History,2.0,2,,major
+3,1,전공선택,113941,3D애니메이션워크숍(3D Animation Workshop),,2.0,4,,major
+3,1,전공선택,113947,아트북디자인,Artbook Design,2.0,4,,major
+3,1,전공선택,113954,자기주도융합프로젝트I,Self-Directed Convergence Project I,2.0,4,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공필수,113958,콘셉트아트워크,Concept ArtWork,2.0,4,,major
+3,2,전공선택,112786,아트마케팅,Art Marketing,2.0,2,,major
+3,2,전공선택,113955,자기주도융합프로젝트Ⅱ,A Self-Directed Convergence Project Ⅱ,2.0,4,,major
+4,1,전공필수,113956,졸업프로젝트I,Graduation ProjectI,2.0,4,,major
+4,1,전공필수,113962,포트폴리오I,Portfolio I,2.0,4,,major
+4,2,전공필수,113957,졸업프로젝트Ⅱ,Graduation Project Ⅱ,2.0,4,,major
+4,2,전공필수,113963,포트폴리오II,Portfolio II,2.0,4,,major

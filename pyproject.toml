@@ -1,0 +1,30 @@
+[project]
+name = "sugang"
+version = "0.1.0"
+description = "대구가톨릭대 수강계획 도우미 (이수 현황 · 졸업요건 판정 · 학기 계획)"
+readme = "README.md"
+authors = [
+    { name = "Wooseop-Ji" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "mcp>=1",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+sugang = "sugang:main"
+sugang-web = "sugang.web:main"
+sugang-mcp = "sugang.mcp_server:main"
+sugang-cli = "sugang.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

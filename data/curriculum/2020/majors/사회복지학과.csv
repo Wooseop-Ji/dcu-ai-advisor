@@ -1,0 +1,32 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,414211,사회복지개론,Introduction to Social Welfare,3.0,3,,major
+1,2,전공선택,111756,사회복지역사,Social welfare history,3.0,3,,major
+1,2,전공선택,114222,인간행동과사회환경,Human Behavior and Social Environment,3.0,3,,major
+2,1,전공선택,414222,청소년복지론,Youth Welfare,3.0,3,,major
+2,1,전공선택,414311,사회복지조사론,Research Methods in Social Welfare,3.0,3,,major
+2,1,전공선택,414413,노인복지론,Social Services for the Elderly,3.0,3,,major
+2,2,전공선택,101936,학교사회복지론,School Social Work,3.0,3,,major
+2,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,2,전공선택,414213,장애인복지론,Social Services for the Handicapped,3.0,3,,major
+2,2,전공선택,414312,사회복지실천론,Theories of Social Work Practice,3.0,3,,major
+2,2,전공선택,414313,사회문제론,Social Problems,3.0,3,,major
+3,1,전공선택,112171,정신건강사회복지론,Social Work in Mental Health,3.0,3,,major
+3,1,전공선택,414322,사회복지실천기술론,Skills and Techniques for Social Work Practice,3.0,3,,major
+3,1,전공선택,414324,프로그램개발과평가,Porgram Development and Evaluation,3.0,3,,major
+3,1,전공선택,414411,사회복지정책론,Social Welfare Policy,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,111757,사회복지와문화다양성,Social welfare and cultural diversity,3.0,3,,major
+3,2,전공선택,114423,사회보장론,Social Security,3.0,3,,major
+3,2,전공선택,366323,사회복지윤리와철학,Ethics and Philosophy in Social Work,3.0,3,,major
+3,2,전공선택,414321,지역사회복지론,Community Welfare,3.0,3,,major
+3,2,전공선택,414421,사회복지행정론,Social Welfare Administration,3.0,3,[DCU마스터],major
+3,2,전공선택,414422,사회복지현장실습,Social Work Practicum,3.0,3,,major
+4,1,전공선택,102881,사례관리,Case/Care Managemnt,3.0,3,,major
+4,1,전공선택,112170,사회복지법제와실천,Social Welfare Law and Practice,3.0,3,,major
+4,1,전공선택,112389,사회복지현장실습Ⅰ,Social Work Practicum Ⅰ,3.0,4,,major
+4,1,전공선택,414314,가족복지론,Social Work with Families,3.0,3,,major
+3,1,크로스리스팅,102034,건강가정현장실습,Practicum in Strong Family,3.0,6,크로스리스팅(가족상담복지학과),major
+3,1,크로스리스팅,106304,가족상담,Family Counseling,3.0,3,크로스리스팅(가족상담복지학과),major
+3,2,크로스리스팅,102163,집단상담,Group Counseling,3.0,3,크로스리스팅(심리학과),major

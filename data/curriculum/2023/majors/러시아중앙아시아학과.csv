@@ -1,0 +1,35 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113214,초급러시아어문법1,Elementary Russian Grammar 1,2.0,2,,major
+1,1,전공선택,467217,초급러시아어회화1,Elementary Russian Conversation 1,2.0,4,,major
+1,2,전공선택,113215,초급러시아어문법2,Elementary Russian Grammar 2,2.0,2,,major
+1,2,전공선택,467227,초급러시아어회화2,Elementary Russian Conversation 2,2.0,4,,major
+2,1,전공선택,107370,러시아어발음억양1,Russian Pronunciation and Intonation 1,1.0,2,,major
+2,1,전공선택,113208,러시아어작문1(러시아어작문1 ( Russian Writing 1),,2.0,2,,major
+2,1,전공선택,110600,러시아문화1,Russian Culture1,3.0,3,,major
+2,1,전공선택,113210,중급러시아어문법1,Intermediate Russian Grammar 1,2.0,2,,major
+2,1,전공선택,467317,중급러시아어회화1,Intermediate Russian Conversation 1,2.0,4,,major
+2,2,전공선택,107372,러시아어발음억양2,Russian pronunciation and intonation,1.0,2,,major
+2,2,전공선택,110601,러시아문화2,Russian Culture2,3.0,3,,major
+2,2,전공선택,113209,러시아어작문2,Russian Writing 2,2.0,2,,major
+2,2,전공선택,113211,중급러시아어문법2,Intermediate Russian Grammar 2,2.0,2,,major
+2,2,전공선택,467226,러시아관광지리,Russian Geography,3.0,3,,major
+2,2,전공선택,467327,중급러시아어회화2,Intermediate Russian Conversation 2,2.0,4,,major
+3,1,전공선택,113206,고급러시아어회화1,Advanced Russian Conversation 1,2.0,4,,major
+3,1,전공선택,113212,중앙아시아정치와경제1,The Politics and Economy of The Central Asia,3.0,3,,major
+3,1,전공선택,104303,러시아어강독1,Russian Reading 1,3.0,3,,major
+3,1,전공선택,111984,토르플,Torfl,3.0,3,,major
+3,1,전공선택,167359,러시아역사1,Russian History 1,3.0,3,,major
+3,2,전공선택,101247,관광러시아어,Russian for Tourism,3.0,3,,major
+3,2,전공선택,104305,러시아어강독2,Russian Reading 2,3.0,3,,major
+3,2,전공선택,108419,중앙아시아지역연구,Area Studies of Central Asia,3.0,3,,major
+3,2,전공선택,113207,고급러시아어회화2,Advanced Russian Conversation 2,2.0,4,,major
+3,2,전공선택,167360,러시아역사2,Russian History 2,3.0,3,,major
+4,1,전공선택,111261,비즈니스러시아어,Russian for Business,3.0,3,,major
+4,1,전공선택,113213,중앙아시아정치와경제2,The Politics and Economy of The Central Asia 2,3.0,3,,major
+4,1,전공선택,114952,OPIc러시아어,Russian OPIc(Oral Proficiency Interview - computer),3.0,3,,major
+4,1,전공선택,114953,러시아전쟁사,Russian Military History,3.0,3,,major
+4,1,전공선택,114954,예술로보는러시아인의사랑,Love in Russian Art,3.0,3,,major
+4,2,전공선택,113205,고급러시아어문법,Advanced Russian Grammar,3.0,3,,major

@@ -1,0 +1,44 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105639,디자인발상1,Design Ideation 1,2.0,4,,major
+1,1,전공선택,106220,2D컴퓨터디자인1(2D Computer Design 1),,2.0,4,,major
+1,1,전공선택,106224,3D컴퓨터디자인1(3D Computer Design 1),,2.0,4,,major
+1,1,전공선택,107631,디자인스케치1,Design Sketch 1,2.0,4,,major
+1,2,전공선택,105642,디자인발상2,Design Ideation 2,2.0,4,,major
+1,2,전공선택,106227,2D컴퓨터디자인2(2D Computer Design 2),,2.0,4,,major
+1,2,전공선택,106228,3D컴퓨터디자인2(3D Computer Design 2),,2.0,4,,major
+1,2,전공선택,107632,디자인스케치2,Design Sketch 2,2.0,4,,major
+2,1,전공필수,106229,디자인사1,History of Design 1,2.0,2,,major
+2,1,전공선택,106230,기초제품디자인1,Basic Product Design 1,2.0,4,,major
+2,1,전공선택,106232,디자인윤리1,Design Ethics 1,2.0,4,,major
+2,1,전공선택,106233,제품프로토타이핑1,Product Prototyping 1,2.0,4,,major
+2,1,전공선택,107641,패키지디자인,Package Design,2.0,4,,major
+2,2,전공필수,106262,디자인사2,History of Design 2,2.0,2,,major
+2,2,전공선택,106234,기초제품디자인2,Basic Product Design 2,2.0,4,,major
+2,2,전공선택,106235,디자인트렌드,Trend and Design,2.0,4,,major
+2,2,전공선택,106236,디자인윤리2,Design Ethics 2,2.0,4,,major
+2,2,전공선택,106237,제품프로토타이핑2,Product Prototyping 2,2.0,4,,major
+3,1,전공선택,106238,제품디자인1,Product Design 1,2.0,4,,major
+3,1,전공선택,106240,생활제품디자인1,Lifestyle Product Design 1,2.0,4,,major
+3,1,전공선택,108855,재료및생산기법1,Materials & Production Method 1,2.0,4,,major
+3,1,전공선택,113937,디자인리서치및방법론1(캡스톤디자인),Design Research and Methodology 1(Capston Design),2.0,4,,major
+3,1,전공선택,115247,인터페이스디자인1(캡스톤디자인),Interface Design 1 (Capston Design),2.0,4,,major
+3,2,전공선택,106244,제품디자인2,Product Design 2,2.0,4,,major
+3,2,전공선택,108854,디자인리서치및방법론2,Design Research and Methodology 2,2.0,4,,major
+3,2,전공선택,111448,인터페이스디자인2(캡스톤디자인),Interface Design 2 (Capston Design),2.0,4,,major
+3,2,전공선택,111449,재료및생산기법2(캡스톤디자인),Materials & Production Method 2(Capston Design),2.0,4,,major
+3,2,전공선택,113938,생활제품디자인2(캡스톤디자인),Lifestyle Product Design 2(Capston Design),2.0,4,,major
+4,1,전공필수,111450,제품시스템디자인1(캡스톤디자인),Product System Design 1(Capston Design),2.0,4,[DCU마스터],major
+4,1,전공필수,111453,제품통합디자인프로젝트1(캡스톤디자인),Integrated Product Design Project 1 (Capston Design),2.0,4,[DCU마스터],major
+4,1,전공선택,106255,디자인포트폴리오1,Design Portfolio 1,2.0,4,[DCU마스터],major
+4,1,전공선택,107639,제품기획및개발1,Product Planning and Development 1,2.0,4,,major
+4,2,전공필수,106258,제품통합디자인프로젝트2,Integrated Product Design Project 2,2.0,4,[DCU마스터],major
+4,2,전공필수,108858,제품시스템디자인2,Product System Design 2,2.0,4,[DCU마스터],major
+4,2,전공선택,106260,디자인포트폴리오2,Design Portfolio 2,2.0,4,[DCU마스터],major
+4,2,전공선택,107640,제품기획및개발2,Product Planning and Development 2,2.0,4,,major
+1,0,크로스리스팅,114284,영화의미학적구성,Aesthetic Construction of Films,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114286,디자인아이디어와표현,Design Ideas and Expression,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,1,크로스리스팅,114289,온라인미디어비즈니스,Online Media Business,3.0,3,크로스리스팅(미디어·디자인전공),major
+2,1,크로스리스팅,114292,타이포그래피디자인1,Typographic Design,3.0,4,크로스리스팅(미디어·디자인전공),major

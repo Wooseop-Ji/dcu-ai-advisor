@@ -1,0 +1,42 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105536,일반화학,General chemistry,3.0,3,,major
+1,1,전공선택,108795,통계학,Statstics,3.0,3,,major
+1,1,전공선택,113348,생명과학I,Biological Science I,2.0,2,,major
+1,2,전공선택,107566,유기화학Ⅰ,Organic ChemistryⅠ,3.0,3,,major
+1,2,전공선택,109469,제약산업의이해,Comprehension of Pharmaceutical Industry,2.0,2,,major
+1,2,전공선택,111180,의약품분석학,Pharmaceutical Analysis,2.0,2,,major
+1,2,전공선택,113349,생명과학II,Biological Science II,2.0,2,,major
+2,1,전공필수,105958,유기화학Ⅱ,Organic chemistry Ⅱ,3.0,3,,major
+2,1,전공선택,110496,GMP학,Good manufacturing Practices,2.0,2,,major
+2,1,전공선택,113347,기능성소재학,Functional Materials,2.0,2,,major
+2,1,전공선택,114408,제약산업과윤리경영,Ethical management for pharmaceutical Industry,2.0,2,,major
+2,2,전공필수,106964,유기화학실습,Experimental Organic Chemistry,2.0,4,,major
+2,2,전공선택,103928,생화학1,Biochemistry 1,3.0,3,,major
+2,2,전공선택,105953,제약경영학,Pharmaceutical business administration,2.0,2,,major
+2,2,전공선택,110950,부형제과학,Pharmaceutical Excipients Science,2.0,2,,major
+2,2,전공선택,113350,응용미생물학,Applied Microbiology,2.0,2,,major
+3,1,전공필수,110962,생화학실습,Experimental Biochemistry,2.0,4,,major
+3,1,전공선택,105964,생화학Ⅱ,Biochemistry,3.0,3,[DCU마스터],major
+3,1,전공선택,106829,의약품개발1(캡스톤디자인),Drug Development 1(Capstone Design),2.0,3,,major
+3,1,전공선택,114406,글로벌제약마케팅,Pharmaceutical Global Marketing,2.0,2,,major
+3,1,전공선택,114866,글로벌보건협력입문,Introduction to International Health Cooperation,2.0,2,,major
+3,2,전공필수,105973,제제공학실습,Experimental pharmaceutical engineering,2.0,4,,major
+3,2,전공필수,113346,기능성소재개발실험,Development of Functional Materials and Labolatory,2.0,4,,major
+3,2,전공선택,107269,의약품개발2(캡스톤디자인),Drug Development 2(Capstone Design),2.0,3,,major
+3,2,전공선택,108799,제제공학,Pharmaceutical engineering,3.0,3,,major
+3,2,전공선택,110955,산업약제학,Industrial Pharmacy,2.0,2,,major
+3,2,전공선택,114407,생물자원이용학,Utilization of Biological Resources,2.0,2,,major
+4,1,전공선택,105540,의약화학,Medicinal chemistry,3.0,3,,major
+4,1,전공선택,105962,품질관리학,Quality Control,2.0,2,,major
+4,1,전공선택,107281,약리학,Pharmacology,2.0,2,,major
+4,1,전공선택,115048,의약품기기분석학(캡스톤디자인),Medicine Instrumental Analysis (Capstone Design),2.0,3,,major
+4,2,전공선택,114865,글로벌보건협력세미나(캡스톤디자인),Global Health Cooperation Seminar(Capstone Design),2.0,2,,major
+1,0,크로스리스팅,114679,전공영어,English for Major Studies,3.0,3,크로스리스팅(인터내셔널학부),major
+1,0,크로스리스팅,114680,한국생활에티켓,Korean Culture and Etiquette,2.0,2,크로스리스팅(인터내셔널학부),major
+1,1,크로스리스팅,114129,바이오기초(화학/생물),Bio Basics(Chemistry/Biology),3.0,3,크로스리스팅(창의융합대학),major
+1,1,크로스리스팅,114619,재활치료학,Rehabilitation Therapeutics,3.0,3,크로스리스팅(재활치료전공),major
+1,1,크로스리스팅,114621,인체운동학,Human Kinesiology,3.0,3,크로스리스팅(재활치료전공),major
+1,1,크로스리스팅,114725,바이오메디전공탐색,Understanding Biomedical Fields,1.0,1,크로스리스팅(바이오메디대학자율학부),major

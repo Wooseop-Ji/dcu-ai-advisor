@@ -1,0 +1,43 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공필수,112640,공학길라잡이(전자전기),Introduction to Engineering(Electronic and Electrical),2.0,2,,school
+1,1,전공선택,112641,기초공학코딩1,Basic Engineering Coding1,1.0,2,,school
+1,1,전공선택,112644,전기전자공학이해,Understanding Electrical and Electronic Engineering,1.0,2,,school
+1,2,전공선택,107738,창의공학설계,creative engineering design,1.0,2,,school
+1,2,전공선택,112503,기초공학코딩2,Basic Engineering Coding2,1.0,2,,school
+1,2,전공선택,112642,알기쉬운물리,Easy to Understanding Physics,1.0,2,,school
+1,2,전공선택,112643,알기쉬운수학( Easy to Understanding Mathematics),,1.0,2,,school
+2,1,전공선택,110412,공업수학1,Advanced Engineering Mathmatics 1,3.0,3,,major
+2,1,전공선택,110419,회로이론1,Circuit Theory 1,3.0,3,,major
+2,1,전공선택,110420,디지털공학,Digital Engineering,3.0,3,,major
+2,1,전공선택,110422,전자전기공학실험1,Electronic and Electrical Engineering Lab 1,1.0,2,,major
+2,1,전공선택,112646,마이크로컨트롤러제어공학,Microcontroller Control Engineering,3.0,4,,major
+2,2,전공선택,110427,공업수학2,Advanced Engineering Mathmatics 2,3.0,3,,major
+2,2,전공선택,110428,회로이론2,Circuit theory 2,3.0,3,,major
+2,2,전공선택,110439,전자전기공학실험2,Electronic and Electrical Engineering Lab 2,1.0,2,,major
+2,2,전공선택,110444,신호및시스템,Signals and Systems,3.0,4,,major
+2,2,전공선택,112496,3D프린팅전산설계(3D Printing Computation Design),,3.0,3,,major
+2,2,전공선택,112498,모터시스템제어공학,Motor Stsyem Control Engineering,2.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,111346,임베디드시스템제어,Embedded Systems Control,2.0,4,,major
+3,1,전공선택,111770,디지털신호처리(캡스톤디자인),Digital Signal Processing(Capstone Design),3.0,3,,major
+3,1,전공선택,112126,센서및계측공학(캡스톤디자인),Sensor and Instrumentation Engineering (Capstone Design),3.0,3,,major
+3,1,전공선택,112381,전자회로(캡스톤디자인),Electronic Circuits(Capstone Design),2.0,3,,major
+3,1,전공선택,112382,프로젝트Lab1,ProjectLab1,1.0,2,,major
+3,2,전공선택,112128,제어공학(캡스톤디자인),Control Engineering (Capstone Design),3.0,3,,major
+3,2,전공선택,112363,파이썬프로그래밍,Python Programming,1.0,2,,major
+3,2,전공선택,112377,로봇프로그래밍,Robot Programming,3.0,4,,major
+3,2,전공선택,112378,시스템통신공학,System Communication Engineering,2.0,3,,major
+3,2,전공선택,112380,응용전자회로(캡스톤디자인),Applied Electronic Circuits(Capstone Design),2.0,3,,major
+3,2,전공선택,114364,프로젝트Lab2(캡스톤디자인),Project Lab2(Capstone Design),1.0,2,,major
+4,1,전공선택,111773,머신러닝(캡스톤디자인),Machine learing(Capstone Design),2.0,3,,major
+4,1,전공선택,112353,로보틱스(캡스톤디자인),Robotics (Capstone Design),2.0,4,,major
+4,1,전공선택,113628,응용제어공학,Advanced Control Engineering,2.0,2,,major
+4,1,전공선택,114576,프로젝트Lab3,Project Lab3,1.0,2,,major
+4,2,전공선택,111772,스마트팩토리PLC(캡스톤디자인),Smart Factory PLC(Capstone Design),3.0,3,,major
+4,2,전공선택,112352,딥러닝(캡스톤디자인),Deep learning(Capstone Design),3.0,4,,major
+2,1,크로스리스팅,111661,로보틱스이론및실습,Robotics theory and practice,2.0,3,크로스리스팅(인간증강SW연계전공),major
+4,1,크로스리스팅,114273,데이터베이스,Database,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+4,2,크로스리스팅,114277,소프트웨어공학,Software Engineering,3.0,3,크로스리스팅(인공지능컴퓨터전공),major

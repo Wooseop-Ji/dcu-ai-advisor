@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108963,초급영어회화1,Basic English conversation 1,2.0,4,,major
+1,1,전공선택,102950,영어독해,English Reading Comprehension,3.0,3,,major
+1,1,전공선택,105390,영어어법연구,English Phrasal Verbs in Use,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,108964,초급영어회화2,Basic English conversation 2,2.0,4,,major
+1,2,전공선택,104307,비즈니스영어입문,Business English,2.0,2,,major
+1,2,전공선택,108956,영어통번역,English Translation,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,108738,영어회화1,English Conversation 1,2.0,4,,major
+2,1,전공선택,102943,영문학개론,Introduction to English Literature,3.0,3,,major
+2,1,전공선택,108961,실용영문법,Practical English Grammar,2.0,2,,major
+2,1,전공선택,110615,스크린영어회화,Screen English Conversation,3.0,3,,major
+2,1,전공선택,111232,비즈니스문서작성법,Writing Business Papers,2.0,2,,major
+2,2,전공선택,108739,영어회화2,English Conversation 2,2.0,4,,major
+2,2,전공선택,103209,영미문화,British & American Culture,3.0,3,,major
+2,2,전공선택,106086,여행항공실무영어,"Practical Travel, Aviation English",2.0,2,,major
+2,2,전공선택,106171,영미사회와제도,British and American Society and Institutions,3.0,3,,major
+2,2,전공선택,108959,비즈니스프레젠테이션영어,Business Presentation English,2.0,2,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,108740,영어회화3,English Conversation 3,2.0,4,,major
+3,1,전공선택,107114,실무협상영어,Business Negotiation in English,3.0,3,[DCU마스터],major
+3,1,전공선택,101204,번역연습,Translation Practice,2.0,2,,major
+3,1,전공선택,108962,영어의역사,History of English,3.0,3,,major
+3,2,전공선택,108741,영어회화4,English Conversation 4,2.0,4,,major
+3,2,전공선택,108032,영미소설과영화,British & American Novels and Movies,3.0,3,,major
+3,2,전공선택,108124,의료관광영어,Medical Tourism English,2.0,2,,major
+3,2,전공선택,111233,비즈니스컨벤션영어(캡스톤디자인),Business Convention English,3.0,3,,major
+3,2,전공선택,402212,영어문법,English Grammar,3.0,3,,major
+4,1,전공선택,108034,영미명작감상,Reading British & American Masterpieces,3.0,3,,major
+4,1,전공선택,108035,취업영어,Job Preparation English,3.0,3,,major
+4,2,전공선택,101217,인턴쉽,Internship,2.0,3,[DCU마스터],major
+4,2,전공선택,102358,시사영어,English on Current Affairs,3.0,3,,major

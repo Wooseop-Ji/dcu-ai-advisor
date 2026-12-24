@@ -1,0 +1,36 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,102568,방사선학개론,Introduction of Radiography,3.0,3,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105821,의학영어,Medical English,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,111027,인체해부학및실습,Human Anatomy with Laboratory,3.0,4,,major
+1,2,전공선택,104679,원자력기초이론,Introduction to Nuclear Theory,3.0,3,,major
+1,2,전공선택,107065,생리병리학,Pathology,3.0,3,,major
+1,2,전공선택,107066,방사선영상학개론,Introduction to Radiographic Image,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,102572,방사선물리학,Radiation Physics,3.0,3,,major
+2,1,전공선택,107067,전기공학개론,Electrical Engineering,3.0,3,,major
+2,1,전공선택,107068,방사선영상학및실습1,Radiographic Imaging Ⅰ,3.0,4,,major
+2,1,전공선택,111022,의학물리학,Medical Physics,3.0,3,,major
+2,2,전공선택,102570,방사선안전관리학,Radiation Protection and Safety,3.0,3,,major
+2,2,전공선택,102577,방사선계측학,Radiation Measurement,3.0,3,,major
+2,2,전공선택,104680,원자력관계법령,Nuclear Laws,3.0,3,,major
+2,2,전공선택,107069,방사선영상학및실습2,Radiographic Imaging Ⅱ,3.0,4,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,102590,전산화단층촬영학,Computed Tomoghaphy,3.0,3,,major
+3,1,전공선택,105757,방사선계측학실습,Radiation Dosimetric Practices,3.0,4,,major
+3,1,전공선택,107070,방사선영상학및실습3,Radiographic Imaging Ⅲ,3.0,4,,major
+3,1,전공선택,107074,핵의학,Nuclear Medicine,3.0,3,,major
+3,1,전공선택,111096,초음파영상학실습,Medical Ultrasound in Laboratory,3.0,6,,major
+3,2,전공선택,102601,방사선기기학,Radiological Equipment,3.0,3,,major
+3,2,전공선택,107072,혈관조영및중재적방사선학,Vascular and Interventional Radiology,3.0,3,,major
+3,2,전공선택,108846,투시영상학,Fluorographic Radiology,3.0,3,,major
+3,2,전공선택,108848,의료영상정보학,Medical Informatics,3.0,4,,major
+3,2,전공선택,110945,방사선치료학실습,Radiation Therapy in Laboratory,3.0,6,,major
+3,2,전공선택,111126,품질및정도관리실습,Quality Control and Quality Assurance Practice,3.0,6,,major
+3,2,전공선택,113016,원자력/방사선안전규제학,Nuclear/Radiation Safety Regulation,3.0,3,,major
+4,1,전공선택,102598,자기공명영상학,Magnetic Resonance Imaging,3.0,3,[DCU마스터],major
+4,1,전공선택,106375,영상해부학,Radiographic Anatomy,3.0,3,[DCU마스터],major
+4,1,전공선택,106377,의료법규,Medical Law,3.0,3,,major
+4,2,전공필수,107076,방사선임상실습,Radiation Clinical Training,6.0,12,[현장] [DCU마스터],major
+4,2,전공선택,113017,원자력/방사선안전규제세미나및규제실무,Nuclear/Radiation Safety Regulation Seminar and Regulatory Practic,3.0,5,,major

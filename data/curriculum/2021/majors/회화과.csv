@@ -1,0 +1,42 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,109111,회화실기,A Study on Painting Expression-1,2.0,3,,major
+1,1,전공선택,111100,컴퓨터응용기법( Techniques of Computer),,2.0,3,,major
+1,1,전공선택,190101,기초조형1,Basic of Plastic Art 1,2.0,3,,major
+1,1,전공선택,197123,드로잉1,Drawing 1,2.0,3,,major
+1,2,전공선택,109099,현대미술감상법,Contemporary Art Appreciation,2.0,2,,major
+1,2,전공선택,109863,회화실기2,A Study on Painting Expression-2,2.0,3,,major
+1,2,전공선택,110921,디지털이미징,Digital Imaging,2.0,3,,major
+1,2,전공선택,196152,기초조형2,Introduction to Plastic Art 2,2.0,3,,major
+1,2,전공선택,197154,드로잉2,Drawing 2,2.0,3,,major
+2,1,전공선택,102298,회화조형실기2-1,Practice in Plastic Arts 2-1,2.0,4,,major
+2,1,전공선택,110790,3D조형디자인1(3D build design1),,2.0,3,,major
+2,1,전공선택,110991,아트큐레이팅,Art Curating,2.0,3,,major
+2,1,전공선택,192259,색채학,Color Theory,2.0,3,,major
+2,1,전공선택,192365,표현기법1,Skills in Western Painting 1,2.0,4,,major
+2,2,전공선택,102299,회화실기2-2,Intermediate Painting 2-2,2.0,4,,major
+2,2,전공선택,109106,공공미술을위한표현기법,Representation for Public Art,2.0,4,,major
+2,2,전공선택,110791,3D조형디자인2(3D build design2),,2.0,3,,major
+3,1,전공필수,113584,디자인의이해,Design Thinking,2.0,4,,major
+3,1,전공선택,102304,회화기법실기3-1,Technics in Painting 3-1,2.0,4,,major
+3,1,전공선택,109677,동서양미술사,Art History,2.0,2,,major
+3,1,전공선택,111028,인터미디어아트1,Intermedia art1,2.0,3,,major
+3,1,전공선택,111164,황금배경템페라1,Golden background Tempera 1,2.0,4,,major
+3,1,전공선택,196249,판화,Print Arts,2.0,4,,major
+3,2,전공필수,106899,회화실기3-2(캡스톤디자인),Intermediate Painting 3-2(Capstone Design),2.0,4,,major
+3,2,전공필수,111029,인터미디어아트2,Intermedia art2,2.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,103025,판화2,Printmaking 2,2.0,4,,major
+3,2,전공선택,105375,전시기획연구,The Research on Exhibition Planning,2.0,2,,major
+3,2,전공선택,111165,황금배경템페라2,Golden background Tempera2,2.0,4,[DCU마스터],major
+3,2,전공선택,113587,크리에이티브디자인,creative design,2.0,4,,major
+4,1,전공필수,102309,회화조형실기4-1,Practicw in Plastic Arts 4-1,2.0,4,[DCU마스터],major
+4,1,전공필수,102310,회화기법실기4-1,Technics in Painting 4-1,2.0,4,,major
+4,1,전공필수,111477,인터미디어아트3,Intermedia art3,2.0,4,,major
+4,1,전공선택,110940,미술치료와심리,Art therapy and psychology,2.0,3,,major
+4,2,전공필수,102314,회화조형실기4-2,Practice in Plastic Arts 4-2,2.0,4,,major
+4,2,전공선택,102315,회화기법실기4-2,Technics in Painting 4-2,2.0,4,,major
+1,1,크로스리스팅,105723,컴퓨터디자인1,Computer Design1,2.0,4,크로스리스팅(시각디자인과),major
+3,1,크로스리스팅,104904,에디토리얼디자인1,Editorial Design 1,2.0,4,크로스리스팅(시각디자인과),major

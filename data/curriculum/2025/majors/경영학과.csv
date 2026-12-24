@@ -1,0 +1,33 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,143123,경영학원론,Principles of Management,3.0,3,,major
+1,2,전공선택,109631,미래경영과융합기술,Future Management and Convergence Technology,3.0,3,,major
+1,2,전공선택,113851,경영과기초회계,Management and Principles of Accounting,3.0,3,,major
+2,1,전공선택,112057,데이터분석입문,Introduction to Data Analysis,3.0,3,,major
+2,1,전공선택,143224,재무관리,Financial Management,3.0,3,,major
+2,1,전공선택,143356,소비자행동론,Consumer Behavior,3.0,3,,major
+2,1,전공선택,145228,조직행동론,Organizational Behavior,3.0,3,,major
+2,2,전공선택,108992,금융기관이해,Understanding Financial Institutions,3.0,3,,major
+2,2,전공선택,110614,경영조직론,Bussines Organization Theory,3.0,3,,major
+2,2,전공선택,110618,경영조사방법론,Business Research and Statistics,3.0,3,,major
+2,2,전공선택,143222,마케팅원론,Principles of Marketing,3.0,3,,major
+3,1,전공선택,102233,경영의사결정론,Business Decision,3.0,3,,major
+3,1,전공선택,109000,전략적인적자원관리론,Strategic Human Resource Management,3.0,3,,major
+3,1,전공선택,143329,투자론,Investments,3.0,3,,major
+3,2,전공선택,102215,경영전략론,Corporate Strategy,3.0,3,,major
+3,2,전공선택,108999,기업가치평가실무,Practice of Business valuation,3.0,3,,major
+3,2,전공선택,110622,인터넷마케팅,Internet Marketing,3.0,3,,major
+3,2,전공선택,143333,생산운영관리,Production and Operations Management,3.0,3,,major
+4,1,전공선택,112055,경영시뮬레이션게임,Business Simulation Game,3.0,3,,major
+4,1,전공선택,112058,마케팅전략론,Marketing Strategy Theory,3.0,3,,major
+4,1,전공선택,112062,품질경영(캡스톤디자인),Quality Management(Capstone Design),3.0,3,,major
+4,1,전공선택,145421,경영분석,Business Analysis,3.0,3,[DCU마스터],major
+4,2,전공선택,112059,마케팅커뮤니케이션,Marketing Communications,3.0,3,,major
+4,2,전공선택,112061,조직혁신론,Organizational Innovation,3.0,3,,major
+1,0,크로스리스팅,114680,한국생활에티켓,Korean Culture and Etiquette,2.0,2,크로스리스팅(인터내셔널학부),major
+1,2,크로스리스팅,114803,회계원리,Principles of Accounting,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,2,크로스리스팅,144121,회계원리,Principles of Accounting,3.0,3,크로스리스팅(회계세무학과),major
+2,1,크로스리스팅,114806,인적자원관리론,Human Resource Management,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+2,1,크로스리스팅,114807,마케팅원론,Principles of Marketing,3.0,3,크로스리스팅(글로벌비즈니스전공),major

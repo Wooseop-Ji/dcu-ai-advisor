@@ -1,0 +1,42 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105580,컴퓨터그래픽스1(컴퓨터그래픽),Computer Graphics 1,2.0,4,,major
+1,1,전공선택,110480,기초디지털표현,Basic Digital Expression,2.0,4,,major
+1,1,전공선택,110481,디지털조형,Digital form,2.0,4,,major
+1,1,전공선택,110482,디지털타입페이스,Digital Typeface,2.0,4,,major
+1,2,전공선택,105584,컴퓨터그래픽스2,Computer Graphics 2,2.0,4,,major
+1,2,전공선택,110483,스토리텔링과디자인,Storytelling and Design,2.0,4,,major
+1,2,전공선택,110484,디자인발상과리서치,Design Ideation and Research,2.0,4,,major
+1,2,전공선택,110485,타입페이스와뉴미디어,Typeface and New Media,2.0,4,,major
+2,1,전공선택,105591,인포메이션그래픽스,Information Graphics,2.0,4,,major
+2,1,전공선택,107776,디지털사진,Digital Photography,2.0,4,,major
+2,1,전공선택,108905,디지털애니메이션,Digital Animation,2.0,4,,major
+2,1,전공선택,108906,웹디자인,Web Design,2.0,4,,major
+2,1,전공선택,108912,3D컴퓨터그래픽스1(3D Computer Graphics 1),,2.0,4,,major
+2,2,전공선택,105599,디지털디자인1,Digital Design 1,2.0,4,,major
+2,2,전공선택,105602,디지털콘텐츠디자인1,Digital Contents Design 1,2.0,4,,major
+2,2,전공선택,108902,디지털비디오,Digital Video,2.0,4,,major
+2,2,전공선택,108913,3D컴퓨터그래픽스2(3D Computer Graphics 2),,2.0,4,,major
+2,2,전공선택,108915,엔터테인먼트디자인1,Entertainment Design1,2.0,4,,major
+3,1,전공선택,105612,사용자경험디자인,User Experience Design,2.0,4,,major
+3,1,전공선택,106842,디지털콘텐츠디자인2(캡스톤디자인),Digital Contents Design 2(Capstone Design),2.0,4,,major
+3,1,전공선택,108914,모션그래픽,Motion Graphics,2.0,4,,major
+3,1,전공선택,110486,인포메이션디자인(캡스톤디자인),Information Design(Capstone Design),2.0,4,,major
+3,1,전공선택,111460,디지털디자인리터러시,DigitalDesginliteracy,2.0,4,,major
+3,1,전공선택,111466,엔터테인먼트디자인2(캡스톤디자인),Entertainment Design2 (Capstone Design),2.0,4,,major
+3,2,전공선택,105606,디지털디자인2,Digital Design 2,2.0,4,,major
+3,2,전공선택,110487,브랜딩과뉴미디어(캡스톤디자인),Branding and New Media(Capstone Design),2.0,4,,major
+3,2,전공선택,110488,고급디지털표현,Advanced Digital Expression,2.0,4,,major
+3,2,전공선택,111467,인터랙션디자인(캡스톤디자인),Interaction Design (Capston design),2.0,4,,major
+3,2,전공선택,111470,피지컬컴퓨팅(캡스톤디자인),Physical Computing (Capstone Design),2.0,4,,major
+4,1,전공선택,108903,인포메이션디자인스튜디오1,Information Design Studio1,2.0,4,,major
+4,1,전공선택,108917,프로모션디자인,Promotion Design,2.0,4,,major
+4,1,전공선택,111461,디지털콘텐츠디자인스튜디오1(캡스톤디자인),Digital Contents Design Studio 1(Capstone Design),2.0,4,,major
+4,1,전공선택,111468,창의융합디자인1(캡스톤디자인),Creative Design1 (Capstone Design),2.0,4,,major
+4,2,전공선택,108904,인포메이션디자인스튜디오2,Information Design Studio2,2.0,4,,major
+4,2,전공선택,111465,디지털콘텐츠디자인스튜디오2(캡스톤디자인),Digital Contents Design Studio 2 (Capstone Design),2.0,4,,major
+4,2,전공선택,111469,창의융합디자인2(캡스톤디자인),Creative Design2 (Capstone Design),2.0,4,,major
+3,1,크로스리스팅,114298,영상미디어의이해,Understanding Visual Media,3.0,3,크로스리스팅(미디어·디자인전공),major
+3,2,크로스리스팅,113240,영상문화의이해,Understanding of screen & culture,2.0,2,크로스리스팅(글로벌문화콘텐츠학과),major

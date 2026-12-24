@@ -1,0 +1,55 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공필수,112187,미술치료학개론,Introduction to Art Therapy,2.0,2,,major
+1,1,전공필수,113105,심리학개론,Introduction to Psychology,3.0,3,,major
+1,1,전공선택,112188,색채심리학,Color Psychology,2.0,2,,major
+1,1,전공선택,112195,클래스피아노Ⅰ,Class Piano,1.0,2,,major
+1,2,전공필수,113253,발달심리학,Developmental Psychology,3.0,3,,major
+1,2,전공선택,112191,음악치료학개론,Introduction to Music Therapy,2.0,2,,major
+1,2,전공선택,112196,클래스피아노Ⅱ,Class Piano Ⅱ,1.0,2,,major
+1,2,전공선택,112279,특수아동피아노교육,Piano Pedagogy for Children with Special Needs,2.0,2,,major
+1,2,전공선택,112283,매체연구및실습,Study of Art Medium,2.0,3,,major
+2,1,전공필수,111053,장애아동의이해,Understanding of children with special needs,3.0,3,,major
+2,1,전공필수,112190,음악치료기술,Music Therapy Technigues,2.0,2,,major
+2,1,전공선택,112193,클래스기타Ⅰ,Class Guitar Ⅰ,1.0,2,,major
+2,1,전공선택,197453,미술심리학,Psychology of Art,2.0,2,,major
+2,2,전공선택,112192,임상작곡기법Ⅰ,Case Composition Skill,1.0,1.5,,major
+2,2,전공선택,112194,클래스기타Ⅱ,Class Guitar Ⅱ,1.0,2,,major
+2,2,전공선택,112197,클래스피아노Ⅲ,Class Piano Ⅲ,1.0,2,,major
+2,2,전공선택,112996,관찰및실습,Clinical Observation & Practicum,2.0,4,,major
+2,2,전공선택,113367,이상심리학,Abnormal Psychology,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공필수,112199,미술치료실습Ⅰ,Art Therapy Clinical Practice Ⅰ,2.0,4,미술치료,major
+3,1,전공필수,112210,장애아동미술치료,Art Therapy for Children with Special Needs,2.0,3,미술치료,major
+3,1,전공선택,112203,미술치료임상사례연구Ⅰ,Art therapy Case Study,2.0,2,미술치료,major
+3,1,전공선택,112205,미술치료진단과평가,Art Therapy Diagnosis and Evaluation,2.0,2,미술치료,major
+3,1,전공선택,112206,미술치료표현기법Ⅰ(Creative Arts Methods),Art Materials Application,1.0,1.5,미술치료,major
+3,1,전공필수,112215,아동음악치료,Music Therapy for Children,2.0,3,음악치료,major
+3,1,전공필수,112216,음악치료실습Ⅰ,Music Therapy Clinical Practice Ⅰ,2.0,4,음악치료,major
+3,1,전공선택,112228,음악치료임상기법Ⅰ,Music Therapy Case Methods,1.0,1.5,음악치료,major
+3,1,전공선택,112231,음악치료임상사례연구I,Music Therapy Case Study,2.0,2,음악치료,major
+3,1,전공선택,112233,음악치료진단과평가,Music Therapy Diagnosis and Evaluation,2.0,2,음악치료,major
+3,2,전공필수,112212,청소년미술치료,Art Therapy for the Adult,2.0,3,미술치료,major
+3,2,전공선택,112200,미술치료실습Ⅱ,Art Therapy Clinical Practice Ⅱ,2.0,4,미술치료,major
+3,2,전공선택,112204,미술치료임상사례연구Ⅱ,Art therapy Case Study Ⅱ,2.0,2,미술치료,major
+3,2,전공선택,112207,미술치료표현기법Ⅱ,Creative Arts Methods Ⅱ,1.0,1.5,미술치료,major
+3,2,전공필수,112214,성인음악치료,Music Therapy for the Adult,2.0,3,음악치료,major
+3,2,전공선택,112217,음악치료실습Ⅱ,Music Therapy Clinical Practice Ⅱ,2.0,4,음악치료,major
+3,2,전공선택,112230,음악치료임상기법Ⅱ,Music Theray Case Methods,1.0,1.5,음악치료,major
+3,2,전공선택,112232,음악치료임상사례연구Ⅱ,Music Therapy Case Study Ⅱ,2.0,2,음악치료,major
+4,1,전공선택,113908,예술치료세미나,Arts Therapy Seminar,3.0,4,,major
+4,1,전공선택,112201,미술치료인턴십Ⅰ,Art Therapy Field Internship and Supervision,2.0,4,미술치료,major
+4,1,전공선택,112211,집단미술치료,Group Art Therapy,2.0,3,미술치료,major
+4,1,전공선택,113913,미술재활프로그램개발및평가Ⅰ,Program Research & assessment Methods of Art Therapy,2.0,2,미술치료,major
+4,1,전공선택,112234,즉흥연주,Clinical Improvisation Methods Guitar,2.0,4,음악치료,major
+4,1,전공선택,113926,음악재활인턴십Ⅰ,Music Therapy Field Internship and Supervision Ⅰ,2.0,4,음악치료,major
+4,1,전공선택,113932,집단음악재활,Group Music Therapy,2.0,3,음악치료,major
+4,2,전공선택,366316,상담심리학,Counseling Psychology,3.0,3,,major
+4,2,전공선택,112198,미술심리상담사윤리,Ethics of Art Therapy Counselor,2.0,2,미술치료,major
+4,2,전공선택,112202,미술치료인턴십Ⅱ,Art Therapy Field Internship and Supervision,2.0,4,미술치료,major
+4,2,전공선택,113914,미술재활프로그램개발및평가Ⅱ,Program Research & assessment Methods of Art Therapy Ⅱ,2.0,2,미술치료,major
+4,2,전공선택,112213,고급즉흥연주(Clinical Improvisation Methods)-(Keyboard)),,2.0,4,음악치료,major
+4,2,전공선택,113927,음악재활인턴십Ⅱ,Music Therapy Field Internship and Supervision Ⅱ,2.0,4,음악치료,major
+4,2,전공선택,113930,음악재활철학,Ethics & Philosophy of music Therapy,2.0,2,음악치료,major

@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113280,EHS개론,"ntroduction to environment, health, and safety",2.0,2,,major
+1,1,전공선택,113289,보건안전기초계산및실습,Basic Calculations in EHS and Practice,2.0,3,,major
+1,2,전공선택,112604,보건안전통계,Health and safety statistics,3.0,3,,major
+1,2,전공선택,113281,EHS물리화학기초및실습,Fundamentals of Physics and Chemistry in EHS and Practice,2.0,3,,major
+2,1,전공선택,113286,대기오염,Air Pollution Assessment and Management,2.0,2,,major
+2,1,전공선택,113291,산업보건학,Introduction to occupational health,2.0,2,,major
+2,1,전공선택,113292,산업생리학,Applied human physiology,2.0,2,,major
+2,1,전공선택,113296,수질오염,Water Pollution,2.0,2,,major
+2,1,전공선택,113299,작업안전관리,Work Safety Management,3.0,3,,major
+2,2,전공선택,100253,기초독성이론및실험동물관리론,Basic Toxicology and Experimental Animal Practice,3.0,4,,major
+2,2,전공선택,113288,물리화학적수처리,Physical and Chemical Water Treatment,2.0,2,,major
+2,2,전공선택,113290,산업보건안전환기,Industrial Ventilation,2.0,2,,major
+2,2,전공선택,113300,작업환경측정및실험,Occupational Environment Evaluation and Experiments,2.0,3,,major
+2,2,전공선택,113301,화학건설안전,"Chemical, Construction Safety",3.0,3,,major
+3,1,전공선택,101909,인간공학이론및실험,Human Factors Engineering,3.0,4,,major
+3,1,전공선택,113285,기계전기안전,Mechanical and electrical safety,3.0,3,,major
+3,1,전공선택,113287,대기오염방지기술,Industrial Ventilation,2.0,2,,major
+3,1,전공선택,113298,위해성평가,Risk Assessment,2.0,2,,major
+3,1,전공선택,160342,국소환기설계,Design of Local Exhaust Ventilation,3.0,3,,major
+3,2,전공선택,101269,근골격계질환관리,Management of Musculoskeletal Disorders,3.0,4,,major
+3,2,전공선택,101907,실내공기질평가및실험,Indoor Air Quality Assessment & Experiments,3.0,4,,major
+3,2,전공선택,113294,산업환경독성학,Occupational and environmental toxicology,2.0,2,,major
+3,2,전공선택,113295,생물학적수처리및실험,Biological Water Treatment and Experiment,3.0,4,,major
+3,2,전공선택,160332,유해물질분석및실험,Hazardous Materials Analysis,3.0,4,,major
+4,1,전공선택,113282,EHS법규,EHS Law,2.0,2,,major
+4,1,전공선택,113293,산업심리학,Industrial Psychology,2.0,2,,major
+4,1,전공선택,434422,상하수도공학,Water Supply and Sewerage,3.0,3,,major
+4,2,전공선택,113283,EHS설계,EHS Design,2.0,2,,major
+4,2,전공선택,113284,EHS역학실무,"Epidemiology practice on environment, health, and safety",2.0,2,,major
+4,2,전공선택,113297,연소공학,Combustion engineering,2.0,2,,major

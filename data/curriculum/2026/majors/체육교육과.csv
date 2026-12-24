@@ -1,0 +1,51 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,111093,체육교육론,Theory of Physical Education,2.0,2,,major
+1,1,전공선택,109506,유아체육,Physical Education for Young Children,2.0,2,,major
+1,1,전공선택,109641,건강교육,Health Education,2.0,2,,major
+1,1,전공선택,178223,육상경기1,Track and Field 1,1.0,2,,major
+1,1,전공선택,178254,기계체조1,Apparatus Gymnastics 1,1.0,2,,major
+1,2,전공선택,109502,노인체육,Elderly Sports,2.0,2,,major
+1,2,전공선택,109642,체육원리,Principles of Physical Education,2.0,2,,major
+1,2,전공선택,178224,육상경기2,Track and Field 2,1.0,2,,major
+1,2,전공선택,178325,기계체조2,Apparatus Gymnastics 2,1.0,2,,major
+1,2,전공선택,178869,댄스스포츠,Dance Sports,1.0,2,,major
+2,1,전공선택,108164,운동학습지도법,Motor Learning Training,2.0,2,,major
+2,1,전공선택,109643,기능해부학,Anatomy,2.0,2,,major
+2,1,전공선택,113555,체육사·철학,History and Philsophy of Physical Education,2.0,2,,major
+2,1,전공선택,178225,배구1,Volleyball 1,1.0,2,,major
+2,1,전공선택,178326,기계체조3,Apparatus Gymnastics 3,1.0,2,,major
+2,1,전공선택,178351,육상경기3,Track and Field 3,1.0,2,,major
+2,2,전공선택,102962,운동역학,Sports Biomechanics,3.0,3,,major
+2,2,전공선택,109499,운동실기,Physical Training,1.0,2,,major
+2,2,전공선택,109500,스포츠심리및운동학습,Sports Psychology and Sports Education,3.0,3,,major
+2,2,전공선택,109501,무용교육( Dance Education),,1.0,2,,major
+2,2,전공선택,110288,한국체육사,KOREAN SPORTS HISTORY,2.0,2,,major
+2,2,전공선택,178226,배구2,Volleyball 2,1.0,2,,major
+2,2,전공선택,178323,운동생리학,Exercise Physiology,3.0,3,,major
+3,1,전공선택,109646,운동동작분석,Movement Analysis,2.0,2,,major
+3,1,전공선택,111437,실용무용(캡스톤디자인),Commercial Dance(Capstone Design),1.0,2,,major
+3,1,전공선택,111440,학교체육현장의이해,Understanding of School Physical Education,1.0,1,,major
+3,1,전공선택,112182,체육교사윤리,Physical Education Teacher ethics,2.0,2,,major
+3,1,전공선택,112183,체육측정평가(캡스톤디자인),Measurement and Evaluation in Physical Education,3.0,3,,major
+3,1,전공선택,178217,수영1,Swimming 1,1.0,2,,major
+3,1,전공선택,178874,운동처방,Exercise Prescription,2.0,2,,major
+3,1,교직,103890,체육교과교육론,Physical Education Teaching Theory,3.0,3,,major
+3,2,전공선택,104962,특수체육,Specialized Physical Education,2.0,2,,major
+3,2,전공선택,109645,체육통계학,Sports Statistics,2.0,2,,major
+3,2,전공선택,115233,스포츠사회학(캡스톤디자인),Sports Sociology(Capstone Design),3.0,3,[DCU마스터],major
+3,2,전공선택,178218,수영2,Swimming 2,1.0,2,,major
+3,2,전공선택,178324,농구,Basketball,1.0,2,,major
+3,2,교직,105177,체육교과교재및연구법,Teaching Materials and Mehod in Physical Education,3.0,3,,major
+3,2,교직,105207,체육교과논리및논술,Logic and Discourse in Physical Education,2.0,2,,major
+4,1,전공선택,110286,축구,Soccer,1.0,2,,major
+4,1,전공선택,111091,체육교수법Ⅰ,Sports pedagogicsⅠ,2.0,2,,major
+4,1,전공선택,111438,여가레크레이션(캡스톤디자인),Leisure and Recreation(Capstone Design),2.0,2,,major
+4,1,전공선택,178359,트레이닝론,Theory of Training,2.0,2,,major
+4,1,전공선택,178867,배드민턴,Badminton,1.0,2,,major
+4,2,전공선택,109651,육상경기4,Track and Field 4,1.0,2,,major
+4,2,전공선택,109652,체조4,Gymnastics4,1.0,2,,major
+4,2,전공선택,111092,체육교수법Ⅱ,Sports pedagogicsⅡ,2.0,2,,major
+4,2,전공선택,113907,안전교육,Safety Training,1.0,2,,major

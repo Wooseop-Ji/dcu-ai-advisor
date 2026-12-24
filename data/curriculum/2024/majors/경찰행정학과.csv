@@ -1,0 +1,28 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,103565,경찰학개론1,Introduction to Police Science 1,3.0,3,,major
+1,1,전공선택,111135,헌법학개론,Introduction to the Constitution,3.0,3,,major
+1,1,전공선택,131101,법학개론,Introduction to Law,3.0,3,,major
+1,2,전공선택,103568,경찰학개론2,Introduction to Police Science Ⅱ,3.0,3,,major
+1,2,전공선택,131225,형법총론,Criminal Law,3.0,3,,major
+2,1,전공선택,101335,범죄학,Criminology,3.0,3,,major
+2,1,전공선택,104432,경찰학연습,Practices of Police Administration,3.0,3,,major
+2,1,전공선택,108664,범죄원인론,Cause of Crime,3.0,3,,major
+2,1,전공선택,131224,형법각론,Special Part of Criminal Law,3.0,3,,major
+2,2,전공선택,104434,형법연습,Criminal Law - Case Study,3.0,3,,major
+2,2,전공선택,107476,과학수사론,Theory of Forensic Science,3.0,3,,major
+2,2,전공선택,108665,범죄연구방법론,The Practice of Research in Criminology,3.0,3,,major
+2,2,전공선택,131326,형사소송법,Criminal Procedure,3.0,3,,major
+3,1,전공선택,101338,경찰행정법,Police Administrative Law,3.0,3,,major
+3,1,전공선택,104121,형사소송법연습,Criminal Procedure-Case Study,3.0,3,,major
+3,1,전공선택,109985,수사특강,Special Lecture of Investigation,3.0,3,,major
+3,1,전공선택,131353,형사정책,Criminal Policy,3.0,3,,major
+3,2,전공선택,101843,범죄심리학,Criminal Psychology,3.0,3,,major
+3,2,전공선택,103572,교정학,Theory of Correctional Administration,3.0,3,[DCU마스터],major
+3,2,전공선택,104438,경찰방범론,Crime Prevention Strategy of the Police,3.0,3,,major
+4,1,전공선택,111413,문제지향범죄예방론(캡스톤디자인),problem oriented crime prevention(capstone design),3.0,3,[DCU마스터],major
+4,1,전공선택,104124,민간경비론,Introduction to Private Security,3.0,3,,major
+4,2,전공선택,101750,경호학,Security Science,3.0,3,,major
+4,2,전공선택,104119,경찰행정학,Theory of Police Administration,3.0,3,,major

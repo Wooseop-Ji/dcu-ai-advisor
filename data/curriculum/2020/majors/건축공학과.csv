@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,109032,건축개론,Introduction to Architecture,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,110833,공학건축CAD1,Computer-aided architectural design for architecture engineering1,2.0,4,,major
+1,2,전공선택,101273,건축환경계획1,Architectural Environment Planning 1,3.0,3,,major
+1,2,전공선택,107079,건축재료학,Building Materials,3.0,3,,major
+1,2,전공선택,109043,건축구조역학실습,Structural Mechanics for Buildings,2.0,4,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,111187,공학건축CAD2,Computer-aided architectural design for architectural engineering 2,2.0,4,,major
+2,1,전공선택,101278,건축환경계획2,Architectural Environment Planning 2,3.0,3,,major
+2,1,전공선택,107083,건축재료실습,Practice for Building Materials,2.0,3,,major
+2,1,전공선택,109044,전산구조해석,Computational Structural Analysis,2.0,4,,major
+2,1,전공선택,149519,건축법규,Building Code,3.0,3,,major
+2,2,전공선택,101281,건축시공1,Building Construction 1,3.0,3,,major
+2,2,전공선택,109047,건축성능설계,Performance-Based Architectural Design,2.0,4,,major
+2,2,전공선택,111086,철근콘크리트구조1,Reinforced Concrete Structures1,3.0,3,,major
+2,2,전공선택,111186,건축설비1,Building Services and Equipment 1,3.0,3,,major
+3,1,전공선택,101284,건축시공2,Building Construction 2,3.0,3,,major
+3,1,전공선택,110826,공학BIM기초,Basic BIM for architectural engineering,2.0,4,,major
+3,1,전공선택,111359,철근콘크리트구조2,Reinforced Concrete Structures 2,3.0,3,,major
+3,1,전공선택,112971,건축설비2(캡스톤디자인),Building Services and Equipment 2 (Capstone Design),3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,104612,건설경영,Construction Management,3.0,3,,major
+3,2,전공선택,107532,건축적산,construction cost estimates,3.0,3,,major
+3,2,전공선택,112149,강구조설계(캡스톤디자인),Design of Steel Structures(Dapstone Design),3.0,3,,major
+3,2,전공선택,149509,환경친화건축,Sustainable Architecture,3.0,3,,major
+4,1,전공선택,111350,건축구조창의설계(캡스톤디자인),Creative Design of Architectural Structures(Capstone Design),3.0,3,,major
+4,1,전공선택,111356,스마트공정관리(캡스톤디자인),Smart Construction Planning(Capstone Design),2.0,4,,major
+4,1,전공선택,112970,시설물유지관리(캡스톤디자인),Facility Maintenance and Management(Capstone Design),3.0,3,,major
+4,2,전공선택,109050,현장실습,Practice by Internship,3.0,6,[현장],major
+4,2,전공선택,110832,공학BIM실무,Practical BIM for architectural engineering,2.0,4,,major
+4,2,전공선택,111184,건축실무1,Architectural Engineering Practice 1,1.0,1,,major
+4,2,전공선택,112277,건물성능통합설계(캡스톤디자인),Integrated design for building performance(Capstone Design),2.0,4,[DCU마스터],major

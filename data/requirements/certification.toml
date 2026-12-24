@@ -1,0 +1,887 @@
+# 졸업인증제 — 학점과 별개인 졸업요건. 미취득 시 다른 요건을 다 채워도 졸업 불가.
+# 손으로 옮긴 자료이므로 학과 사무실 안내와 다르면 그쪽이 우선.
+# 본인 충족 현황: e-Advisor → 학적 → 졸업 → 졸업인증제 확인 및 신청 (로그인 필요)
+#
+# 출처
+#   - 2027년 2월(2026학년도 전기) 졸업인증제 취득 신청방법 안내 (수업학적팀, 2026-12-11 게시)
+#     https://www.cu.ac.kr/plaza/notice/lesson (학사공지, 첨부 hwpx)
+#     → <표2> 학과지정요건 대상 학과와 적용 학번. 이 표에 없는 학과는 "학과지정요건이 없는 학과"
+#   - 학과별 세부 항목: 각 [department."<학과>"]의 source (2026-12-17 확인)
+#
+# 구조
+#   [department."<학과>"]           applies_from_year(이 학번부터 적용), source, note
+#   [[department."<학과>".areas]]   name, required(몇 개 이상), options(인정 항목)
+#   areas가 없으면 세부 항목을 못 찾은 것: 화면에 "학과지정요건" 한 칸(학생이 직접 체크)만 보인다.
+#   여기에 없는 학과는 학과지정요건 없음.
+#   (2026-12-17 areas 목록 구조로 변경, 학과지정요건 대상 학과 추가)
+
+[social_service]                 # 공통 요건 ① 사회봉사영역 (내국인 신입학, 2013학번 이후)
+total_hours = 32                 # 총 봉사활동 32시간 이상
+love_sharing_hours = 12          # 그중 사랑나눔봉사단 주관 봉사 12시간 이상
+exempt = ["편입생(2020학번 이후)", "외국인", "성인학습자"]
+
+[department."컴퓨터공학전공"]
+applies_from_year = 2019
+source = "https://com.cu.ac.kr/academics (학사안내 > 졸업규정, 2026-12-16 확인)"
+note = "학적변동(전과·전공배정·재입학)으로 교육과정 적용년도가 바뀌면 적용 여부도 바뀔 수 있음. 인정 자격증 목록이 '등'으로 끝남 — 전체 목록은 학과 사무실(053-850-2740) 확인"
+
+[[department."컴퓨터공학전공".areas]]
+name = "학과영역 1 — 어학·자격증"
+required = 1
+options = [
+  "공인어학 TOEIC 800 이상 또는 동급",
+  "정보처리기사", "정보보안기사", "리눅스마스터1급",
+  "CCNA/CCNP", "OCJP/OCA/OCP", "SQLP",
+  "게임기획/게임프로그래밍/게임그래픽전문가",
+  "TOPCIT 250점 이상",
+  "취업자",
+  "본교 대학원 입학 예정자",
+]
+
+[[department."컴퓨터공학전공".areas]]
+name = "학과영역 2 — SW개발·활용"
+required = 2                     # 학과 홈페이지 표기 "학과영역 2 · 2개 취득" (해석 확인 필요)
+options = [
+  "오픈소스 기반 산학협력 공동 프로젝트 구현 + 교내·외 전시",
+  "TOPCIT 2회 이상 응시 (3·4학년, 1회 응시 후 250점 이상 취득 시 인정)",
+]
+
+# ---- 아래는 학사공지 <표2>의 학과지정요건 대상 학과 (앱이 지원하는 학과만) ----
+# 의생명과학전공·생명화학전공·건축학과(5년제)는 공지에 있지만 앱 지원 학과가 아님
+
+[department."전기공학과"]
+applies_from_year = 2015
+source = "https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/8902/download/file/4964 (학과별 졸업인증제 학과지정요건 운영 내규 모음, 2022년 9월) · http://electric.cu.ac.kr/aboard/view.html?a_tname=aboard_list_notice&b_idx=318"
+note = "언어 1개 + 자격증 1개, 또는 기타 1개(충족 시 언어·자격증 면제). 전기공학전공 졸업인증제 운영 내규(2021.12.1 시행, 2015학년도 이후 입학생 중 2022년 2월 이후 졸업자부터)"
+checked = "2026-12-17"
+
+[[department."전기공학과".areas]]
+name = "학과영역 1 — 언어"
+required = 1
+options = [
+  "TOEIC 600점 이상",
+  "TOEIC Speaking 110점(Level 5) 이상",
+  "TEPS 480점 이상",
+  "OPIc IM1 이상",
+]
+
+[[department."전기공학과".areas]]
+name = "학과영역 2 — 자격증"
+required = 1
+options = [
+  "전기기사 또는 전기공사기사 필기 합격",
+  "전기산업기사 또는 전기공사산업기사 최종 합격",
+]
+
+[[department."전기공학과".areas]]
+name = "학과영역 3 — 기타"
+required = 1
+exempts_others = true
+options = [
+  "재학 중 취업 (건강보험득실확인서 제출)",
+  "대학원 석사 또는 석박사 진학 (타 대학 포함)",
+  "전공과목 72학점 이상 및 전체 평균평점 3.8 이상",
+]
+
+[department."스페인어중남미학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/8902/download/file/4964 (학과별 졸업인증제 학과지정요건 운영 내규 모음, 2022년 9월)"
+note = "유사 자격증은 학과 회의에서 결정. 운영 내규 2020.5.1 시행판"
+checked = "2026-12-17"
+
+[[department."스페인어중남미학과".areas]]
+name = "학과영역 — 자격증·기타 (영역 구분 없이)"
+required = 1
+options = [
+  "[자격증] DELE A2 이상",
+  "[자격증] MOS",
+  "[자격증] TOEIC 600점 이상",
+  "[기타] 학과 소정의 시험 통과 (회화, 문법, 강독, 작문)",
+]
+
+[department."호텔컨벤션학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/view/23330"
+note = "영역별 1개 이상. 그 외 외국어·직무경험·자격증은 학과회의를 거쳐 인정. 운영 내규 2023.1.16 시행판"
+checked = "2026-12-17"
+
+[[department."호텔컨벤션학과".areas]]
+name = "학과영역 1 — 언어"
+required = 1
+options = [
+  "재학 기간 정규 공인어학시험 5회 이상 응시",
+  "TOEIC 600점 이상",
+  "HSK 4급",
+  "JPT 540점 이상",
+  "JLPT N3",
+]
+
+[[department."호텔컨벤션학과".areas]]
+name = "학과영역 2 — 기타"
+required = 1
+options = [
+  "호텔 현장실습·인턴·아르바이트 160시간 이상 (학점 인정 현장실습 제외, 증빙 제출)",
+  "바리스타 자격증",
+  "항공예약 자격증",
+  "조주기능사",
+  "소믈리에 자격증",
+  "호텔서비스사",
+]
+
+[department."외식조리제과제빵학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/biomedi/cook/notice/view/2465 · https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/8902/download/file/4964"
+note = "외식·조리학과 졸업인증제 운영 내규(2021.4.1 시행). 자격증은 입학 후 취득한 것만 인정, 그 외 전공 관련 자격증은 학과 회의에서 결정"
+checked = "2026-12-17"
+
+[[department."외식조리제과제빵학과".areas]]
+name = "학과영역 — 언어·자격증·기타 (영역 구분 없이)"
+required = 1
+options = [
+  "[언어] TOEIC 500점 이상",
+  "[자격증] 국가공인자격증 1개 이상 (한식·양식·중식·일식·복어조리기능사, 제과·제빵·조주기능사, 위생사, 유통관리사 1·2·3급, 식품산업기사 등)",
+  "[자격증] 학과 전공 관련 민간자격증 3개 이상 (바리스타, 와인소믈리에, 푸드코디네이터, 외식경영지도사 등)",
+  "[기타] 학과 인정 기업형 산업체에서 2개월(320시간) 이상 실습",
+]
+
+[department."식품영양학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/biomedi/foodnutri/notice/view/20146"
+note = "운영 내규 2023.1.16 시행판"
+checked = "2026-12-17"
+
+[[department."식품영양학과".areas]]
+name = "학과영역 — 기타"
+required = 1
+options = [
+  "영양사 국가시험 모의고사 통과",
+  "식품영양학과 학술제 발표 1편 이상",
+  "인턴십(3개월 이상) 또는 4학년 2학기 취업",
+  "위생사·조리사·식품기사 중 1종",
+]
+
+[department."원예학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/8902/download/file/4964 (학과별 졸업인증제 학과지정요건 운영 내규 모음, 2022년 9월)"
+note = "운영 내규 2020.5.1 시행판"
+checked = "2026-12-17"
+
+[[department."원예학과".areas]]
+name = "학과영역 — 언어·자격증 (영역 구분 없이)"
+required = 1
+options = [
+  "[언어] TOEIC 400점 이상",
+  "[자격증] Q-net 등록 전공·전산 관련 국가자격증 (농업·임업·조경·환경·디자인·정보기술 종목, 정보처리기능사, 워드프로세서, 컴퓨터활용능력 1·2급)",
+  "[자격증] pqi.or.kr 등록 전산 관련 민간자격증 (예: ITQ)",
+  "[자격증] MOS",
+]
+
+[department."환경안전학전공"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/8902/download/file/4964 (학과별 졸업인증제 학과지정요건 운영 내규 모음, 2022년 9월)"
+note = "영역별 1개 이상. 운영 내규 2021.4.1 시행판"
+checked = "2026-12-17"
+
+[[department."환경안전학전공".areas]]
+name = "학과영역 1 — 언어"
+required = 1
+options = [
+  "TOEIC 400점 이상",
+  "제2외국어 최저수준 자격증 또는 시험 응시",
+]
+
+[[department."환경안전학전공".areas]]
+name = "학과영역 2 — 자격증"
+required = 1
+options = [
+  "산업기사 이상 전공 관련 전문자격증 1종 이상 (수질·대기·폐기물·토양환경, 산업안전, 자연생태복원기사, ISO14000 인증심사원, 환경영향평가사 등)",
+  "위 자격증 시험 2회 이상 응시",
+]
+
+[[department."환경안전학전공".areas]]
+name = "학과영역 3 — 기타"
+required = 1
+options = [
+  "학과포인트 25점 이상 (환경인의 밤·체육대회·학과MT·취업특강·학과 공식행사 참여 시 5점)",
+]
+
+[department."제약공학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/hoteltour/notice/8902/download/file/4964 (학과별 졸업인증제 학과지정요건 운영 내규 모음, 2022년 9월)"
+note = "운영 내규 개정(2023년 2월 졸업자부터)"
+checked = "2026-12-17"
+
+[[department."제약공학과".areas]]
+name = "학과영역 — 기타"
+required = 1
+options = [
+  "산업체·국가기관·학교연구실 등에서 교육·현장실습·연수 40시간 이상 수료",
+]
+
+[department."안경광학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/1684 (첨부: 졸업인증제 학과지정요건 시행학과 현황, 2021년 2월 기준)"
+note = "이수기준: 세부항목 3개 모두 충족. 출처는 '졸업인증제 학과지정요건 시행학과 현황'(2021년 2월 기준)으로 이후 개정 여부는 학과 사무실 확인"
+checked = "2026-12-17"
+
+[[department."안경광학과".areas]]
+name = "학과영역 — 기타 (3개 모두)"
+required = 3
+options = [
+  "산업계 요구 분야(조제 및 가공, 굴절검사 및 양안시, 콘택트렌즈) 업무능력 인증 — 학과장 명의 인증서 발급(3·4학년)",
+  "재학 중 교내실습 1회와 교외현장실습 1회 각각 이수(2·3·4학년)",
+  "캡스톤디자인 교과목 1과목 이상 이수",
+]
+
+[department."보건의료경영학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/1684 (첨부: 졸업인증제 학과지정요건 시행학과 현황, 2021년 2월 기준)"
+note = "2021년 2월 기준 현황표에는 옛 이름 '국제의료경영학과'로 실려 있음. 이후 개정 여부는 학과 사무실 확인"
+checked = "2026-12-17"
+
+[[department."보건의료경영학과".areas]]
+name = "학과영역 — 언어·기타 (영역 구분 없이)"
+required = 1
+options = [
+  "[언어] TOEIC 700점 이상",
+  "[언어] 제2외국어 (TOEIC 환산 700점 이상)",
+  "[기타] 학과 졸업논문",
+  "[기타] 공모전 출품 1회 이상",
+  "[기타] 취업자 (재직증명서·4대보험가입증명서 학과사무실 제출, 신청일 이후 입사자는 합격 사실 확인)",
+]
+
+[department."산업보건학전공"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/biomedi/safety/notice/view/2038"
+note = "학과 공지 '졸업인증제 구성 및 이수요건 안내'(2021-05-07). 영역별 1개 이상"
+checked = "2026-12-17"
+
+[[department."산업보건학전공".areas]]
+name = "학과영역 1 — 언어"
+required = 1
+options = [
+  "TOEIC 400점 이상 또는 그에 준하는 공인외국어성적",
+  "외국어교육원 외국어강좌 2과목 이상 이수 (학기 중 10주, 방학 중 4주)",
+  "국가공인 한자자격증",
+  "글쓰기말하기센터 교육프로그램 이수",
+]
+
+[[department."산업보건학전공".areas]]
+name = "학과영역 2 — 자격증 (1종)"
+required = 1
+options = [
+  "가스기사",
+  "가스산업기사",
+  "건설안전기사",
+  "건설안전산업기사",
+  "누설비파괴검사기사",
+  "대기환경기사",
+  "대기환경산업기사",
+  "방사선비파괴검사기능사",
+  "방사선비파괴검사기사",
+  "방사선비파괴검사산업기사",
+  "사무자동화산업기사",
+  "산업안전기사",
+  "산업안전산업기사",
+  "산업위생관리기사",
+  "산업위생관리산업기사",
+  "소방설비(기계,전기)기사",
+  "소방설비(기계,전기)산업기사",
+  "소음진동기사",
+  "소음진동산업기사",
+  "수질환경기사",
+  "수질환경산업기사",
+  "실험동물기술원",
+  "와전류비파괴검사기사",
+  "워드프로세서 1·2급",
+  "인간공학기사",
+  "컴퓨터활용능력 1·2급",
+]
+
+[department."문헌정보학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/1684 (첨부: 졸업인증제 학과지정요건 시행학과 현황, 2021년 2월 기준)"
+note = "2021년 2월 기준 현황표에는 옛 이름 '도서관학과'로 실려 있음. 이후 개정 여부는 학과 사무실 확인"
+checked = "2026-12-17"
+
+[[department."문헌정보학과".areas]]
+name = "학과영역 — 언어·자격증 (영역 구분 없이)"
+required = 1
+options = [
+  "[언어] TOEIC 600점 이상",
+  "[자격증] 독서지도사",
+  "[자격증] 컴퓨터활용능력 2급 이상",
+  "[자격증] 그 외 전공 유관 자격증 (학과교수회의에서 인정 여부 결정)",
+]
+
+[department."정치외교학과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/1684 (첨부: 졸업인증제 학과지정요건 시행학과 현황, 2021년 2월 기준)"
+note = "영역별 1개 이상. 2021년 2월 기준 현황표. 이후 개정 여부는 학과 사무실 확인"
+checked = "2026-12-17"
+
+[[department."정치외교학과".areas]]
+name = "학과영역 1 — 언어"
+required = 1
+options = [
+  "TOEIC 또는 교내 모의토익 600점 이상",
+  "외국어교육원·사설학원 토익 관련 1개 교과목 수강 또는 1년간 학과 영어동아리 활동",
+]
+
+[[department."정치외교학과".areas]]
+name = "학과영역 2 — 자격증"
+required = 1
+options = [
+  "MOS",
+  "컴퓨터활용능력 2급 이상",
+  "사회조사분석사 2급 이상",
+]
+
+[department."수학교육과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/teacher/mathed/notice/view/20700"
+note = "졸업인증제 운영 내규 개정안(2024.11.1 시행, 2025년 2월 졸업대상자부터)"
+checked = "2026-12-17"
+
+[[department."수학교육과".areas]]
+name = "학과영역 — 언어·기타 (영역 구분 없이)"
+required = 1
+options = [
+  "[언어] TOEIC 700점 이상",
+  "[기타] 컴퓨터활용능력 2급 이상",
+  "[기타] 데이터분석 준전문가 자격증",
+  "[기타] 한국사능력검정시험 3급 이상",
+  "[기타] 재학 중 수학 교구 체험 및 학술제 2회 이상 참여",
+]
+
+[department."패션디자인과"]
+applies_from_year = 2017
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/1684 (첨부: 졸업인증제 학과지정요건 시행학과 현황, 2021년 2월 기준)"
+note = "20학번 이후 기준(17~19학번은 영역 1만). 영역 2 이수가 어려우면 학과회의를 거쳐 준하는 시험으로 대체 가능. 2021년 2월 기준 현황표"
+checked = "2026-12-17"
+
+[[department."패션디자인과".areas]]
+name = "학과영역 1 — 졸업작품·논문 (1개 이상)"
+required = 1
+options = [
+  "졸업작품 패션쇼",
+  "졸업작품 전시",
+  "학과 졸업논문",
+]
+
+[[department."패션디자인과".areas]]
+name = "학과영역 2 — 반드시 이수"
+required = 2
+options = [
+  "교외 현장실습 1회 이상 이수",
+  "캡스톤디자인 교과목 1과목 이상 이수",
+]
+
+[department."IT경영전공"]
+applies_from_year = 2018
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/16845"
+note = "경영학부 졸업인증제 운영 내규(2023.1.16 시행). 목록에 없는 관련 자격증은 학과회의에서 인정 여부 판단"
+checked = "2026-12-17"
+
+[[department."IT경영전공".areas]]
+name = "학과영역 — 자격증 (2개 이상)"
+required = 2
+options = [
+  "전자상거래관리사",
+  "ITQ",
+  "전자상거래운용사",
+  "정보처리기사",
+  "산업기사",
+  "경영지도사",
+  "물류관리사",
+  "유통관리사",
+  "MOS MASTER (엑셀 포함)",
+  "사무자동화산업기사",
+  "ERP관리사",
+  "컴퓨터활용능력 1·2급",
+]
+
+[department."의료재활학과"]
+applies_from_year = 2018
+source = "https://academics.cu.ac.kr/home/board/biomedi/bme/notice/view/4512"
+note = "옛 학과 이름(의공학과·의료공학과) 졸업인증제 운영 내규(2023.1.16 일괄개정, 18학번부터) 기준. 현재 학과 기준과 같은지는 학과 사무실 확인"
+checked = "2026-12-17"
+
+[[department."의료재활학과".areas]]
+name = "학과영역 — 언어·자격증·기타 (영역 구분 없이)"
+required = 1
+options = [
+  "[언어] TOEIC 600점 이상",
+  "[언어] TOEFL(iBT) 70점 이상",
+  "[언어] JLPT·HSK 응시",
+  "[자격증] 정보처리기사",
+  "[자격증] 정보처리산업기사",
+  "[자격증] ITQ",
+  "[자격증] 임상코디네이터",
+  "[자격증] 의무기록사",
+  "[자격증] 컴퓨터활용능력 2급",
+  "[기타] 의공기사·의학물리사·비파괴기사·전기기사 1차 합격",
+]
+
+[department."방사선학과"]
+applies_from_year = 2018
+source = "https://academics.cu.ac.kr/home/board/biomedi/radiology/notice/view/6581"
+note = "2021학년도 후기 졸업인증제 안내문(학과지정요건 적용 학생용) 기준. 이후 개정 여부는 학과 사무실 확인"
+checked = "2026-12-17"
+
+[[department."방사선학과".areas]]
+name = "학과영역 — 언어"
+required = 1
+options = [
+  "TOEIC 600점 이상",
+  "TOEIC Speaking 레벨 6 이상",
+  "TOEFL(iBT) 60점 이상",
+  "교양영어 6학점 이상 이수 (교양필수 포함, 인정 과목은 학과 목록)",
+]
+
+[department."일어일문학과"]
+applies_from_year = 2019
+source = "https://academics.cu.ac.kr/home/board/globalbiz/Japanese/notice/view/20207"
+note = "JLPT는 졸업예정 연도 여름 시험까지 취득해야 함. 2024학년도 전기 졸업예정자 안내(2024-10-11)"
+checked = "2026-12-17"
+
+[[department."일어일문학과".areas]]
+name = "학과영역 — 언어"
+required = 1
+options = [
+  "JLPT N2 이상 (졸업일 기준 2년 이내 성적)",
+  "JLPT N2 미취득 시 JPT 700점 이상 (JLPT 응시 증명 첨부)",
+  "위 둘 다 미취득 시 학과 자체 일본어능력인증시험 통과 (JLPT·JPT 응시 증명 첨부)",
+]
+
+[department."스마트IoT전공"]
+applies_from_year = 2019
+source = "https://com.cu.ac.kr/academics (학사안내 > 졸업규정, 2026-12-17 확인)"
+note = "컴퓨터공학전공과 같은 학부 공통 기준(학부 홈페이지 졸업규정, 2026.11 판). 인정 자격증 목록이 '등'으로 끝남 — 전체 목록은 학부 사무실 확인"
+checked = "2026-12-17"
+
+[[department."스마트IoT전공".areas]]
+name = "학과영역 1 — 어학·자격증"
+required = 1
+options = [
+  "공인어학 TOEIC 800 이상 또는 동급",
+  "정보처리기사",
+  "정보보안기사",
+  "리눅스마스터1급",
+  "CCNA/CCNP",
+  "OCJP/OCA/OCP",
+  "SQLP",
+  "게임기획/게임프로그래밍/게임그래픽전문가",
+  "TOPCIT 250점 이상",
+  "취업자",
+  "본교 대학원 입학 예정자",
+]
+
+[[department."스마트IoT전공".areas]]
+name = "학과영역 2 — SW개발·활용"
+required = 2
+options = [
+  "오픈소스 기반 산학협력 공동 프로젝트 구현 + 교내·외 전시",
+  "TOPCIT 2회 이상 응시 (3·4학년, 1회 응시 후 250점 이상 취득 시 인정)",
+]
+
+[department."IT운영관리전공"]
+applies_from_year = 2019
+source = "2027년 2월 졸업인증제 취득 신청방법 안내 <표2> (학사공지 2026-12-11)"
+note = "학과지정요건 대상(19학번 이후)이지만 공개 페이지에서 세부 항목을 찾지 못함. 같은 학부 컴퓨터공학전공 기준과 같을 수 있으나 확인 안 됨 — 학부 사무실 확인"
+checked = "2026-12-17"
+
+[department."사이버보안전공"]
+applies_from_year = 2019
+source = "https://com.cu.ac.kr/academics (학사안내 > 졸업규정, 2026-12-17 확인)"
+note = "컴퓨터공학전공과 같은 학부 공통 기준(학부 홈페이지 졸업규정, 2026.11 판). 인정 자격증 목록이 '등'으로 끝남 — 전체 목록은 학부 사무실 확인"
+checked = "2026-12-17"
+
+[[department."사이버보안전공".areas]]
+name = "학과영역 1 — 어학·자격증"
+required = 1
+options = [
+  "공인어학 TOEIC 800 이상 또는 동급",
+  "정보처리기사",
+  "정보보안기사",
+  "리눅스마스터1급",
+  "CCNA/CCNP",
+  "OCJP/OCA/OCP",
+  "SQLP",
+  "게임기획/게임프로그래밍/게임그래픽전문가",
+  "TOPCIT 250점 이상",
+  "취업자",
+  "본교 대학원 입학 예정자",
+]
+
+[[department."사이버보안전공".areas]]
+name = "학과영역 2 — SW개발·활용"
+required = 2
+options = [
+  "오픈소스 기반 산학협력 공동 프로젝트 구현 + 교내·외 전시",
+  "TOPCIT 2회 이상 응시 (3·4학년, 1회 응시 후 250점 이상 취득 시 인정)",
+]
+
+[department."게임공학전공"]
+applies_from_year = 2019
+source = "https://com.cu.ac.kr/academics (학사안내 > 졸업규정, 2026-12-17 확인)"
+note = "컴퓨터공학전공과 같은 학부 공통 기준(학부 홈페이지 졸업규정, 2026.11 판). 인정 자격증 목록이 '등'으로 끝남 — 전체 목록은 학부 사무실 확인"
+checked = "2026-12-17"
+
+[[department."게임공학전공".areas]]
+name = "학과영역 1 — 어학·자격증"
+required = 1
+options = [
+  "공인어학 TOEIC 800 이상 또는 동급",
+  "정보처리기사",
+  "정보보안기사",
+  "리눅스마스터1급",
+  "CCNA/CCNP",
+  "OCJP/OCA/OCP",
+  "SQLP",
+  "게임기획/게임프로그래밍/게임그래픽전문가",
+  "TOPCIT 250점 이상",
+  "취업자",
+  "본교 대학원 입학 예정자",
+]
+
+[[department."게임공학전공".areas]]
+name = "학과영역 2 — SW개발·활용"
+required = 2
+options = [
+  "오픈소스 기반 산학협력 공동 프로젝트 구현 + 교내·외 전시",
+  "TOPCIT 2회 이상 응시 (3·4학년, 1회 응시 후 250점 이상 취득 시 인정)",
+]
+
+[department."무용학과"]
+applies_from_year = 2019
+source = "2027년 2월 졸업인증제 취득 신청방법 안내 <표2> (학사공지 2026-12-11)"
+note = "학과지정요건 대상(19학번 이후)이지만 공개 페이지에서 세부 항목을 찾지 못함 — 학과 사무실 확인"
+checked = "2026-12-17"
+
+[department."경영학과"]
+applies_from_year = 2021
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/20230"
+note = "A에서 1개 이상 또는 B에서 2개 이상 (둘 중 하나). 목록에 없는 경영학 관련 자격증은 학과회의에서 인정 여부 판단. 경영학과 졸업인증제 운영 내규(2021.5.1 시행, 2023.1.16 일괄개정)"
+checked = "2026-12-17"
+
+[[department."경영학과".areas]]
+name = "학과영역 A — 자격증 (1개 이상)"
+required = 1
+exempts_others = true
+options = [
+  "AFPK",
+  "CFP",
+  "경영지도사",
+  "은행FP(자산관리사)",
+  "한경TESAT 1급",
+  "매경TEST 최우수등급",
+  "신용분석사",
+  "투자자산운용사",
+  "컴퓨터활용능력 1급",
+  "전산세무 1급",
+  "전산세무 2급",
+  "FAT 1급",
+  "물류관리사",
+]
+
+[[department."경영학과".areas]]
+name = "학과영역 B — 자격증 (2개 이상)"
+required = 2
+exempts_others = true
+options = [
+  "MOS MASTER",
+  "ITQ",
+  "사무자동화산업기사",
+  "컴퓨터활용능력 2급",
+  "증권투자권유대행인",
+  "펀드투자권유대행인",
+  "전자상거래운용사",
+  "ERP정보관리사",
+  "은행텔러",
+  "한경TESAT 2·3급",
+  "매경TEST 우수등급",
+  "전산회계 1급",
+  "전산회계 2급",
+  "FAT 2급",
+  "유통관리사 2·3급",
+  "사회조사분석사 2급",
+  "전자상거래관리사 2급",
+  "검색광고마케터 1급",
+  "인터넷마케팅지도사",
+  "구글 애즈(Ads) 인증",
+  "구글 애널리틱스(GAIQ)",
+]
+
+[department."회계세무학과"]
+applies_from_year = 2021
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/10152 (학과별 졸업인증제 운영 내규 모음)"
+note = "A에서 1개 이상 또는 B에서 2개 (둘 중 하나). 회계세무학과 졸업인증제 운영 내규(2021.5.1 시행)"
+checked = "2026-12-17"
+
+[[department."회계세무학과".areas]]
+name = "학과영역 A — 자격증 (1개 이상)"
+required = 1
+exempts_others = true
+options = [
+  "공인회계사 1차 시험 합격",
+  "세무사 1차 시험 합격",
+  "재경관리사",
+  "전산세무회계 1급",
+  "전산회계운용사 1급",
+]
+
+[[department."회계세무학과".areas]]
+name = "학과영역 B — 자격증 (2개 이상)"
+required = 2
+exempts_others = true
+options = [
+  "전산회계 1·2급",
+  "전산세무회계 2급",
+  "전산회계운용사 2급",
+  "ERP실무 1·2급",
+  "FAT 1·2급",
+  "TAT 1·2급",
+  "기업회계 1·2·3급",
+  "세무회계 1·2·3급",
+  "컴퓨터활용능력 1·2급",
+  "MOS MASTER",
+]
+
+[department."소프트웨어융합학과"]
+applies_from_year = 2021
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/10152 (학과별 졸업인증제 운영 내규 모음)"
+note = "기타 국내외 공인 자격증은 학과교수회의에서 인정. 소프트웨어융합학과 졸업인증제 운영 내규(2020.11.1 시행, 21학번부터)"
+checked = "2026-12-17"
+
+[[department."소프트웨어융합학과".areas]]
+name = "학과영역 1 — 언어·자격증·기타 (1개 이상)"
+required = 1
+options = [
+  "[언어] TOEIC 600점 이상 또는 동일 수준 공인어학 (JPT 등)",
+  "[자격증] TOPCIT 250점 이상",
+  "[자격증] 리눅스마스터 1급",
+  "[자격증] 정보처리기사",
+  "[자격증] 전자계산기(조직응용)기사",
+  "[자격증] 정보관리기술사·컴퓨터시스템응용기술사",
+  "[자격증] 인터넷정보관리사 1급",
+  "[자격증] OCJP / OCA / OCP",
+  "[자격증] SQLP / SQLD(SQLsP)",
+  "[자격증] 정보기술프로젝트관리전문가·정보시스템감리사",
+  "[자격증] 경영빅데이터분석사 1·2급",
+  "[자격증] ADP / ADsP",
+  "[자격증] DAP / DAsP",
+  "[자격증] AWS",
+  "[자격증] 인공지능 전문가",
+  "[기타] 전공 관련 기관에서 160시간 이상 현장실습",
+  "[기타] 취업자 또는 본교 대학원 입학 예정자",
+]
+
+[[department."소프트웨어융합학과".areas]]
+name = "학과영역 2 — SW개발·활용 (모두)"
+required = 2
+options = [
+  "오픈소스 기반 산학협력 프로젝트 구현 + 교내·외 전시회 출품",
+  "TOPCIT 2회 이상 응시 (3·4학년, 1회 응시 후 250점 이상이면 추가 응시 면제)",
+]
+
+[department."AI빅데이터공학과"]
+applies_from_year = 2021
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/10152 (학과별 졸업인증제 운영 내규 모음)"
+note = "인공지능·빅데이터공학과 졸업인증제 운영 내규(2020.11.1 시행, 21학번부터)는 TOEIC 600 기준이지만 학부 홈페이지(com.cu.ac.kr) 요약은 TOEIC 800이라 서로 다름 — 학과 사무실 확인 필요"
+checked = "2026-12-17"
+
+[[department."AI빅데이터공학과".areas]]
+name = "학과영역 1 — 언어·자격증·기타 (1개 이상)"
+required = 1
+options = [
+  "[언어] TOEIC 600점 이상 또는 동일 수준 공인어학 (JPT 등)",
+  "[자격증] TOPCIT 250점 이상",
+  "[자격증] 리눅스마스터 1급",
+  "[자격증] 정보처리기사",
+  "[자격증] 전자계산기(조직응용)기사",
+  "[자격증] 정보관리기술사·컴퓨터시스템응용기술사",
+  "[자격증] 인터넷정보관리사 1급",
+  "[자격증] OCJP / OCA / OCP",
+  "[자격증] SQLP / SQLD(SQLsP)",
+  "[자격증] 정보기술프로젝트관리전문가·정보시스템감리사",
+  "[자격증] 사회조사분석사 1·2급",
+  "[자격증] 경영빅데이터분석사 1·2급",
+  "[자격증] ADP / ADsP",
+  "[자격증] DAP / DAsP",
+  "[자격증] AWS",
+  "[자격증] 인공지능 전문가",
+  "[기타] 전공 관련 기관에서 160시간 이상 현장실습",
+  "[기타] 취업자 또는 본교 대학원 입학 예정자",
+]
+
+[[department."AI빅데이터공학과".areas]]
+name = "학과영역 2 — SW개발·활용 (모두)"
+required = 2
+options = [
+  "오픈소스 기반 산학협력 프로젝트 구현 + 교내·외 전시회 출품",
+  "TOPCIT 2회 이상 응시 (3·4학년, 1회 응시 후 250점 이상이면 추가 응시 면제)",
+]
+
+[department."역사교육과"]
+applies_from_year = 2021
+source = "https://academics.cu.ac.kr/home/board/globalbiz/biz/notice/view/10152 (학과별 졸업인증제 운영 내규 모음)"
+note = "역사교육과 졸업인증제 운영 내규(2022.9.1 시행, 21학번부터)"
+checked = "2026-12-17"
+
+[[department."역사교육과".areas]]
+name = "학과영역 — 기타"
+required = 1
+options = [
+  "정기답사 재학 중 8회 가운데 절반(4회) 이상 참여 (국가재난·학과 사정·지병으로 불참한 회차는 제외)",
+]
+
+[department."군사학과"]
+applies_from_year = 2022
+source = "https://academics.cu.ac.kr/home/board/social/military/notice/view/31492"
+note = "영역 1·2를 모두 채우거나, 기타 영역을 채우면 영역 1·2 면제. 군사학과 졸업인증제 운영 내규(2026.6.1 시행 개정판)"
+checked = "2026-12-17"
+
+[[department."군사학과".areas]]
+name = "학과영역 1 — 자격증"
+required = 1
+options = [
+  "국민체력인증평가 3급 이상",
+  "한국사능력검정 3급 이상",
+]
+
+[[department."군사학과".areas]]
+name = "학과영역 2 — 자격증"
+required = 1
+options = [
+  "워드프로세서 2급 이상",
+  "컴퓨터활용능력 2급 이상",
+  "PC활용능력평가시험(PCT) 500점 이상",
+]
+
+[[department."군사학과".areas]]
+name = "학과영역 3 — 기타"
+required = 1
+exempts_others = true
+options = [
+  "장교·부사관·군무원 등 취업 (선발시험 최종 합격 증빙)",
+]
+
+[department."부동산경영학과"]
+applies_from_year = 2022
+source = "https://justinusopencollege.cu.ac.kr/v2/UploadFiles/bulletin/ds0221/1.77423196402E_13001.pdf (유스티노자유대학 졸업인증제 안내, 2026-12-17 확인)"
+note = "유스티노자유대학 자체 학사 규정. 인정 프로그램: 단과대학·학과 공식행사(학과설명회 등), 학과주관 특강(부동산 관련 특강), 학과동아리 활동 — 지정 프로그램 외에는 인정 불가. 사회봉사는 12시간(편입생 면제). 수도자·장애학생지원센터 인정 장애학생은 졸업인증제 면제"
+checked = "2026-12-17"
+social_service = { total_hours = 12, love_sharing_hours = 0 }
+
+[[department."부동산경영학과".areas]]
+name = "학과영역 — 학과 지정 비교과 프로그램 이수"
+required = 1
+options = [
+  "학과 지정 비교과 프로그램 12시간 이상 이수 (편입생 9시간)",
+]
+
+[department."복지서비스학과"]
+applies_from_year = 2022
+source = "https://justinusopencollege.cu.ac.kr/v2/UploadFiles/bulletin/ds0221/1.77423196402E_13001.pdf (유스티노자유대학 졸업인증제 안내, 2026-12-17 확인)"
+note = "유스티노자유대학 자체 학사 규정. 인정 프로그램: 단과대학·학과 공식행사(학과설명회 등), 학과주관 특강(복지서비스학과 현장실무자 및 교과목 관련 특강), 학과동아리 활동 — 지정 프로그램 외에는 인정 불가. 사회봉사는 12시간(편입생 면제). 수도자·장애학생지원센터 인정 장애학생은 졸업인증제 면제"
+checked = "2026-12-17"
+social_service = { total_hours = 12, love_sharing_hours = 0 }
+
+[[department."복지서비스학과".areas]]
+name = "학과영역 — 학과 지정 비교과 프로그램 이수"
+required = 1
+options = [
+  "학과 지정 비교과 프로그램 12시간 이상 이수 (편입생 9시간)",
+]
+
+[department."상담심리학과"]
+applies_from_year = 2022
+source = "https://justinusopencollege.cu.ac.kr/v2/UploadFiles/bulletin/ds0221/1.77423196402E_13001.pdf (유스티노자유대학 졸업인증제 안내, 2026-12-17 확인)"
+note = "유스티노자유대학 자체 학사 규정. 인정 프로그램: 단과대학·학과 공식행사(학과설명회 등), 학과주관 특강(상담심리학 현장실무자 및 교과목 관련 특강), 학과동아리 활동 — 지정 프로그램 외에는 인정 불가. 사회봉사는 12시간(편입생 면제). 수도자·장애학생지원센터 인정 장애학생은 졸업인증제 면제"
+checked = "2026-12-17"
+social_service = { total_hours = 12, love_sharing_hours = 0 }
+
+[[department."상담심리학과".areas]]
+name = "학과영역 — 학과 지정 비교과 프로그램 이수"
+required = 1
+options = [
+  "학과 지정 비교과 프로그램 12시간 이상 이수 (편입생 9시간)",
+]
+
+[department."경찰탐정학과"]
+applies_from_year = 2022
+source = "https://justinusopencollege.cu.ac.kr/v2/UploadFiles/bulletin/ds0221/1.77423196402E_13001.pdf (유스티노자유대학 졸업인증제 안내, 2026-12-17 확인)"
+note = "유스티노자유대학 자체 학사 규정. 인정 프로그램: 단과대학·학과 공식행사(학과설명회 등), 학과주관 특강(경찰, 탐정 및 민간경비 관련 특강), 학과동아리 활동 — 지정 프로그램 외에는 인정 불가. 사회봉사는 12시간(편입생 면제). 수도자·장애학생지원센터 인정 장애학생은 졸업인증제 면제"
+checked = "2026-12-17"
+social_service = { total_hours = 12, love_sharing_hours = 0 }
+
+[[department."경찰탐정학과".areas]]
+name = "학과영역 — 학과 지정 비교과 프로그램 이수"
+required = 1
+options = [
+  "학과 지정 비교과 프로그램 12시간 이상 이수 (편입생 9시간)",
+]
+
+[department."창업경영학과"]
+applies_from_year = 2022
+source = "https://justinusopencollege.cu.ac.kr/v2/UploadFiles/bulletin/ds0221/1.77423196402E_13001.pdf (유스티노자유대학 졸업인증제 안내, 2026-12-17 확인)"
+note = "유스티노자유대학 자체 학사 규정. 인정 프로그램: 단과대학·학과 공식행사(학과설명회 등), 학과주관 특강(창업 관련 특강), 학과동아리 활동 — 지정 프로그램 외에는 인정 불가. 사회봉사는 12시간(편입생 면제). 수도자·장애학생지원센터 인정 장애학생은 졸업인증제 면제"
+checked = "2026-12-17"
+social_service = { total_hours = 12, love_sharing_hours = 0 }
+
+[[department."창업경영학과".areas]]
+name = "학과영역 — 학과 지정 비교과 프로그램 이수"
+required = 1
+options = [
+  "학과 지정 비교과 프로그램 12시간 이상 이수 (편입생 9시간)",
+]
+
+[department."바이오융합학과"]
+applies_from_year = 2022
+source = "https://justinusopencollege.cu.ac.kr/v2/UploadFiles/bulletin/ds0221/1.77423196402E_13001.pdf (유스티노자유대학 졸업인증제 안내, 2026-12-17 확인)"
+note = "유스티노자유대학 자체 학사 규정. 인정 프로그램: 단과대학·학과 공식행사(학과설명회 등), 학과주관 특강(바이오융합 관련 특강), 학과동아리 활동 — 지정 프로그램 외에는 인정 불가. 사회봉사는 12시간(편입생 면제). 수도자·장애학생지원센터 인정 장애학생은 졸업인증제 면제"
+checked = "2026-12-17"
+social_service = { total_hours = 12, love_sharing_hours = 0 }
+
+[[department."바이오융합학과".areas]]
+name = "학과영역 — 학과 지정 비교과 프로그램 이수"
+required = 1
+options = [
+  "학과 지정 비교과 프로그램 12시간 이상 이수 (편입생 9시간)",
+]
+
+[department."보건안전학과"]
+applies_from_year = 2023
+source = "2027년 2월 졸업인증제 취득 신청방법 안내 <표2> (학사공지 2026-12-11)"
+note = "학과지정요건 대상(23학번 이후)이고 '보건안전학과 졸업인증제 운영 내규'가 있지만 공개 페이지에서 본문을 찾지 못함 — 세부 항목은 학과 사무실 확인"
+checked = "2026-12-17"
+
+[department."기계공학과"]
+applies_from_year = 2023
+source = "http://mech.cu.ac.kr/bbs/board.php?bo_table=sub5_1&wr_id=98"
+note = "전공 관련 여부는 학과 회의에서 판단. 학과 공지 '기계공학과 학과 졸업인증 기준'"
+checked = "2026-12-17"
+
+[[department."기계공학과".areas]]
+name = "학과영역 — 기타·언어·자격증 (영역 구분 없이)"
+required = 1
+options = [
+  "[기타] 전공 관련 기업체 취업",
+  "[기타] 대학원 진학",
+  "[언어] TOEIC 600점 이상 / HSK 5급 이상 / JPT 550점 이상 / JLPT 3급 이상",
+  "[자격증] 전공 관련 국가기술·기능 분야 기사 필기시험 합격",
+]
+
+[department."미래자동차공학과"]
+applies_from_year = 2023
+source = "2027년 2월 졸업인증제 취득 신청방법 안내 <표2> (학사공지 2026-12-11) · http://ae.cu.ac.kr/bbs/board.php?bo_table=sub5_1&wr_id=111"
+note = "학과지정요건 대상(23학번 이후)이고 '미래자동차공학과 졸업인증제 운영 내규'가 있지만 공개 페이지에서 본문을 찾지 못함 — 세부 항목은 학과 사무실 확인"
+checked = "2026-12-17"
+
+[department."생활체육학과"]
+applies_from_year = 0           # 공지: "2026년 2월 졸업생부터" — 앱의 모든 학번(2022~)에 해당
+source = "2027년 2월 졸업인증제 취득 신청방법 안내 <표2> (학사공지 2026-12-11)"
+note = "2026년 2월 졸업생부터 적용. 공개 페이지에서 세부 항목을 찾지 못함 — 학과 사무실 확인"
+checked = "2026-12-17"
+

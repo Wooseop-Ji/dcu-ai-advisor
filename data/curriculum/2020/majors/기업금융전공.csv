@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공선택,143123,경영학원론,Principles of Management,3.0,3,,school
+1,1,전공선택,146126,경영정보학원론,Principles of Management Information Systems,3.0,3,,school
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,2,전공선택,109631,미래경영과융합기술,Future Management and Convergence Technology,3.0,3,,school
+1,2,전공선택,144121,회계원리,Principles of Accounting,3.0,3,,school
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+2,1,전공선택,108991,세법개론,Introduction of Tax Law,3.0,3,,school
+2,1,전공선택,143224,재무관리,Financial Management,3.0,3,,school
+2,1,전공선택,110618,경영조사방법론,Business Research and Statistics,3.0,3,,school
+2,2,전공선택,108992,금융기관이해,Understanding Financial Institutions,3.0,3,,school
+2,2,전공선택,109013,원가관리회계,Cost and Managerial Accounting,3.0,3,,school
+2,2,전공선택,145228,조직행동론,Organizational Behavior,3.0,3,,school
+2,2,전공선택,110619,e-비즈니스이해,Understanding E-Business,3.0,3,,school
+2,2,전공선택,143222,마케팅원론,Principles of Marketing,3.0,3,,school
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,108993,금융과자금결제,Financial market and Money settlement system,3.0,3,,major
+3,1,전공선택,108997,재무회계,Financial Accounting,3.0,3,,major
+3,1,전공선택,143329,투자론,Investments,3.0,3,,major
+3,1,전공선택,143356,소비자행동론,Consumer Behavior,3.0,3,,major
+3,2,전공선택,108998,기업재무,Corporate finance,3.0,3,,major
+3,2,전공선택,110613,기업금융정보관리론,Information Management for Business,3.0,3,,major
+3,2,전공선택,110614,경영조직론,Bussines Organization Theory,3.0,3,,major
+3,2,전공선택,111266,사업성분석(캡스톤디자인),Engineering Economic Analysis(Capstone Design),3.0,3,,major
+3,2,전공선택,145421,경영분석,Business Analysis,3.0,3,[DCU마스터],major
+4,1,전공선택,102215,경영전략론,Corporate Strategy,3.0,3,,major
+4,1,전공선택,108996,금융영업실무,Practices of Banking,3.0,3,[DCU마스터],major
+4,2,전공선택,108999,기업가치평가실무,Practice of Business valuation,3.0,3,[DCU마스터],major

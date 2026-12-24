@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,110685,식물자원,Plant Resource,2.0,3,,major
+1,1,전공선택,111079,조경학의이해,Introduction to Landscape Architecture,2.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,111078,조경제도,Landscape Drawing Practice,2.0,3,,major
+1,2,전공선택,423214,서양조경사,History of Western Landscape Architecture,2.0,2,,major
+2,1,전공필수,108703,측량실습,Surveying Practice,2.0,4,,major
+2,1,전공선택,110689,환경조사분석,Environmental Survey&Analysis,2.0,2,,major
+2,1,전공선택,110690,조경CAD실습,Landscape Architecture CAD Practice,2.0,4,,major
+2,1,전공선택,111073,조경기본구상,Landscape Concept Plan,2.0,3,,major
+2,1,전공선택,423221,정원설계,Landscape Garden Design,2.0,3,,major
+2,2,전공선택,108704,조경구조,Landscape Engineering,3.0,3,,major
+2,2,전공선택,110764,조경기본계획,Landscape Basic Planning,3.0,4,,major
+2,2,전공선택,110961,생태복원공사,Ecological Restoration,3.0,4,,major
+2,2,전공선택,111077,조경식재설계,Landscape Planting Design,3.0,4,,major
+3,1,전공필수,108466,환경재생설계연구,Research for Environmental Regeneration Design,3.0,4,[DCU마스터],major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공필수,123108,동양조경사,History of Oriental Landscape Architecture,3.0,3,,major
+3,1,전공선택,108700,조경적산,Landscape Estimation,3.0,4,,major
+3,1,전공선택,111023,이용관리,Landscape use management,3.0,3,,major
+3,1,전공선택,111036,일반식재공사,A study of Landscape Planting,2.0,3,,major
+3,1,전공선택,111074,조경기본설계,Landscape Basic Planning,3.0,4,[DCU마스터],major
+3,2,전공선택,104447,단지공학,Site Engineering for Landscape Architects,3.0,3,[DCU마스터],major
+3,2,전공선택,110659,병해관리,Landscape Disease Management,2.0,2,,major
+3,2,전공선택,111075,조경시설물공사,Landscape Facilities Construction,3.0,4,,major
+3,2,전공선택,111076,조경시설설계,Landscape Facilities Design,2.0,4,,major
+3,2,전공선택,111285,입체조경공사,Techniques of Solid Revegetation,3.0,4,,major
+4,1,전공선택,108702,조경설계프레젠테이션,Presentation for Landscape Architecture,2.0,3,[DCU마스터],major
+4,1,전공선택,110658,조경공무관리,Landscape Administration,3.0,4,,major
+4,1,전공선택,110660,충해관리,Landscape Insect Management,2.0,2,,major
+4,2,전공선택,110661,사진실습,Photography Practice,2.0,4,,major
+4,2,전공선택,111160,환경재생계획,Practice of Environmental Regeneration,3.0,4,[DCU마스터],major

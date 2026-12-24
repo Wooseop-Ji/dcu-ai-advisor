@@ -1,0 +1,30 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,104404,사법입문,Introduction to Private Law,3.0,3,,major
+1,1,전공선택,104406,공법입문,Introduction to Public Law,3.0,3,,major
+1,2,전공선택,104405,형법입문,Introduction to Criminal Law,3.0,3,,major
+1,2,전공선택,110536,법과사회,Law and society,3.0,3,,major
+2,1,전공선택,104408,기본권론,Fundamental Rights,3.0,3,,major
+2,1,전공선택,131106,민법총칙,The General Provisions of the Civil Law,3.0,3,,major
+2,1,전공선택,131225,형법총론,Criminal Law,3.0,3,,major
+2,2,전공선택,108733,형법각칙의구조와이해,Understanding Individual Provisions of Criminal Act,3.0,3,,major
+2,2,전공선택,108734,형사소송의구조와이론,Structure & Theory of Criminal Procedure,3.0,3,,major
+2,2,전공선택,108735,통치구조론,Introduction to the Government Construction,3.0,3,,major
+2,2,전공선택,131226,물권법,The Law of Reality,3.0,3,,major
+2,2,전공선택,431313,행정법총론,Administrative Law-Generals,3.0,3,,major
+3,1,전공선택,107480,형사소송실무사례연구,Practical case studies on criminal procedure,3.0,3,,major
+3,1,전공선택,110470,형사법사례연습,Case Studies on Criminal Law,3.0,3,,major
+3,1,전공선택,131325,채권총론,The General Provisions of the Law of Obligation,3.0,3,,major
+3,1,전공선택,431323,행정법각론,Administrative Law-Details,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,108470,현대재판실무의이론과정책,Theory and Policy of Current Judicial Practice,3.0,3,[DCU마스터],major
+3,2,전공선택,104419,헌법재판론,Constitutional Procedure,3.0,3,,major
+3,2,전공선택,131324,채권각론,The Discussion of Details of the Law of Obligation,3.0,3,,major
+3,2,전공선택,131334,친족상속법,Family Law,3.0,3,,major
+4,1,전공선택,107485,민사소송의이론과실제,Theory and practice in civil procedure,3.0,3,[DCU마스터],major
+4,1,전공선택,108737,민사소송의이론과실제봉사실습,Practice in Civil Procedure's Theory & Job,1.0,2,,major
+4,1,전공선택,112174,노동법,Labour Law,3.0,3,,major
+4,2,전공선택,131353,형사정책,Criminal Policy,3.0,3,[DCU마스터],major
+4,2,전공선택,431423,헌법연습,Case Studies on Constitutional Law,3.0,3,,major

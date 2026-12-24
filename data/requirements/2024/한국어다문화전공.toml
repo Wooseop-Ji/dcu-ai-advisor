@@ -1,0 +1,12 @@
+# fetch_dcu.py 가 [별표1] 학과(전공)별 계열 및 이수학점 기준표에서 자동 생성
+# 열 이름은 원문 표 머리행을 '/'로 이은 것. 원문: data/raw/2024/rules_tables.txt
+year = 2024
+department = "한국어다문화전공"
+field = "인문사회"
+graduation_credits = 110
+
+[major]
+"단수" = 60
+"복수/주전공" = 39
+"복수/복수전공타" = 39
+"부전공타" = 21

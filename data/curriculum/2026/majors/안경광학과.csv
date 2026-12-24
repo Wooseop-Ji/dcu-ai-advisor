@@ -1,0 +1,47 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,108861,콘텍트렌즈학및실습1,Contact Lens & Practices 1,2.0,4,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113868,시각과인지,Visual Perception,2.0,4,,major
+1,2,전공선택,107296,재료화학,Material Chemistry,2.0,2,,major
+1,2,전공선택,108206,시과학개론,Introductionof Vision Science,3.0,3,,major
+1,2,전공선택,108862,콘텍트렌즈학및실습2,Contact Lens & Practices 1,2.0,4,,major
+1,2,전공선택,108868,안경물리,Optical Physics,3.0,3,,major
+1,2,전공선택,109633,기초안경제조학,Basic Eye Glasses Manufacturing,2.0,4,,major
+2,1,전공필수,104694,시기해부생리학1,Ocular Anatomy & Physiology 1,3.0,3,,major
+2,1,전공선택,104693,안광학기기학,Optometric Instrumentation,3.0,3,,major
+2,1,전공선택,104695,기하광학1,Geometric Optics 1,3.0,3,,major
+2,1,전공선택,104697,물리광학1,Physical Optics 1,2.0,2,,major
+2,1,전공선택,108866,안경조제가공학1,Opthalmic Dispensing 1,2.0,4,,major
+2,1,전공선택,109634,안경제조학1,Eye Glasses Manufacturing1,2.0,4,,major
+2,2,전공필수,104699,안경광학1,Ocular Optics 1,3.0,3,,major
+2,2,전공선택,104701,물리광학2,Physical Optics 2,2.0,2,,major
+2,2,전공선택,104702,기하광학2,Geometric Optics 2,3.0,3,,major
+2,2,전공선택,104703,시기해부생리학2,Ocular Anatomy & Physiology 2,3.0,3,,major
+2,2,전공선택,108859,안기능검사및실습1,Clinical Refraction and Practices 1,2.0,4,,major
+2,2,전공선택,108867,안경조제가공학2,Opthalmic Dispensing 2,2.0,4,,major
+3,1,전공선택,104707,안과학1,Ophthalmology 1,3.0,3,,major
+3,1,전공선택,104708,안경재료학1,Optometric Materials 1,3.0,3,,major
+3,1,전공선택,104710,안경광학2,Ocular Optics 2,3.0,3,,major
+3,1,전공선택,106826,시과학(캡스톤디자인),Vision Science(Capstone Design),2.0,4,[DCU마스터],major
+3,1,전공선택,108860,안기능검사및실습2,Clinical Refraction and Practices 2,2.0,4,,major
+3,2,전공선택,104714,안경재료학2,Optometric Materials 2,3.0,3,,major
+3,2,전공선택,104715,안경광학3,Ocular Optics 3,3.0,3,,major
+3,2,전공선택,104716,안과학2,Ophthalmology 2,3.0,3,,major
+3,2,전공선택,108863,양안시검사및실습1,Binocular Vision and Practices 1,2.0,4,,major
+4,1,전공선택,104718,의료관계법규,Medical Related Laws,2.0,2,,major
+4,1,전공선택,107061,임상실습1,Clinical Traning 1,2.0,4,,major
+4,1,전공선택,108864,양안시검사및실습2,Binocular Vision and Practices 2,2.0,4,,major
+4,1,전공선택,113867,광공학,Optical Engineering,2.0,2,,major
+4,1,전공선택,114605,안경사현장실습1,Optometric Clinical Practice 1,3.0,6,[현장],major
+4,1,전공선택,114606,안경사현장실습1-1,Optometric Clinical Practice 1-1,3.0,6,[현장],major
+4,2,전공선택,107062,임상실습2,Clinical Traning 2,2.0,4,,major
+4,2,전공선택,113869,안경실무,Clinical Practice,2.0,4,,major
+4,2,전공선택,113870,안과병원실무,Eyecare Clinic Practice,2.0,4,,major
+4,2,전공선택,114607,안경사현장실습2,Optometric Clinical Practice 2,3.0,6,[현장],major
+4,2,전공선택,114608,안경사현장실습2-1,Optometric Clinical Practice 2-1,3.0,6,[현장],major
+1,0,크로스리스팅,114680,한국생활에티켓,Korean Culture and Etiquette,2.0,2,크로스리스팅(인터내셔널학부),major
+1,1,크로스리스팅,114620,신경해부학,Neuroanatomy,3.0,3,크로스리스팅(재활치료전공),major
+1,1,크로스리스팅,114621,인체운동학,Human Kinesiology,3.0,3,크로스리스팅(재활치료전공),major
+1,1,크로스리스팅,114725,바이오메디전공탐색,Understanding Biomedical Fields,1.0,1,크로스리스팅(바이오메디대학자율학부),major

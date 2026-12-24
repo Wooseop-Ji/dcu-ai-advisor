@@ -1,0 +1,44 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+2,1,전공선택,109056,전산기계제도,Computer Aided Mechanical Drawing,1.0,2,,school
+2,1,전공선택,315250,고체역학1,Solid Mechanics 1,3.0,3,,school
+2,1,전공선택,110523,공학수학및연습,Engineering Mathematics and Practices,2.0,3,,school
+2,2,전공선택,107587,동역학및연습,Dynamics and Practices,3.0,4,,school
+2,2,전공선택,108165,기초전기회로및실습,Introduction to Electric Circuits and Lab,3.0,4,,school
+2,2,전공선택,108166,생산공학,Manufacturing Engineering,3.0,3,,school
+2,2,전공선택,315251,고체역학2,Solid Mechanics 2,3.0,3,,school
+2,2,전공선택,315272,자동차구조및실습,Automotive System and Lab,3.0,4,,school
+2,2,전공선택,112120,토이디자인랩,Toy Design Lab,3.0,4,,school
+3,1,전공선택,108167,기계진동학및실습,Mechanical Vibration and Lab,3.0,4,,major
+3,1,전공선택,110902,기계설계및실습,Mechanical Design and Lab,3.0,4,,major
+3,1,전공선택,110997,역설계공학(캡스톤디자인),Reverse Engineering(Capstone Design),3.0,4,,major
+3,1,전공선택,315201,열역학,Thermodynamics,3.0,3,,major
+3,1,전공선택,316323,기구학,Kinematics,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,103591,기계공작법,Manufacturing Processes,3.0,3,,major
+3,2,전공선택,108170,자동차재료,Automotive Materials,3.0,3,,major
+3,2,전공선택,108171,자동차샤시,Automotive Chassis,3.0,3,,major
+3,2,전공선택,110986,심화설계프로젝트(캡스톤디자인),Advanced Engineering Design(Capstone Design),3.0,4,[DCU마스터],major
+3,2,전공선택,315263,유체역학,Fluid Mechanics,3.0,3,,major
+4,1,전공선택,111098,캡스톤종합설계(캡스톤디자인),Capstone Design(Capstone Design),3.0,4,[DCU마스터],major
+4,1,전공선택,315314,내연기관,Internal Combustion Engine,3.0,3,,major
+4,1,전공선택,315341,자동제어및실습,Automatic Control and Lab,3.0,4,,major
+4,1,전공선택,315363,차체설계,Automotive Body Design,3.0,3,,major
+4,1,전공선택,316322,로보틱스,Robotics,3.0,3,,major
+4,2,전공선택,102391,FEM및실습,Finite Element Method and Lab,3.0,4,,major
+4,2,전공선택,102511,CAD/CAM및실습,Computer Aided Design / Computer Aided Manufacturing Lab,3.0,4,,major
+4,1,크로스리스팅,103591,기계공작법,Manufacturing Processes,3.0,3,크로스리스팅(기계시스템전공),major
+4,1,크로스리스팅,108175,시스템제어및실습,System Control and Lab,3.0,4,크로스리스팅(기계시스템전공),major
+4,1,크로스리스팅,108179,피로파괴,Fatigue Failure,3.0,3,크로스리스팅(자동차생산전공),major
+4,1,크로스리스팅,108185,생산자동화시스템및실습,Factory Automation System and Lab,3.0,4,크로스리스팅(기계시스템전공),major
+4,1,크로스리스팅,109053,전산구조최적설계및실습,Compuer-Aided Structural Optimization and Lab,3.0,4,크로스리스팅(기계시스템전공),major
+4,1,크로스리스팅,109057,신뢰성공학,Reliability Engineering,3.0,3,크로스리스팅(자동차생산전공),major
+4,1,크로스리스팅,111098,캡스톤종합설계(캡스톤디자인),Capstone Design(Capstone Design),3.0,4,크로스리스팅(기계시스템전공),major
+4,1,크로스리스팅,314417,단조및프레스성형,Forging and Sheet Metal Forming,3.0,3,크로스리스팅(자동차생산전공),major
+4,1,크로스리스팅,317361,용접및금속열처리,Welding and Heat Treatment,3.0,3,크로스리스팅(자동차생산전공),major
+4,2,크로스리스팅,105417,가상공학설계및시뮬레이션,Virtual Engineering Design and Simulation,3.0,4,크로스리스팅(기계시스템전공) [DCU마스터],major
+4,2,크로스리스팅,108186,유공압공학,Hydraulics and Pneumatics Engineering,3.0,3,크로스리스팅(자동차생산전공),major
+4,2,크로스리스팅,109054,하이브리드구동시스템의이해및실습,Introduction to Hybrid Drive System and Lab,3.0,4,크로스리스팅(기계시스템전공) [DCU마스터],major
+4,2,크로스리스팅,109145,CIM및생산최적화,Computer Integrated Manufacturing and Optimization,3.0,4,크로스리스팅(자동차생산전공),major

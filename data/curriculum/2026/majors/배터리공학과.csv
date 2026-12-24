@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108754,일반화학,General Chemistry,3.0,3,,major
+1,1,전공선택,113423,배터리전기기초및실습I,Battery Electric Basics and Laboratory Ⅰ,2.0,3,,major
+1,1,전공선택,114489,배터리화학실험I,Chemistry Laboratory for Battery I,1.0,2,,major
+1,2,전공선택,113425,배터리전기기초및실습II,Battery Electric Basics and Laboratory II,2.0,3,,major
+1,2,전공선택,114486,배터리공학기초,Fundamentals of Battery Engineering,3.0,3,,major
+1,2,전공선택,114490,배터리화학실험II,Chemistry Laboratory for Battery II,1.0,2,,major
+2,1,전공선택,112652,세라믹공학,Ceramic Engineering,3.0,3,,major
+2,1,전공선택,113436,전기화학및실험I,Theory and Experiment in Electrochemistry I,2.0,3,,major
+2,1,전공선택,114482,무기소재및실험,Inorganic Materials and Laboratory,3.0,4,,major
+2,1,전공선택,114495,유기소재및실험,Organic Materials and Manufacturing I,3.0,4,,major
+2,2,전공선택,113437,전기화학및실험II,Theory and Experiment in Electrochemistry II,2.0,3,,major
+2,2,전공선택,114485,반도체세라믹스,Physical Ceramics,3.0,3,,major
+2,2,전공선택,114494,양극소재및공정,Cathode Materials and Manufacturing,3.0,4,,major
+2,2,전공선택,114496,음극소재및공정,Anode Materials and Manufacturing,3.0,4,,major
+3,1,전공선택,113413,리튬이차전지,Lithium Secondary Cell,3.0,3,,major
+3,1,전공선택,114481,고분자신소재,Advanced Polymer Materials,3.0,3,,major
+3,1,전공선택,114483,박막공학,Thin Film Engineering,3.0,5,,major
+3,1,전공선택,115283,이차전지나노구조및분석(캡스톤디자인),Nanostructure and Analysis in Rechargeable Batteries(Capstone Design),3.0,4,,major
+3,2,전공선택,114484,박막이차전지제조공정,Thin Film Secondary Battery Fabrication Process,3.0,5,,major
+3,2,전공선택,114492,수소연료전지,Hydrogen fuel cell,3.0,3,,major
+3,2,전공선택,114498,화학위험물관리,Chemical Hazardous Materials Management,3.0,3,,major
+3,2,전공선택,114873,복합분리막소재및공정,Composite Separator Materials and Manufacturing Process,3.0,4,,major
+4,1,전공선택,113440,차세대이차전지(캡스톤디자인),Next-generation Secondary Battery(Capstone Design),2.0,3,,major
+4,1,전공선택,114488,배터리전기안전,Electrical safety for battery,2.0,2,,major
+4,1,전공선택,114497,전고체배터리(캡스톤디자인),All-Solid-State Batteries(Capstone Design),3.0,4,,major
+4,2,전공선택,113441,태양전지공정(캡스톤디자인),Photovoltaic Cell and Laboratory (Capstone Design),3.0,4,,major
+4,2,전공선택,114487,배터리성능평가및리사이클(캡스톤디자인),Battery Performance Evaluation and Recycle (Capstone Design),2.0,3,,major
+4,2,전공선택,114491,소재분석및평가,Materials Analysis and Evaluation,2.0,2,,major
+1,0,크로스리스팅,114943,리튬배터리입문,Basics of lithium battery technology,3.0,3,크로스리스팅(교무처),major
+1,1,크로스리스팅,114135,공학기초(화학),Introduction to Engineering(Chemistry),3.0,3,크로스리스팅(창의융합대학),major

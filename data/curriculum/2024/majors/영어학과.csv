@@ -1,0 +1,40 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107578,기초영어회화1,Basic English Conversation1,2.0,4,,major
+1,1,전공선택,111848,기초영어강독1,Basic English Reading Comprehension 1,2.0,2,,major
+1,1,전공선택,111850,기초영어듣기,Basic English Listening Comprehension,2.0,2,,major
+1,2,전공선택,107579,기초영어회화2,Basic English Conversation2,2.0,4,,major
+1,2,전공선택,111849,기초영어강독2,Basic English Reading Comprehension 2,2.0,2,,major
+1,2,전공선택,112284,글로벌문화에티켓,Global Culture Etiquette,2.0,2,,major
+2,1,전공선택,103097,영어문장연습,Practice in English Sentence Structure,2.0,2,,major
+2,1,전공선택,104307,비즈니스영어입문,Business English,2.0,2,,major
+2,1,전공선택,111857,영미사회와문화,British and American Society and Culture,3.0,3,,major
+2,1,전공선택,111863,일상·업무영어의이해,Understanding Daily life and Workplace English,3.0,3,,major
+2,1,전공선택,113167,기초시사영어,Basic English on Current Affairs,2.0,2,,major
+2,1,전공선택,113175,영어회화연습1,English Conversation Practice 1,2.0,4,,major
+2,2,전공선택,104308,영어청취연습,English Listening,3.0,3,,major
+2,2,전공선택,111864,호텔·관광영어,Hotel and Tourism English,2.0,2,,major
+2,2,전공선택,113176,영어회화연습2,English Conversation Practice 2,2.0,4,,major
+2,2,전공선택,113833,실용영어문법,Practical English Grammar,3.0,3,,major
+2,2,전공선택,113839,영어의구성과원리,The structure and principles of the English language,3.0,3,,major
+3,1,전공선택,108962,영어의역사,History of English,3.0,3,,major
+3,1,전공선택,113170,실무영어회화1,English Conversation for Business 1,2.0,4,,major
+3,1,전공선택,113838,영어영상번역,English Audiovisual Translation,3.0,3,,major
+3,2,전공선택,111852,뉴스미디어영어의이해,Understanding News Media English,3.0,3,,major
+3,2,전공선택,113171,실무영어회화2,English Conversation for Business 2,2.0,4,,major
+3,2,전공선택,113174,영어프레젠테이션연습,English Presentation Practice,2.0,4,,major
+3,2,전공선택,115086,실무협상영어(캡스톤디자인),Business Negotiation in English(Capstone Design),3.0,3,,major
+4,1,전공선택,111853,비즈니스영어문서작성,Business Writing in English,3.0,3,,major
+4,1,전공선택,113169,비즈니스영어회화,Business English Conversation,2.0,4,,major
+4,1,전공선택,113172,영어면접연습,English Interview Practice,2.0,4,,major
+4,2,전공선택,111846,기업취업영어,Job Preparation English,3.0,3,,major
+4,2,전공선택,113173,영어토론연습,Discussion and Debates in English,2.0,4,,major
+4,2,전공선택,113840,영어통번역연습,Introduction to Translation and Interpretation,3.0,3,,major
+1,0,크로스리스팅,114302,한국어듣기읽기1,Korean Listening and Reading1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114303,한국어말하기쓰기1,Korean Speaking and Writing1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114304,한국어어휘문법1,Korean Vocabulary and Grammar1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114305,한국문화1,Korean Culture1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114306,기초한국어,Basic Korean,3.0,4,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major

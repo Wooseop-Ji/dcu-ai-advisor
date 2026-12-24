@@ -1,0 +1,53 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,102925,피아노전공실기,Piano Major,2.0,4,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,104144,피아노기초반주법1,Basic Accompanying 1,2.0,2,,major
+1,1,전공선택,106565,연주법1-1,Perfomance1-1,1.0,2,,major
+1,1,전공선택,111146,화성학1,Harmony 1,2.0,2,,major
+1,1,전공선택,182113,음악개론,Introduction to Music,2.0,2,,major
+1,2,전공필수,382114,피아노전공실기,Piano Major 1-2,2.0,4,,major
+1,2,전공선택,106566,연주법1-2,Perfomance1-2,1.0,2,,major
+1,2,전공선택,111094,초견연구,Sight-Reading,2.0,2,,major
+1,2,전공선택,112279,특수아동피아노교육,Piano Pedagogy for Children with Special Needs,2.0,2,,major
+2,1,전공필수,182221,피아노전공실기,Piano Major 2-1,2.0,4,,major
+2,1,전공필수,106567,연주법2-1,Perfomance2-1,1.0,2,,major
+2,1,전공선택,102566,시창청음,Sight-Singing and Ear-Training,2.0,2,,major
+2,1,전공선택,110965,성악반주법,Vocal Piano Accompaniment,2.0,2,,major
+2,2,전공필수,182222,피아노전공실기,Piano Major 2-2,2.0,4,,major
+2,2,전공필수,106568,연주법2-2,Perfomance2-2,1.0,2,,major
+2,2,전공선택,110903,기악반주법,Instrumental Piano Accompaniment,2.0,2,,major
+2,2,전공선택,111095,초급피아노지도법,Piano pedagogy Ⅰ : Beginner,2.0,2,,major
+2,2,전공선택,112184,교과악기지도법,Music Curriculum Instrument Teaching Method,2.0,3,,major
+2,2,전공선택,182128,시창청음2,Sight-Singing and Ear-Training 2,2.0,2,,major
+3,1,전공필수,182321,피아노전공실기,Piano Major 3-1,2.0,4,,major
+3,1,전공필수,106569,연주법3-1,Perfomance,1.0,2,,major
+3,1,전공선택,110927,멀티예술교육법,Multi Art Education Method,2.0,2,,major
+3,1,전공선택,111081,중급피아노지도법,Piano Pedagogy Ⅱ : Intermediate,2.0,2,,major
+3,1,전공선택,182365,피아노문헌1,Piano Literature 1,2.0,2,,major
+3,1,전공선택,185233,서양음악사,History of Western Music,2.0,2,,major
+3,1,전공선택,382231,건반화성1,Keyboard Harmony 1,2.0,3,,major
+3,1,교직,103902,음악교과교육론,Theory of Curriculum,3.0,3,,major
+3,2,전공필수,182322,피아노전공실기,Piano Major 3-2,2.0,4,,major
+3,2,전공필수,106570,연주법3-2,Perfomance3-2,1.0,2,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,110923,디지털피아노클래스,Digital Piano Class,2.0,2,,major
+3,2,전공선택,111442,음악융합현장실습(캡스톤디자인)Ⅰ,Music Convergence Field Exercise (Capstone design) Ⅰ,2.0,3,,major
+3,2,전공선택,182366,피아노문헌2,Piano Literature 2,2.0,2,,major
+3,2,전공선택,382232,건반화성2,Keyboard Harmony 2,2.0,3,,major
+3,2,교직,105181,음악교과교재및연구법,Instruction Planning & Teaching Practice,3.0,3,,major
+3,2,교직,105212,음악교과논리및논술,Music Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공필수,182421,피아노전공실기,Piano Major 4-1,2.0,4,,major
+4,1,전공선택,102842,국악개론,Introduction to Traditional Korean Music,2.0,2,,major
+4,1,전공선택,111443,음악융합현장실습(캡스톤디자인)Ⅱ,Music Convergence Field Exercise (Capstone design),2.0,3,,major
+4,1,전공선택,382413,피아노앙상블1,Piano Ensemble 1,3.0,3,[DCU마스터],major
+4,2,전공필수,182422,피아노전공실기,Piano Major 4-2,2.0,4,,major
+4,2,전공선택,104149,음악분석및형식론,Analysis of Music and Musical Form,2.0,2,,major
+4,2,전공선택,111441,고급피아노지도법,Piano Pedagogy Ⅲ : Advanced,2.0,2,[DCU마스터],major
+4,2,전공선택,382414,피아노앙상블2,Piano Ensemble 2,3.0,3,[DCU마스터],major
+1,2,크로스리스팅,111147,화성학2,Harmony 2,2.0,2,크로스리스팅(성악과),major
+3,2,크로스리스팅,104141,음악교수법,Teaching Method of Music,3.0,3,크로스리스팅(성악과),major
+3,2,크로스리스팅,384366,서양음악사2,History of Western Music 2,2.0,2,크로스리스팅(관현악과),major
+4,1,크로스리스팅,108771,합창·합주지도법,Teaching Method of Chorus & Orchestra,2.0,2,크로스리스팅(관현악과),major
+4,2,크로스리스팅,102838,국악실기,Practice of Korean Classical Music,2.0,2,크로스리스팅(관현악과),major

@@ -1,0 +1,51 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,101221,국어학개론,Introduction to Korean Linguistics,3.0,3,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105504,한국문학의이해,Understanding of Korean Literature,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,105761,한국어교육학개론,Introduction to Korean Language Education,3.0,3,,major
+1,2,전공선택,105765,한국의전통문화,Korean Traditional Culture,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공필수,401221,한국어문법론,Studies in Korean Grammar,3.0,3,,major
+2,1,전공선택,101560,언어학개론,Introduction to Linguistics,3.0,3,,major
+2,1,전공선택,105759,한국어어문규범,Norm of Korean Language,3.0,3,,major
+2,1,전공선택,111230,한국현대소설의이해,Korea modern understanding of novel,3.0,3,,major
+2,1,전공선택,101223,국문학개론,Introduction to Korean Literature,3.0,3,국어국문,major
+2,1,전공선택,108048,한국현대문화의흐름,The flow of contemporary korean culture,3.0,3,국어국문,major
+2,2,전공필수,401312,한국어음운론,Korean Phonolgy,3.0,3,,major
+2,2,전공선택,102094,구비문학의이해,Understanding on Korean Folklores,3.0,3,,major
+2,2,전공선택,108049,한국현대시의이해,Korea modern understanding of poetry,3.0,3,,major
+2,2,전공선택,104249,의사소통교육론,Theories in Communication Education,3.0,3,국어국문,major
+2,2,전공선택,108050,유교문화와예절,Confucian culture and manners,3.0,3,국어국문,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,101252,현대문학사,History of Modern Korean Literature,3.0,3,,major
+3,1,전공선택,105763,한국어발음교육론,Theories in Korean Pronunciation Education,3.0,3,,major
+3,1,전공선택,105787,"한국어이해교육법(듣기,읽기)",Teaching Comprehension of Korean Language,3.0,3,,major
+3,1,전공선택,401311,한국어의미론,Korean Semantics,3.0,3,,major
+3,1,전공선택,102095,논술과독서지도법,Teaching Method of Essay Writing and Reading,3.0,3,국어국문,major
+3,1,전공선택,108051,한국인의삶과구비문학,Korean life and supporting literature,3.0,3,국어국문,major
+3,1,전공선택,108052,한국문자의원리,The principle of the korean alphabet,3.0,3,국어국문,major
+3,2,전공선택,105762,한국어어휘교육론,Theories in Korean Vocabulary Education,3.0,3,,major
+3,2,전공선택,105786,한국문화교육론,Theories in Korean Culture Education,3.0,3,,major
+3,2,전공선택,105790,"한국어표현교육법(말하기,쓰기)",Korean Language Expression,3.0,3,,major
+3,2,전공선택,105792,한국어문법교육론,Theories in Korean Grammar Education,3.0,3,,major
+3,2,전공선택,101323,국문학사,History of Korean Literature,3.0,3,국어국문,major
+3,2,전공선택,101356,고소설론,Studies in Ancient Korean Novel,3.0,3,국어국문,major
+3,2,전공선택,108053,현대문학의비평,Critique of modern literature,3.0,3,국어국문,major
+3,2,전공선택,105796,한국어교재론,Textbook and Teaching Method of Korean,3.0,3,한국어교육,major
+4,"1,2",전공선택,107952,한국어교육실습,Practicum in Korean Language Teaching,3.0,4,,major
+4,1,전공선택,105789,한국어사,History of Korean Language,3.0,3,,major
+4,1,전공선택,105791,한국현대문화비평,Studies in Korean Contemporary Culture,3.0,3,,major
+4,1,전공선택,104100,고전문학강독,Reading in Korean Classical Literature,3.0,3,국어국문,major
+4,1,전공선택,104248,희곡교육론,Theories in Teaching Korean Drama,3.0,3,국어국문,major
+4,1,전공선택,105798,외국어습득론,Foreign Language Acquisition,3.0,3,한국어교육,major
+4,2,전공선택,105795,사회언어학,Social Linguistics,3.0,3,,major
+4,2,전공선택,110590,매체활용한국어교육론,Pedagogy of korean media,3.0,3,,major
+4,2,전공선택,105799,언어교수이론,Language Teaching Methods,3.0,3,한국어교육,major
+3,1,크로스리스팅,401221,한국어문법론,Studies in Korean Grammar,3.0,3,크로스리스팅(국제한국어전공),major
+4,1,크로스리스팅,105790,"한국어표현교육법(말하기,쓰기)",Korean Language Expression,3.0,3,크로스리스팅(국제한국어전공),major
+4,1,크로스리스팅,105797,대조언어학,Contrastive Linguistics,3.0,3,크로스리스팅(국제한국어전공),major
+4,1,크로스리스팅,107952,한국어교육실습,Practicum in Korean Language Teaching,3.0,5,크로스리스팅(국제한국어전공),major
+4,2,크로스리스팅,105796,한국어교재론,Textbook and Teaching Method of Korean,3.0,3,크로스리스팅(국제한국어전공),major
+4,2,크로스리스팅,110590,매체활용한국어교육론,Pedagogy of korean media,3.0,3,크로스리스팅(국제한국어전공),major
+4,2,크로스리스팅,111798,한국어실용통번역연습,Interpretation and Translation on International Relations,2.0,4,크로스리스팅(국제한국어전공),major

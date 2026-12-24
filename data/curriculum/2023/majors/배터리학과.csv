@@ -1,0 +1,32 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113416,배터리공학기초I,Fundamentals of Battery Engineering I,3.0,3,,major
+1,1,전공선택,113418,배터리공학기초실험I,Basic Engineering Laboratory for Battery I,1.0,2,,major
+1,1,전공선택,113423,배터리전기기초및실습I,Battery Electric Basics and Laboratory Ⅰ,2.0,3,,major
+1,2,전공선택,113417,배터리공학기초II,Fundamentals of Battery Engineering II,3.0,3,,major
+1,2,전공선택,113419,배터리공학기초실험II,Basic Engineering Laboratory for Battery II,1.0,2,,major
+1,2,전공선택,113425,배터리전기기초및실습II,Battery Electric Basics and Laboratory II,2.0,3,,major
+2,1,전공선택,113430,양극소재및공정I,Cathode Materials Science and Engineering I,3.0,4,,major
+2,1,전공선택,113432,음극소재및공정I,Anode Materials Science and Engineering II,3.0,4,,major
+2,1,전공선택,113436,전기화학및실험I,Theory and Experiment in Electrochemistry I,2.0,3,,major
+2,1,전공선택,113438,전해질소재및공정I,Crystal Structure of Electrolytic MaterialsI,3.0,4,,major
+2,2,전공선택,113431,양극소재및공정II,Cathode Materials Science and Engineering II,3.0,4,,major
+2,2,전공선택,113433,음극소재및공정II,Anode Materials Science and Engineering II,3.0,4,,major
+2,2,전공선택,113437,전기화학및실험II,Theory and Experiment in Electrochemistry II,2.0,3,,major
+2,2,전공선택,113439,전해질소재및공정II,Thermodynamics of Electrolytic Materials,3.0,4,,major
+3,1,전공선택,113413,리튬이차전지,Lithium Secondary Cell,3.0,3,,major
+3,1,전공선택,114481,고분자신소재,Advanced Polymer Materials,3.0,3,,major
+3,1,전공선택,114483,박막공학,Thin Film Engineering,3.0,5,,major
+3,1,전공선택,114493,슈퍼커패시터(캡스톤디자인),Supercapacitors,3.0,4,,major
+3,2,전공선택,114480,고분자분리막소재및공정,Polymer Separator Materials and Manufacturing Process,3.0,4,,major
+3,2,전공선택,114484,박막이차전지제조공정,Thin Film Secondary Battery Fabrication Process,3.0,5,,major
+3,2,전공선택,114492,수소연료전지,Hydrogen fuel cell,3.0,3,,major
+3,2,전공선택,114498,화학위험물관리,Chemical Hazardous Materials Management,3.0,3,,major
+4,1,전공선택,113440,차세대이차전지(캡스톤디자인),Next-generation Secondary Battery(Capstone Design),2.0,3,,major
+4,1,전공선택,114488,배터리전기안전,Electrical safety for battery,2.0,2,,major
+4,1,전공선택,114497,전고체배터리(캡스톤디자인),All-Solid-State Batteries(Capstone Design),3.0,4,,major
+4,2,전공선택,113441,태양전지공정(캡스톤디자인),Photovoltaic Cell and Laboratory (Capstone Design),3.0,4,,major
+4,2,전공선택,114487,배터리성능평가및리사이클(캡스톤디자인),Battery Performance Evaluation and Recycle (Capstone Design),2.0,3,,major
+4,2,전공선택,114491,소재분석및평가,Materials Analysis and Evaluation,2.0,2,,major

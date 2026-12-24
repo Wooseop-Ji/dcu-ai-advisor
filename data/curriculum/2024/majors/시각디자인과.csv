@@ -1,0 +1,59 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,105723,컴퓨터디자인1,Computer Design1,2.0,4,,major
+1,1,전공선택,105724,디자인드로잉,Design Drawing,2.0,4,,major
+1,1,전공선택,106112,기초디자인,Basic Design,2.0,4,,major
+1,1,전공선택,110919,디자인마인드스튜디오,Design Mind Studio,2.0,4,,major
+1,2,전공필수,193358,색채학,Theory of Color,3.0,3,,major
+1,2,전공선택,104896,타이포그라피1,Typographic Design 1,2.0,4,,major
+1,2,전공선택,105727,컴퓨터디자인2,Computer Design2,2.0,4,,major
+1,2,전공선택,110972,시각디자인아이디어,Visual Communication Design Idea,2.0,4,,major
+2,1,전공선택,103163,모션그래픽스,Motion Graphics,2.0,4,,major
+2,1,전공선택,104899,타이포그라피2,Typographic Design 2,2.0,4,,major
+2,1,전공선택,105729,디지털사진1,Digital Photography1,2.0,4,,major
+2,1,전공선택,108189,컴퓨터그래픽,Computer graphic,2.0,4,,major
+2,1,전공선택,113580,시각디자인1,Visual Design1,2.0,4,,major
+2,2,전공선택,104898,패키지디자인1,Package Design 1,2.0,4,,major
+2,2,전공선택,105732,디지털사진2,Digital Photography2,2.0,4,,major
+2,2,전공선택,105735,디지털3D이미지,Digital 3D image,2.0,4,,major
+2,2,전공선택,110906,기초편집디자인,Basic Editorial Design,2.0,4,,major
+2,2,전공선택,113581,시각디자인2,Visual Design2,2.0,4,,major
+3,1,전공선택,103171,디지털영상편집,Digital Video Editing,2.0,4,,major
+3,1,전공선택,104904,에디토리얼디자인1,Editorial Design 1,2.0,4,,major
+3,1,전공선택,106113,웹디자인,Web Design,2.0,4,,major
+3,1,전공선택,110475,패키지디자인2(캡스톤디자인),Package Design2(Capstone Design),2.0,4,,major
+3,1,전공선택,110476,광고디자인1(캡스톤디자인),Advertisement Design1(Capstone Design),2.0,4,,major
+3,2,전공선택,104907,에디토리얼디자인2,Editorial Design 2,2.0,4,,major
+3,2,전공선택,107730,문화상품디자인,Culture Product Design,2.0,4,,major
+3,2,전공선택,109647,기초아이덴티티디자인,Basic Identity Design,2.0,4,,major
+3,2,전공선택,110477,광고디자인2(캡스톤디자인),Advertisement Design2(Capstone Design),2.0,4,,major
+3,2,전공선택,111447,UXD프로젝트(캡스톤디자인),UXD Project(Capstone Design),2.0,4,,major
+4,1,전공선택,105602,디지털콘텐츠디자인1,Digital Contents Design 1,2.0,4,,major
+4,1,전공선택,106114,디자인스튜디오1,Design Studio 1,2.0,4,[DCU마스터],major
+4,1,전공선택,108193,아이덴티티디자인1(캡스톤디자인),Identity design 1(Capstone design),2.0,4,,major
+4,1,전공선택,111123,포트폴리오와프리젠테이션,Portfolio and presentation(Capston design),2.0,4,,major
+4,2,전공선택,105609,디지털콘텐츠디자인2,Digital Contents Design 2,2.0,4,,major
+4,2,전공선택,106115,디자인스튜디오2,Design Studio 2,2.0,4,[DCU마스터],major
+4,2,전공선택,108194,아이덴티티디자인2(캡스톤디자인),Identity design 2(Capstone design),2.0,4,,major
+1,0,크로스리스팅,114200,글로벌비즈니스상거래와문화,Global Business Commerce and Culture,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,0,크로스리스팅,114279,한류와콘텐츠산업,Content Industry and Korean Wave,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114281,패키지디자인,Package Design,3.0,4,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114282,문화상품디자인,Cultural Product Design,3.0,4,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114283,미디어커뮤니케이션의기초,Introduction to Media and Communication Theory,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114285,레거시미디어와뉴미디어,Legacy Media and New Media,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114287,디자인문화콘텐츠,Design and Cultural Contents,3.0,4,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114303,한국어말하기쓰기1,Korean Speaking and Writing1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114309,한국어어휘문법2,Korean Vocabulary and Grammar1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114291,컴퓨터그래픽스1,Computer Graphics1,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114575,한국의사회문화,Korean Society and Culture,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,114293,대중문화연구,Cultural Studies,3.0,3,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114295,온라인저널리즘,Online Journalism,3.0,3,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114296,컴퓨터그래픽스2,Computer Graphics2,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114297,시각디자인아이디어,Visual Communication Design Idea,3.0,4,크로스리스팅(미디어·디자인전공),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major

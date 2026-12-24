@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공선택,143123,경영학원론,Principles of Management,3.0,3,,school
+1,1,전공선택,146126,경영정보학원론,Principles of Management Information Systems,3.0,3,,school
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,2,전공선택,109631,미래경영과융합기술,Future Management and Convergence Technology,3.0,3,,school
+1,2,전공선택,144121,회계원리,Principles of Accounting,3.0,3,,school
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+2,1,전공선택,108991,세법개론,Introduction of Tax Law,3.0,3,,school
+2,1,전공선택,143224,재무관리,Financial Management,3.0,3,,school
+2,1,전공선택,110618,경영조사방법론,Business Research and Statistics,3.0,3,,school
+2,2,전공선택,108992,금융기관이해,Understanding Financial Institutions,3.0,3,,school
+2,2,전공선택,109013,원가관리회계,Cost and Managerial Accounting,3.0,3,,school
+2,2,전공선택,145228,조직행동론,Organizational Behavior,3.0,3,,school
+2,2,전공선택,110619,e-비즈니스이해,Understanding E-Business,3.0,3,,school
+2,2,전공선택,143222,마케팅원론,Principles of Marketing,3.0,3,,school
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,109000,전략적인적자원관리론,Strategic Human Resource Management,3.0,3,,major
+3,1,전공선택,110620,경영분석과정보시각화,Business Analysis and Information Visualization,3.0,3,,major
+3,1,전공선택,110621,정보관리론,Management of Database,3.0,3,,major
+3,1,전공선택,110622,인터넷마케팅,Internet Marketing,3.0,3,,major
+3,2,전공선택,102233,경영의사결정론,Business Decision,3.0,3,,major
+3,2,전공선택,109004,사물인터넷과비즈니스,Internet of Things and Business,3.0,3,,major
+3,2,전공선택,109007,기술가치평가론,Valuation of Technology,3.0,3,,major
+3,2,전공선택,110608,IT서비스분석및기획(캡스톤디자인),IT Service Analysis and Design(Capstone Design),3.0,3,,major
+3,2,전공선택,110623,스마트팩토리,Smart Factory,3.0,3,,major
+4,1,전공선택,101093,광고론,Theory of Advertising,3.0,3,,major
+4,1,전공선택,102319,정보기술과경영전략,Information Technology and Business Strategy,3.0,3,,major
+4,2,전공선택,109006,소셜미디어와빅데이터,Social Media and Big Data,3.0,3,,major

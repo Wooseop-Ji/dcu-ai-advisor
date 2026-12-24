@@ -1,0 +1,32 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113525,초급공무원·공기업영어,Basic English for Public Administration and Enterprises,3.0,3,,major
+1,1,전공선택,132106,행정학개론,Introduction to Public Administration,3.0,3,,major
+1,2,전공선택,113524,중급공무원·공기업영어,Intermediate English for Public Administration and Enterprises,3.0,3,,major
+1,2,전공선택,131104,헌법,Constitutional Law,3.0,3,,major
+1,2,전공선택,131106,민법총칙,The General Provisions of the Civil Law,3.0,3,,major
+2,1,전공선택,104407,형법총론,Criminal Law,3.0,3,,major
+2,1,전공선택,113519,공기업직무와NCS,public enterprise Affairs and NCS,3.0,3,,major
+2,1,전공선택,131226,물권법,The Law of Reality,3.0,3,,major
+2,1,전공선택,132426,행정학연습,Administration Practice,3.0,3,,major
+2,2,전공선택,101757,채권법,The Law of Obligation,3.0,3,,major
+2,2,전공선택,113523,조직론,Organization Theory,3.0,3,,major
+2,2,전공선택,114751,행정조사방법,Understanding Research Method,3.0,3,,major
+2,2,전공선택,131224,형법각론,Special Part of Criminal Law,3.0,3,,major
+2,2,전공선택,132323,행정법,Administrative Law,3.0,3,,major
+3,1,전공선택,113520,민법연습,Civil law Practical research,3.0,3,,major
+3,1,전공선택,113527,형사법연습,Case Studies on Criminal Law,3.0,3,,major
+3,1,전공선택,131326,형사소송법,Criminal Procedure,3.0,3,,major
+3,1,전공선택,132355,지방자치행정론,Theories of Local Government,3.0,3,,major
+3,2,전공선택,104121,형사소송법연습,Criminal Procedure-Case Study,3.0,3,,major
+3,2,전공선택,114750,민주주의와공공윤리,Democracy and Public Ethics,3.0,3,,major
+3,2,전공선택,114892,공공선택론(캡스톤디자인),Public Choice(Capstone Design),3.0,3,,major
+3,2,전공선택,115229,AI와정책과정(캡스톤디자인),AI and the Policy Process,3.0,3,,major
+4,1,전공선택,131327,민사소송법,Civil Procedure,3.0,3,,major
+4,2,전공선택,115231,취업역량심화연습,Employment Competency Intensive Practice,3.0,3,,major
+1,1,크로스리스팅,113852,경영과회계,Management and Accounting,3.0,3,크로스리스팅(회계세무학과),major
+1,1,크로스리스팅,114726,사회과학전공탐색,Understanding Social Science Fields,1.0,1,크로스리스팅(문헌정보학과),major
+1,2,크로스리스팅,144121,회계원리,Principles of Accounting,3.0,3,크로스리스팅(회계세무학과),major
+2,1,크로스리스팅,143224,재무관리,Financial Management,3.0,3,크로스리스팅(경영학과),major

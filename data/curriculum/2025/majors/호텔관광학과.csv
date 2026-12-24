@@ -1,0 +1,28 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112084,여행사경영,Travel Agency Management,3.0,3,,major
+1,1,전공선택,112091,서비스접점인간관계론,Service Interface Human Relationship Theory,3.0,3,,major
+1,1,전공선택,113247,관광학개론,Principles of Tourism,3.0,3,,major
+1,2,전공선택,108397,문화관광론,Cultural Tourism Theory,3.0,3,,major
+1,2,전공선택,112082,스마트관광정보와e-비즈니스,The Theory of Cultural Tourism Information,3.0,3,,major
+1,2,전공선택,112086,항공사경영,Airline Management,3.0,3,,major
+1,2,전공선택,112095,호텔경영의이해,Hotel management understanding,3.0,3,,major
+2,1,전공선택,112079,관광조사이론과실제,Research Methods in Tourism,3.0,3,,major
+2,1,전공선택,113248,서비스경영,Service Management,3.0,3,,major
+2,1,전공선택,113250,호텔관광마케팅,Hospitality Service Marketing,3.0,3,,major
+2,2,전공선택,104732,컨벤션산업론,Convention Industry Management,3.0,3,,major
+2,2,전공선택,112085,축제이벤트기획과실무,Introduction to Festival & Event Tourism,3.0,3,,major
+2,2,전공선택,113254,호텔관광상품기획,Hotel Tourism Product Planning,3.0,3,,major
+2,2,전공선택,138222,관광법규,Hospitality and Tourism Law,3.0,3,,major
+3,1,전공선택,107949,비교문화론,Cross- Cultural Study,3.0,3,,major
+3,1,전공선택,112081,사행산업이론과실제,Casino Management,3.0,3,,major
+3,1,전공선택,113256,호텔관광소비자행동,Hotel Tourist Behavior,3.0,3,,major
+3,2,전공선택,112059,마케팅커뮤니케이션,Marketing Communications,3.0,3,,major
+3,2,전공선택,113246,관광경영전략,Strategic Management for Tourism,3.0,3,,major
+3,2,전공선택,113257,호텔관광프로젝트,Hotel Tourism Project,3.0,3,,major
+4,1,전공선택,112088,글로벌체인호텔의이해,Understanding Global Chain Hotel,3.0,3,,major
+4,1,전공선택,113249,조직행동관리,Organizational Behavior in Hospitality,3.0,3,,major
+4,1,전공선택,138423,관광문제세미나,Special Topic in Tourism,3.0,3,,major
+4,2,전공선택,112090,서비스운영관리,Service Operation Management,3.0,3,,major

@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113271,원예와웰빙,Horticulture and wellbeing,3.0,3,,major
+1,2,전공선택,113261,건강식품학개론,Introduction to Health Food Science,3.0,3,,major
+1,2,전공선택,113264,도시농업개론,Introduction to Urban Agriculture,3.0,3,,major
+2,1,전공선택,113262,기능성식품소재학,Functional Food Materials,3.0,3,,major
+2,1,전공선택,113273,치유농업과치유농업서비스의이해,Understanding Healing Agriculture and Healing Services,3.0,3,,major
+2,1,전공선택,113858,식물재배학,Crop cultivation,3.0,3,,major
+2,1,전공선택,152321,식품화학,Food Chemistry,3.0,3,,major
+2,2,전공선택,113263,농산식품가공학,Agricultural Food Processing,3.0,3,,major
+2,2,전공선택,113857,식물분류및형태,Plant classification and morphology,3.0,3,,major
+2,2,전공선택,113859,식품과미생물,Food and Food Microbiology,3.0,4,,major
+3,1,전공선택,113265,발효식품제조학및실습,Fermented food manufacturing and practice,3.0,4,,major
+3,1,전공선택,113275,치유농업자원의이해와관리,Understanding and Management of Healing Agricultural Resources,3.0,3,,major
+3,1,전공선택,113278,헬스케어식품공정학,Health Food Processing Technology,3.0,3,,major
+3,1,전공선택,113856,과수와건강,Fruit trees and health,3.0,3,,major
+3,2,전공선택,113270,시설원예와식물공장,Protected horticulture and plant factory,3.0,3,,major
+3,2,전공선택,113279,헬스케어식품저장학,Health Care Food Preservation,3.0,3,,major
+3,2,전공선택,113860,식품안전과위생,Food Safety and Sanitation,3.0,3,,major
+3,2,전공선택,122322,화훼장식,Floral Design,3.0,3,,major
+3,2,전공선택,124325,식품분석학,Food Analysis,3.0,3,,major
+4,1,전공선택,113260,건강식품개발실무,Health Food Development Practice,3.0,4,,major
+4,1,전공선택,113272,채소와스마트팜의활용,Vegetable crops and smart farm,3.0,4,,major
+4,1,전공선택,113276,치유정원학,Healing gardenology,3.0,4,,major
+4,2,전공선택,113274,치유농업서비스의운영과관리,Operation and Management of Healing Agricultural Services,3.0,4,,major
+4,2,전공선택,113277,친환경농산물품질관리론,Envionment-friendly agricultural Food Quality Control,3.0,3,,major
+1,1,크로스리스팅,114725,바이오메디전공탐색,Understanding Biomedical Fields,1.0,1,크로스리스팅(식품영양학과),major

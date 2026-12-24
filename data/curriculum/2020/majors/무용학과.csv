@@ -1,0 +1,99 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공필수,110696,재활움직임메소드1-1,Rehabilitation movement method 1-1,1.0,2,,major
+1,1,전공선택,109397,무용기능해부학,Kinesiology and Anatomy for Dance,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,110704,필라테스움직임메소드1-1,Pilates movement method 1-1,1.0,2,,major
+1,1,전공필수,109124,전공실기기초1-1(한국무용),Dance Technic 1-1,1.0,2,한국무용,major
+1,1,전공필수,109189,전공작품연구1-1(한국무용),Research of Dance Composition 1-1,1.0,2,한국무용,major
+1,1,전공선택,109161,전공트레이닝1-1(한국무용),Dance Training 1-1,1.0,2,한국무용,major
+1,1,전공선택,109205,전공즉흥1-1(한국무용),Dance Improvisation 1-1,1.0,2,한국무용,major
+1,1,전공필수,109130,전공실기기초1-1(공연무용),Dance Technic 1-1,1.0,2,공연무용,major
+1,1,전공필수,109190,전공작품연구1-1(공연무용),Research of Dance Composition 1-1,1.0,2,공연무용,major
+1,1,전공선택,109162,전공트레이닝1-1(공연무용),Dance Training 1-1,1.0,2,공연무용,major
+1,1,전공선택,109206,전공즉흥1-1(공연무용),Dance Improvisation 1-1,1.0,2,공연무용,major
+1,2,전공필수,110697,재활움직임메소드1-2,Rehabilitation movement method 1-2,1.0,2,,major
+1,2,전공선택,110227,세계무용사,History of Dance,2.0,2,,major
+1,2,전공선택,110705,필라테스움직임메소드1-2,Pilates movement method 1-2,1.0,2,,major
+1,2,전공선택,110706,전통적움직임메소드1-2(요가),Traditional method of motion 1-2,1.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공필수,109131,전공실기기초1-2(한국무용),Dance Technic 1-2,1.0,2,한국무용,major
+1,2,전공필수,109191,전공작품연구1-2(한국무용),Research of Dance Composition 1-2,1.0,2,한국무용,major
+1,2,전공선택,109163,전공트레이닝1-2(한국무용),Dance Training 1-2,1.0,2,한국무용,major
+1,2,전공선택,109207,전공즉흥1-2(한국무용),Dance Improvisation 1-2,1.0,2,한국무용,major
+1,2,전공필수,109142,전공실기기초1-2(공연무용),Dance Technic 1-2,1.0,2,공연무용,major
+1,2,전공필수,109192,전공작품연구1-2(공연무용),Research of Dance Composition 1-2,1.0,2,공연무용,major
+1,2,전공선택,109164,전공트레이닝1-2(공연무용),Dance Training 1-2,1.0,2,공연무용,major
+1,2,전공선택,109208,전공즉흥1-2(공연무용),Dance Improvisation 1-2,1.0,2,공연무용,major
+2,1,전공필수,110698,재활움직임메소드2-1,Rehabilitation movement method 2-1,1.0,2,,major
+2,1,전공선택,110557,공연정보,Performance Information,2.0,2,,major
+2,1,전공선택,110707,전통적움직임메소드2-1(요가),Traditional method of motion 2-1,1.0,2,,major
+2,1,전공선택,110708,필라테스기구메소드2-1,Pilates organization method 2-1,1.0,2,,major
+2,1,전공선택,112236,스토리텔링예술통합교육,Integrated Arts Education based on Storytelling,3.0,3,,major
+2,1,전공필수,109143,전공실기기초2-1(한국무용),Dance Technic 2-1,1.0,2,한국무용,major
+2,1,전공필수,109193,전공작품연구2-1(한국무용),Research of Dance Composition 2-1,1.0,2,한국무용,major
+2,1,전공선택,109177,전공레퍼토리2-1(한국무용),Dance Repertoire 2-1,1.0,2,한국무용,major
+2,1,전공선택,109209,전공창작2-1(한국무용),Creation of Dance 2-1,1.0,2,한국무용,major
+2,1,전공필수,109146,전공실기기초2-1(공연무용),Dance Technic 2-1,1.0,2,공연무용,major
+2,1,전공필수,109194,전공작품연구2-1(공연무용),Research of Dance Composition 2-1,1.0,2,공연무용,major
+2,1,전공선택,109178,전공레퍼토리2-1(공연무용),Dance Repertoire 2-1,1.0,2,공연무용,major
+2,1,전공선택,109210,전공창작2-1(공연무용),Creation of Dance 2-1,1.0,2,공연무용,major
+2,2,전공선택,109233,에코댄스,Ecodance,1.0,2,,major
+2,2,전공선택,110222,한국무용사,History of Korean Dance,2.0,2,,major
+2,2,전공선택,110699,재활움직임메소드2-2,Rehabilitation movement method 2-2,1.0,2,,major
+2,2,전공선택,110710,펠던크라이스메소드2-2,Feldenkrais method 2-2,1.0,2,,major
+2,2,전공필수,109147,전공실기기초2-2(한국무용),Dance Technic 2-2,1.0,2,한국무용,major
+2,2,전공필수,109195,전공작품연구2-2(한국무용),Research of Dance Composition 2-2,1.0,2,한국무용,major
+2,2,전공선택,109179,전공레퍼토리2-2(한국무용),Dance Repertoire 2-2,1.0,2,한국무용,major
+2,2,전공선택,109211,전공창작2-2(한국무용),Creation of Dance 2-2,1.0,2,한국무용,major
+2,2,전공필수,109148,전공실기기초2-2(공연무용),Dance Technic 2-2,1.0,2,공연무용,major
+2,2,전공필수,109196,전공작품연구2-2(공연무용),Research of Dance Composition 2-2,1.0,2,공연무용,major
+2,2,전공선택,109180,전공레퍼토리2-2(공연무용),Dance Repertoire 2-2,1.0,2,공연무용,major
+2,2,전공선택,109212,전공창작2-2(공연무용),Creation of Dance 2-2,1.0,2,공연무용,major
+3,1,전공선택,109229,무용교육론,Introduction to Dance Education,2.0,2,,major
+3,1,전공선택,110700,재활움직임메소드3-1,Rehabilitation movement method 3-1,1.0,2,,major
+3,1,전공선택,110709,필라테스기구메소드3-1,Pilates organization method 3-1,1.0,2,,major
+3,1,전공선택,110711,펠던크라이스메소드3-1,feldenkrais method 3-1,1.0,2,,major
+3,1,전공필수,109149,전공실기중급3-1(한국무용),Dance Technic 3-1,1.0,2,한국무용,major
+3,1,전공필수,109197,전공작품연구3-1(한국무용),Research of Dance Composition 3-1,1.0,2,한국무용,major
+3,1,전공선택,109181,전공레퍼토리3-1(한국무용),Dance Repertoire 3-1,1.0,2,한국무용,major
+3,1,전공선택,109213,전공창작3-1(한국무용),Creation of Dance 3-1,1.0,2,한국무용,major
+3,1,전공필수,109150,전공실기중급3-1(공연무용),Dance Technic 3-1,1.0,2,공연무용,major
+3,1,전공필수,109198,전공작품연구3-1(공연무용),Research of Dance Composition 3-1,1.0,2,공연무용,major
+3,1,전공선택,109182,전공레퍼토리3-1(공연무용),Dance Repertoire 3-1,1.0,2,공연무용,major
+3,1,전공선택,109214,전공창작3-1(공연무용),Creation of Dance 3-1,1.0,2,공연무용,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,107607,무용교수학습방법,teaching method of dance,2.0,2,,major
+3,2,전공선택,110701,재활움직임메소드3-2,Rehabilitation movement method 3-2,1.0,2,,major
+3,2,전공선택,110712,펠던크라이스메소드3-2,Feldenkrais method 3-2,1.0,2,,major
+3,2,전공선택,110713,통합움직임프로그램연구,Combine movement program research,1.0,2,,major
+3,2,전공필수,109152,전공실기중급3-2(한국무용),Dance Technic 3-2,1.0,2,한국무용,major
+3,2,전공필수,109199,전공작품연구3-2(한국무용),Research of Dance Composition 3-2,1.0,2,한국무용,major
+3,2,전공선택,109183,전공레퍼토리3-2(한국무용),Dance Repertoire 3-1,1.0,2,한국무용,major
+3,2,전공선택,109215,전공창작3-2(한국무용),Creation of Dance 3-2,1.0,2,한국무용,major
+3,2,전공필수,109154,전공실기중급3-2(공연무용),Dance Technic 3-2,1.0,2,공연무용,major
+3,2,전공필수,109200,전공작품연구3-2(공연무용),Research of Dance Composition 3-2,1.0,2,공연무용,major
+3,2,전공선택,109184,전공레퍼토리3-2(공연무용),Dance Repertoire 3-2,1.0,2,공연무용,major
+3,2,전공선택,109216,전공창작3-2(공연무용),Creation of Dance 3-2,1.0,2,공연무용,major
+4,1,전공선택,109231,무용교육프로그램개발,Developing of Dance Educational Program,2.0,2,,major
+4,1,전공선택,110702,재활움직임메소드4-1,Rehabilitation movement method 4-1,1.0,2,,major
+4,1,전공선택,110714,통합움직임치료법4-1,Therapy of integration movement 4-1,1.0,2,,major
+4,1,전공선택,110717,무용움직임치료1,Dance Movement Therapy 1,1.0,2,,major
+4,1,전공필수,109156,전공실기심화4-1(한국무용),Dance Technic 4-1,1.0,2,한국무용,major
+4,1,전공필수,109201,전공작품연구4-1(한국무용),Research of Dance Composition 4-1,1.0,2,한국무용,major
+4,1,전공선택,109173,전공트레이닝4-1(한국무용),Dance Training 4-1,1.0,2,한국무용,major
+4,1,전공선택,109185,전공레퍼토리4-1(한국무용),Dance Repertoire 4-1,1.0,2,한국무용,major
+4,1,전공필수,109157,전공실기심화4-1(공연무용),Dance Technic 4-1,1.0,2,공연무용,major
+4,1,전공필수,109202,전공작품연구4-1(공연무용),Research of Dance Composition 4-1,1.0,2,공연무용,major
+4,1,전공선택,109174,전공트레이닝4-1(공연무용),Dance Training 4-1,1.0,2,공연무용,major
+4,1,전공선택,109186,전공레퍼토리4-1(공연무용),Dance Repertoire 4-1,1.0,2,공연무용,major
+4,2,전공선택,110703,재활움직임메소드4-2,Rehabilitation movement method 4-2,1.0,2,,major
+4,2,전공선택,110718,무용움직임치료2,Dance Movement Therapy 2,1.0,2,,major
+4,2,전공필수,109159,전공실기심화4-2(한국무용),Dance Technic 4-2,1.0,2,한국무용,major
+4,2,전공필수,109203,전공작품연구4-2(한국무용),Research of Dance Composition 4-2,1.0,2,한국무용,major
+4,2,전공선택,109175,전공트레이닝4-2(한국무용),Dance Training 4-1,1.0,2,한국무용,major
+4,2,전공선택,109187,전공레퍼토리4-2(한국무용),Dance Repertoire 4-2,1.0,2,한국무용,major
+4,2,전공필수,109160,전공실기심화4-2(공연무용),Dance Technic 4-2,1.0,2,공연무용,major
+4,2,전공필수,109204,전공작품연구4-2(공연무용),Research of Dance Composition 4-2,1.0,2,공연무용,major
+4,2,전공선택,109176,전공트레이닝4-2(공연무용),Dance Training 4-2,1.0,2,공연무용,major
+4,2,전공선택,109188,전공레퍼토리4-2(공연무용),Dance Repertoire 4-2,1.0,2,공연무용,major

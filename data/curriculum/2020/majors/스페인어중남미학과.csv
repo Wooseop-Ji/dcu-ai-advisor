@@ -1,0 +1,39 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107289,초급스페인어1,Elementary Spanish 1,3.0,4,,major
+1,1,전공선택,108144,중남미지역의이해,Understanding Latin America,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,107290,초급스페인어2,Elementary Spanish 2,3.0,4,,major
+1,2,전공선택,108145,생활스페인어회화,Living Spanish for Beginners,2.0,4,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,105066,스페인어권문화(스페인),Culture in Spanish Countries(spain),3.0,3,,major
+2,1,전공선택,105107,스페인어문법1,Spanish Grammar 1,3.0,3,,major
+2,1,전공선택,405213,초급스페인어회화1,Elementary Spanish Conversation 1,2.0,4,,major
+2,1,전공선택,405224,초급스페인어작문,Elementary Spanish Composition,2.0,2,,major
+2,1,전공선택,405225,초급스페인어강독,Elementary Spanish Reading,2.0,2,,major
+2,2,전공선택,101229,중급스페인어강독,Intermediate Spanish Reading,2.0,2,,major
+2,2,전공선택,105067,스페인어권문화(중남미),Culture in Spanish Countries(Latin America),3.0,3,,major
+2,2,전공선택,107291,DELE1,DELE1,1.0,2,,major
+2,2,전공선택,110548,스페인어문법2,Spanish Grammar2,2.0,2,,major
+2,2,전공선택,405223,초급스페인어회화2,Elementary Spanish Conversation 2,2.0,4,,major
+2,2,전공선택,405314,중급스페인어작문,Intermediate Spanish Composition,2.0,2,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,415511,중급스페인어회화,Intermediate Spanish Conversation,2.0,4,,major
+3,1,전공선택,105068,스페인어권문학개론(스페인),Literature in Spanish Countries(spain),3.0,3,,major
+3,1,전공선택,108151,중남미국가연구,Seminar on Latin American Countries,3.0,3,,major
+3,1,전공선택,110793,DELE2,DELE2,1.0,2,,major
+3,1,전공선택,415509,스페인어학개론,Hispanic Linguistics,3.0,3,,major
+3,1,전공선택,415515,고급스페인어작문,Advanced Spanish Composition,3.0,3,,major
+3,1,교직,103830,스페인어교과교육론,Spanish Teaching Theory,3.0,3,,major
+3,2,전공선택,105074,고급스페인어회화,Advanced Spanish Conversation,3.0,4,[DCU마스터],major
+3,2,전공선택,105069,스페인어권문학개론(중남미),Literature in Spanish Countries(latin America),3.0,3,,major
+3,2,전공선택,105072,고급스페인어강독,High Spanish Reading,3.0,3,,major
+3,2,전공선택,107295,중남미현대문화와사회,Modern Society and Culture in Latin America,2.0,2,,major
+3,2,교직,105152,스페인어교과교재및연구법,Studies of Material in Spanish,3.0,3,,major
+3,2,교직,105153,스페인어교과논리및논술,Spanish Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공선택,107293,중남미문학특강,Topics in Latin American Literature,2.0,2,,major
+4,1,전공선택,110794,DELE3,DELE3,1.0,2,,major
+4,1,전공선택,111234,중남미개발협력(캡스톤디자인),Latin America Development Cooperation(capstone design),3.0,3,,major
+4,2,전공선택,105411,영화속의중남미,Latin America in films,2.0,2,,major
+4,2,전공선택,105079,스페인문학특강,Special Lecture About Spanish Literature,2.0,2,,major
+4,2,전공선택,112335,시사스페인어(캡스톤디자인),Current Spanish,2.0,2,,major

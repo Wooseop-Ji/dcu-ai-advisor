@@ -1,0 +1,39 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,106403,의사소통장애개론,Introduction to Communication Disorders,3.0,3,,major
+1,1,전공선택,111087,청각음향학,Audiological acoustics,3.0,3,,major
+1,2,전공선택,105279,청각기관해부및생리,Anatomy and Physiology of Hearing,3.0,3,,major
+1,2,전공선택,110992,언어기관의해부및생리,Anatomy & Physiology of Speech,2.0,2,,major
+1,2,전공선택,111053,장애아동의이해,Understanding of children with special needs,3.0,3,,major
+2,1,전공필수,106404,청각학개론(영어강의),Introduction to Audiology,3.0,3,,major
+2,1,전공선택,104757,언어발달장애,Introduction to Language Disorders,3.0,3,,major
+2,1,전공선택,104761,말과학,Speech Science,3.0,3,,major
+2,1,전공선택,105982,아동청각학,Child Audiology,3.0,3,,major
+2,1,전공선택,106759,다문화의사소통,Understanding intercultural communication,2.0,2,,major
+2,2,전공필수,104771,조음음운장애,Phonological Disoders,3.0,3,,major
+2,2,전공선택,107128,말운동장애(영어강의),Motor Speech Disorders,3.0,3,,major
+2,2,전공선택,111132,행동청능평가,Behavioral hearing evaluation,3.0,3,,major
+2,2,전공선택,115122,학습장애언어재활,Speech and language rehabilitation of learning disabilities,2.0,2,,major
+3,1,전공필수,106407,유창성장애(영어강의),Fluency Disorders,3.0,3,,major
+3,1,전공선택,107108,임상재활관찰,clinical observation,3.0,6,,major
+3,1,전공선택,107109,의사소통장애진단평가( Assessment of Language Disorders),,3.0,4,,major
+3,1,전공선택,111089,청성유발전위평가,Auditory evoked responses evaluation,3.0,3,,major
+3,1,전공선택,112118,행동청능평가실습(캡스톤디자인),practicing of behavioral audiological tests,3.0,6,,major
+3,2,전공필수,106752,음성장애(영어강의),Voice Disorders,3.0,4,,major
+3,2,전공선택,104772,신경언어장애,Neurogenic Disorders,3.0,3,,major
+3,2,전공선택,110864,구개열언어재활,Rehabilitation in Patients with Cleft Lip and Palate Speech,2.0,2,,major
+3,2,전공선택,111314,보청기평가및적합,Hearing Aid Evaluation and Fitting,3.0,4,,major
+3,2,전공선택,112117,청성유발전위평가실습(캡스톤디자인),practicing of elecctrophysiological audiological tests,3.0,6,[DCU마스터],major
+3,2,전공선택,115121,언어진단실습(캡스톤디자인),Clinical Diagnostics(Capstone Design),3.0,6,[DCU마스터],major
+4,1,전공선택,106744,청각재활,Aural Rehabilitation,3.0,3,,major
+4,1,전공선택,110956,삼킴장애,Swallowing Disorders,2.0,2,,major
+4,1,전공선택,111088,청능재활실습,Clinical practicum for aural rehabilitation,3.0,6,,major
+4,1,전공선택,112343,언어재활실습(캡스톤디자인),clinical observation(capstone design),3.0,6,,major
+4,1,전공선택,113360,인공와우의평가및재활,Evaluation and Rehabilitation of Cochlear Implants,3.0,3,,major
+4,2,전공선택,106749,보완대체의사소통,Augmentative Alternative Communication,2.0,2,,major
+4,2,전공선택,107107,언어재활현장실무,Speech Rehabilitation Practice,2.0,4,,major
+4,2,전공선택,107126,자폐범주장애언어재활,Communication disorders in individuals with autism,2.0,2,,major
+4,2,전공선택,111082,중추청각처리장애평가및재활,Evaluation and rehabilitation of central auditory processing disorders,3.0,3,,major
+1,1,크로스리스팅,114725,바이오메디전공탐색,Understanding Biomedical Fields,1.0,1,크로스리스팅(바이오메디대학자율학부),major

@@ -1,0 +1,53 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공필수,111373,이산수학,Discrete Mathematics,2.0,2,,major
+1,1,전공필수,111532,소프트웨어실무영어,Software Practical English,2.0,3,,major
+1,1,전공필수,111534,소프트웨어의이해,Understanding to Software,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공필수,109988,C프로그래밍,C Programming,2.0,4,,major
+1,2,전공필수,111386,확률과통계,Probability and Statistics,2.0,2,,major
+1,2,전공필수,111533,소프트웨어영어기술문서작성,Software Technical Writing in English,2.0,3,,major
+1,2,전공필수,111535,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,1.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공필수,110571,자바프로그래밍,Java Programming,2.0,4,,major
+2,1,전공필수,111540,선형대수,Linear Algebra,2.0,2,,major
+2,1,전공필수,111542,소프트웨어영어커뮤니케이션,Software English Communication,1.0,2,,major
+2,1,전공선택,111538,리눅스,Linux,2.0,4,,major
+2,1,전공선택,128323,자료구조,Data Structures,3.0,4,,major
+2,2,전공선택,104572,컴퓨터보안,Computer Security,2.0,2,,major
+2,2,전공선택,109108,데이터통신,Data Communications,2.0,3,,major
+2,2,전공선택,110633,안드로이드앱개발,Android Application Development,2.0,4,,major
+2,2,전공선택,110634,파일처리,File Processing,2.0,2,,major
+2,2,전공선택,111546,시스템프로그래밍,System Programming,2.0,3,,major
+2,2,전공선택,347321,컴퓨터구조,Computer Architecture,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공필수,111543,소프트웨어와기업가정신,Software and Entrepreneurship,1.0,2,,major
+3,1,전공선택,102604,데이터베이스,Database,3.0,4,,major
+3,1,전공선택,104135,알고리즘,Algorithms,3.0,4,,major
+3,1,전공선택,109089,컴퓨터네트워크,Computer Networks,2.0,3,,major
+3,1,전공선택,110636,iOS앱개발,iOS Application Development,2.0,4,,major
+3,1,전공선택,110640,모바일HCI,Mobile HCI,2.0,2,,major
+3,1,전공선택,111570,네트워크프로그래밍,Network Programming,2.0,4,,major
+3,2,전공필수,111544,소프트웨어창의설계1(캡스톤디자인),Software Creative Design 1 (Capstone Design),1.0,2,,major
+3,2,전공필수,111549,창업인턴프로젝트,Startup and Intern Project,1.0,2,,major
+3,2,전공선택,106369,운영체제,Operating Systems,3.0,4,,major
+3,2,전공선택,106866,소프트웨어공학(캡스톤디자인),Software Engineering(Capstone Design),3.0,4,,major
+3,2,전공선택,110638,교차개발실습,Cross Development in Practice,2.0,4,,major
+3,2,전공선택,110639,모바일데이터베이스실습,Mobile Database in Practice,2.0,4,,major
+3,2,전공선택,110641,모바일시각화,Mobile Visualization,3.0,4,,major
+3,2,전공선택,111573,오토모티브영상처리,Automotive Image Processing,3.0,4,,major
+4,1,전공필수,111541,소프트웨어기술창업및지적재산권의이해,Understanding of Software Technology Startup and Intellectual Property,1.0,2,,major
+4,1,전공필수,111545,소프트웨어창의설계2(캡스톤디자인),Software Creative Design 2 (Capstone Design),1.0,2,,major
+4,1,전공선택,110643,웹앱개발,Web Application Development,2.0,4,,major
+4,1,전공선택,111572,오토모티브무선네트워크,Automotive Wireless Network,3.0,3,,major
+4,2,전공선택,110646,모바일IT창업실무,Mobile IT Start-up in Practice,2.0,4,,major
+4,2,전공선택,111537,딥러닝프로그래밍,Deep Learning Programming,2.0,4,,major
+4,2,전공선택,111539,블랜디드매시업프로젝트(캡스톤디자인),Blended Mesh-up Project (Capstone Design),2.0,4,,major
+4,2,전공선택,111571,시스템성능분석,System Performance Analysis,2.0,3,,major
+4,1,크로스리스팅,110575,데이터마이닝실무,Data Mining Practice,2.0,3,크로스리스팅(인공지능·빅데이터공학과),major
+4,1,크로스리스팅,111557,IoT와빅데이터,IoT and Big Data,2.0,3,크로스리스팅(스마트IoT전공),major
+4,1,크로스리스팅,111560,분산병렬시스템,Distributed Parallel System,2.0,3,크로스리스팅(스마트IoT전공),major
+4,2,크로스리스팅,109852,소셜빅데이터분석,Social Big Data Analysis,2.0,3,크로스리스팅(인공지능·빅데이터공학과),major
+4,2,크로스리스팅,110580,빅데이터시각화,Big Data Visualization,3.0,4,크로스리스팅(인공지능·빅데이터공학과),major
+4,2,크로스리스팅,111561,오토모티브AI프로그래밍,Automotive AI Programming,2.0,3,크로스리스팅(스마트IoT전공),major
+4,2,크로스리스팅,113492,게임인공지능,Game Artificial Intelligence,3.0,4,크로스리스팅(소프트웨어융합학과),major

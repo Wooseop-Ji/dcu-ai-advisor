@@ -1,0 +1,31 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108938,경제활동과법,Economic Activity and Law,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,142657,경제학원론,Principles of Economics,3.0,3,,major
+1,2,전공선택,102138,부동산학원론,Principle of Real Estate Science,3.0,3,,major
+1,2,전공선택,104524,금융의이해,Understanding of Finance,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,102139,부동산사법,Private Law of Real Estate,3.0,3,,major
+2,1,전공선택,141223,화폐금융론,Money and Banking,3.0,3,,major
+2,1,전공선택,142223,미시경제학,Microeconomics,3.0,3,,major
+2,1,전공선택,144121,회계원리,Principles of Accounting,3.0,3,,major
+2,2,전공선택,102145,부동산공법,Public Law of Real Estate,3.0,3,,major
+2,2,전공선택,108941,금융경제론,Economic Financial,3.0,3,,major
+2,2,전공선택,141224,경제사,Economic History,3.0,3,,major
+2,2,전공선택,142224,거시경제학,Macroeconomics,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,102895,부동산투자금융론,Real Estate Investment and Finance,3.0,3,,major
+3,1,전공선택,108940,조세론,Tax Theory,3.0,3,,major
+3,1,전공선택,108947,감정평가론,Appraisal Theory,3.0,3,,major
+3,2,전공선택,104526,금융자산관리론,Financial Assets Management,3.0,3,,major
+3,2,전공선택,108948,부동산중개법령과실무,Law and Practice of Real Estate Brokerage,3.0,3,,major
+3,2,전공선택,340312,공공경제학,Public Economics,3.0,3,,major
+4,1,전공선택,102147,부동산정책론,Real Estate Policy,3.0,3,,major
+4,1,전공선택,108944,부동산활동실무,Practice of Real Estate Activity,3.0,3,[DCU마스터],major
+4,1,전공선택,109797,통계학의이해,Introduction to Statistics,3.0,3,,major
+4,2,전공선택,107473,협동조합론,Cooperative Theory,3.0,3,,major
+4,2,전공선택,110560,부동산개발론(캡스톤디자인),Real Estate Development(Capston design),3.0,3,[DCU마스터],major
+4,2,전공선택,111264,증권경제실무(캡스톤디자인),Securities Practice Economy(Capstone Design),3.0,3,,major
+1,1,크로스리스팅,143123,경영학원론,Principles of Management,3.0,3,크로스리스팅(경영학부),major
+2,1,크로스리스팅,110618,경영조사방법론,Business Research and Statistics,3.0,3,크로스리스팅(경영학부),major

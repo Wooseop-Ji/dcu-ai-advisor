@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공선택,143123,경영학원론,Principles of Management,3.0,3,,school
+1,1,전공선택,146126,경영정보학원론,Principles of Management Information Systems,3.0,3,,school
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,2,전공선택,109631,미래경영과융합기술,Future Management and Convergence Technology,3.0,3,,school
+1,2,전공선택,144121,회계원리,Principles of Accounting,3.0,3,,school
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+2,1,전공선택,108991,세법개론,Introduction of Tax Law,3.0,3,,school
+2,1,전공선택,143224,재무관리,Financial Management,3.0,3,,school
+2,1,전공선택,110618,경영조사방법론,Business Research and Statistics,3.0,3,,school
+2,2,전공선택,108992,금융기관이해,Understanding Financial Institutions,3.0,3,,school
+2,2,전공선택,109013,원가관리회계,Cost and Managerial Accounting,3.0,3,,school
+2,2,전공선택,145228,조직행동론,Organizational Behavior,3.0,3,,school
+2,2,전공선택,110619,e-비즈니스이해,Understanding E-Business,3.0,3,,school
+2,2,전공선택,143222,마케팅원론,Principles of Marketing,3.0,3,,school
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,105623,부가가치세,Value-added Tax,3.0,3,,major
+3,1,전공선택,105628,법인세1,Corporate tax1,3.0,3,,major
+3,1,전공선택,109011,중급재무회계,Intermediate Financial Accounting,3.0,3,,major
+3,1,전공선택,109012,경영정책과인사평가,Business Policy & HR Evaluation,3.0,3,,major
+3,2,전공선택,102334,전산회계,Computerized Accounting,3.0,3,,major
+3,2,전공선택,105625,소득세,Income Tax,3.0,3,,major
+3,2,전공선택,105630,법인세2,Corporate tax2,3.0,3,,major
+3,2,전공선택,109014,고급재무회계,Advanced Financial Accounting,3.0,3,,major
+3,2,전공선택,110616,서비스마케팅,Service Marketing,3.0,3,,major
+4,1,전공선택,102343,전산세무회계,Computerized Tax Accounting,3.0,3,[DCU마스터],major
+4,1,전공선택,144424,재무제표분석,Financial Statements Analysis,3.0,3,,major
+4,2,전공선택,110617,사업타당성분석,Engineering Economy,3.0,3,,major

@@ -1,0 +1,28 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113503,문헌정보학개론,Introduction to Library and Information Science,3.0,3,,major
+1,1,전공선택,113505,정보문화사,Cultural History of Information,3.0,3,,major
+1,2,전공선택,107304,기록의이해,understanding archives and manuscripts,3.0,3,,major
+1,2,전공선택,113502,데이터정보의이해,Introduction to Data and Information,3.0,3,,major
+2,1,전공선택,102854,분류학,Classifiction,3.0,3,,major
+2,1,전공선택,110989,아동청소년자료론,Children’s and Young Adult Literature,3.0,3,,major
+2,1,전공선택,112008,서지학개론,Introduction to Bibliography,3.0,3,,major
+2,1,전공선택,112330,정보검색,Information Retrieval,3.0,3,,major
+2,2,전공선택,110990,아카이브관리론,Archives Management,3.0,3,,major
+2,2,전공선택,112168,전자자원론,Electronic Resourses,3.0,3,,major
+2,2,전공선택,112327,장서개발,Collection Development,3.0,3,,major
+2,2,전공선택,113501,데이터베이스론,Database,3.0,3,,major
+3,1,전공선택,108659,도서관경영론,Library Management,3.0,3,,major
+3,1,전공선택,102857,정보봉사론,Reference and Information Services,3.0,3,,major
+3,1,전공선택,102858,목록학,Cataloging,3.0,3,,major
+3,1,전공선택,108663,디지털도서관론,Digital Library,3.0,3,,major
+3,2,전공선택,110930,메타데이터,Metadata,3.0,3,,major
+3,2,전공선택,112252,독서지도론,Reading Education,3.0,3,,major
+3,2,전공선택,112461,공공도서관운영론,Administration of Public Libraries,3.0,3,,major
+3,2,전공선택,113504,이용자인터페이스론,User Interface,3.0,3,,major
+4,1,전공선택,111392,도서관문화프로그램기획(캡스톤디자인),Library Program Planning(Capstone Design),3.0,3,,major
+4,1,전공선택,107308,기록관리론,records and archives management,3.0,3,,major
+4,2,전공선택,108660,정보조직연습,Advanced Practice in Classification & Cataloging,3.0,3,[DCU마스터],major
+4,2,전공선택,102867,정보이용교육,Library Instruction,3.0,3,,major

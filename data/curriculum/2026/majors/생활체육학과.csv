@@ -1,0 +1,59 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,110255,인체해부학,Anatomy,2.0,2,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112782,현대사회와스포츠,Modern society and Sports,2.0,2,,major
+1,1,전공선택,113538,소도구운동,Prop Exercise,1.0,2,,major
+1,1,전공선택,114445,생활배드민턴,Life Badminton,1.0,2,,major
+1,1,전공선택,114446,생활축구,Life Soccer,1.0,2,,major
+1,1,전공선택,114470,필드트레이닝,Field Training,1.0,2,,major
+1,2,전공필수,111011,운동생리학,Exercise Physiology,2.0,2,,major
+1,2,전공선택,112762,움직임과생활디자인,movement and life design,2.0,2,,major
+1,2,전공선택,113546,재활요가,rehabilitation yoga,1.0,2,,major
+1,2,전공선택,114441,건강체력관리,Health and physical fitness management,1.0,2,,major
+1,2,전공선택,114658,재활스포츠테이핑,Rehabilitation Sports Taping,1.0,2,,major
+1,2,전공선택,178868,골프,Golf,1.0,2,,major
+2,1,전공필수,112745,스포츠심리학,Sports Psyschology,2.0,2,,major
+2,1,전공필수,114469,트레이닝방법론,Training Methodology,2.0,2,,major
+2,1,전공선택,109643,기능해부학,Anatomy,2.0,2,,major
+2,1,전공선택,112992,필라테스,Pilates,1.0,2,,major
+2,1,전공선택,113543,요가,Yoga,1.0,2,,major
+2,1,전공선택,114442,구기운동,Team Sports,1.0,2,,major
+2,1,전공선택,114443,리듬스포츠1,Rhythm Sports1,1.0,2,,major
+2,1,전공선택,114460,웨이트트레이닝,Weight Training,1.0,2,,major
+2,2,전공필수,112742,스포츠교육학,Sports Pedagogy,2.0,2,,major
+2,2,전공선택,112725,건강체력평가,Health Fitness Evaluation,2.0,2,,major
+2,2,전공선택,112732,노인체육론,Elderly Physical Education,2.0,2,,major
+2,2,전공선택,112743,스포츠마사지,Sports Massage,1.0,2,,major
+2,2,전공선택,113534,리바디무브먼트,Re-Body Movement,1.0,2,,major
+2,2,전공선택,113545,응급구조및처치,First Aid and Treatment,2.0,2,,major
+2,2,전공선택,113549,퍼스널트레이닝,Personal Training,1.0,2,,major
+2,2,전공선택,114447,생활테니스,Life Tennis,1.0,2,,major
+3,1,전공선택,112761,운동상해,Sports Injury,2.0,2,,major
+3,1,전공선택,113530,교정운동,Corrective Exercise,1.0,2,,major
+3,1,전공선택,113533,동작분석및자세평가,Motion Analysis and Posture Evaluation,1.0,2,,major
+3,1,전공선택,113548,재활필라테스(Rehabilitation Pilates)),,1.0,2,,major
+3,1,전공선택,114444,리듬스포츠2,Rhythm sports2,1.0,2,,major
+3,1,전공선택,114458,운동학습및제어,Motor learning & control,2.0,2,,major
+3,1,전공선택,114464,재활퍼스널트레이닝,Rehabilitation Personal Training,1.0,2,,major
+3,2,전공선택,112765,유아체육론,Early Childhood Physical Education,2.0,2,,major
+3,2,전공선택,113542,에코무브먼트,Ecomovement,1.0,2,,major
+3,2,전공선택,113547,재활운동실습,Rehabilitation Exercise,1.0,2,,major
+3,2,전공선택,114448,스포츠영양학,Sport Nutrition,2.0,2,,major
+3,2,전공선택,114468,창의스포츠,Creative Sports,1.0,2,,major
+4,1,전공선택,112741,생활체육프로그램개발,Life Sports Program Development,2.0,2,,major
+4,1,전공선택,112760,운동부하검사,Exercise Load Test,2.0,2,,major
+4,1,전공선택,113535,멀티미디어실습,Multimedia Practicum,1.0,2,,major
+4,1,전공선택,114449,시니어스포츠지도법,Silver Sports Instruction Method,1.0,2,,major
+4,1,전공선택,114450,운동역학,Sports Biomechanics,2.0,2,,major
+4,1,전공선택,114457,운동처방론,Exercise Prescription,2.0,2,,major
+4,1,전공선택,178873,레져스포츠,Leisure Sports,1.0,2,,major
+4,2,전공선택,112766,작품제작실습,Artwork Production Practice,1.0,2,,major
+4,2,전공선택,112779,특수체육론,Study on Adapted Physical Education,2.0,2,,major
+4,2,전공선택,113536,몸성교육론,Bodiness Education Theory,2.0,2,,major
+4,2,전공선택,113537,생활스포츠교육실습,Life Sports Education Practicum,1.0,2,,major
+4,2,전공선택,113544,운동재활현장실습,Rehabilitation Exercise,1.0,2,,major
+1,0,크로스리스팅,114680,한국생활에티켓,Korean Culture and Etiquette,2.0,2,크로스리스팅(인터내셔널학부),major
+1,1,크로스리스팅,114619,재활치료학,Rehabilitation Therapeutics,3.0,3,크로스리스팅(재활치료전공),major
+1,1,크로스리스팅,114725,바이오메디전공탐색,Understanding Biomedical Fields,1.0,1,크로스리스팅(바이오메디대학자율학부),major

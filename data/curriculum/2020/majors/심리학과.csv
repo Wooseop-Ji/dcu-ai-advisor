@@ -1,0 +1,30 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,113105,심리학개론,Introduction to Psychology,3.0,3,[특성화],major
+1,1,전공선택,113253,발달심리학,Developmental Psychology,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,113227,성격심리학,Psychology of Personality,3.0,3,,major
+1,2,전공선택,113327,학습심리학,Psychology of Learning,3.0,3,,major
+2,1,전공선택,113332,생리심리학,Physiological Psychology,3.0,3,,major
+2,1,전공선택,113367,이상심리학,Abnormal Psychology,3.0,3,[특성화],major
+2,1,전공선택,413224,인지심리학,Cognitive Psychology,3.0,3,[특성화],major
+2,2,전공선택,106265,건강심리학,Health Psychology,3.0,3,,major
+2,2,전공선택,113228,사회심리학,Social Psychology,3.0,3,,major
+2,2,전공선택,413225,심리통계학,Psychological Statistics,3.0,3,[특성화],major
+2,2,전공선택,413226,심리검사,Psychological Testing,3.0,3,[특성화],major
+3,1,전공선택,101091,대인관계심리학,Psychology of Interpersonal Relationship,3.0,3,,major
+3,1,전공선택,110519,실험및조사방법론,Experimental and Survey Methodology,3.0,3,,major
+3,1,전공선택,113324,상담심리학,Counseling Psychology,3.0,3,[특성화],major
+3,1,전공선택,413323,소비자심리학,Consumer Psychology,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,101843,범죄심리학,Criminal Psychology,3.0,3,,major
+3,2,전공선택,102163,집단상담,Group Counseling,3.0,3,,major
+3,2,전공선택,110520,뇌와인지,Brain and Cognition,3.0,3,,major
+3,2,전공선택,113464,산업심리학,Industrial Psychology,3.0,3,,major
+4,1,전공선택,104854,진로상담,Career Counseling,3.0,3,,major
+4,1,전공선택,108341,임상현장실습,Psychological Practice,3.0,6,[현장] [DCU마스터],major
+4,1,전공선택,113421,임상심리학,Clinical Psychology,3.0,3,,major
+4,1,전공선택,113457,조직심리학,Organizational Psychology,3.0,3,,major
+4,2,전공선택,102164,가족치료,Family Therapy,3.0,3,,major
+4,2,전공선택,107665,중독심리학,Understanding of Addictive Behavior,3.0,3,,major

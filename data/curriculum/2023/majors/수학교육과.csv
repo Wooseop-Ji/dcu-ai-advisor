@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,104832,기하학일반,Geometry,3.0,3,,major
+1,1,전공선택,175101,미분적분학1,Calculus 1,3.0,4,,major
+1,2,전공선택,105471,집합론,Set Theory,3.0,3,,major
+1,2,전공선택,105473,수학사와수학교육,History of Mathematics and Mathematics Education,3.0,3,,major
+1,2,전공선택,111422,미분적분학실습,Problem Solving for Calculus,1.0,2,,major
+1,2,전공선택,175102,미분적분학2,Calculus 2,3.0,3,,major
+2,1,전공선택,104829,선형대수,Linear Algebra,3.0,3,,major
+2,1,전공선택,104835,해석학,Analysis,3.0,4,,major
+2,1,전공선택,104839,정수론,Number Theory,3.0,3,,major
+2,1,전공선택,104845,수학교육론,Mathematics Education,3.0,3,,major
+2,2,전공선택,104836,고급선형대수,Advanced Linear Algebra,3.0,3,,major
+2,2,전공선택,104838,확률및통계,Probability & Statistics,3.0,3,,major
+2,2,전공선택,105509,고급해석학,Advanced Analysis,3.0,4,,major
+2,2,전공선택,108126,미분방정식,Differential Equation,1.0,2,,major
+2,2,교직,105474,수학교과논리및논술,Logic & Essay Writing on Mathematics,3.0,3,,major
+3,1,전공선택,104843,위상수학,Topology,3.0,3,,major
+3,1,전공선택,104844,현대대수학,Modern Algebra,3.0,3,,major
+3,1,전공선택,111420,기초통계분석,Basic Statistical Analysis,3.0,3,,major
+3,1,교직,105186,수학교과교육론,Theoretical Foundation of Teaching Mathematics,3.0,3,,major
+3,2,전공선택,104841,미분기하학,Differential Geometry,3.0,3,,major
+3,2,전공선택,104847,복소해석학,Complex Analysis,3.0,4,,major
+3,2,전공선택,105508,고급현대대수학,Advanced Mordern Algebra,3.0,3,,major
+3,2,전공선택,111188,고급위상수학,Advanced Topology,3.0,3,,major
+3,2,교직,105188,수학교과교재및연구법,Material Development & Teaching Methods in Mathematics,3.0,3,,major
+4,1,전공선택,104849,조합및그래프이론,Adcanced Discrete Mathematics,3.0,3,,major
+4,1,전공선택,105467,해석지도연습,Guidance Practice of Analysis,2.0,4,[DCU마스터],major
+4,1,전공선택,111626,현장수업연구및비평(캡스톤디자인),Study and Criticism for School Classes(Capstone Design),2.0,4,,major
+4,2,전공선택,105469,대수지도연습,Guidance Practice of Algebra,2.0,4,,major
+4,2,전공선택,111627,통합수학문제해결(캡스톤디자인),Uified Mathematics Problem Solving(Capstone Design),2.0,4,,major
+4,2,전공선택,112348,인공지능과수학교육,Artificial intelligence and Mathemitics Education,2.0,4,[DCU마스터],major

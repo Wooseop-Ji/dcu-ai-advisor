@@ -1,0 +1,42 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,111373,이산수학,Discrete Mathematics,2.0,2,,major
+1,1,전공필수,111532,소프트웨어실무영어,Software Practical English,2.0,3,,major
+1,1,전공필수,112502,소프트웨어길라잡이,Introduction to Software,2.0,2,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110573,파이썬프로그래밍,Python Programming,2.0,4,,major
+1,1,전공선택,114502,데이터사이언스의이해( Introduction to Data Science),,2.0,2,,major
+1,2,전공필수,109988,C프로그래밍,C Programming,2.0,4,,major
+1,2,전공필수,111386,확률과통계,Probability and Statistics,2.0,2,,major
+1,2,전공필수,111533,소프트웨어영어기술문서작성,Software Technical Writing in English,2.0,3,,major
+1,2,전공필수,111535,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,1.0,2,,major
+1,2,전공선택,111574,리눅스기초,Basic Linux,2.0,4,,major
+2,1,전공필수,110571,자바프로그래밍,Java Programming,2.0,4,,major
+2,1,전공필수,114882,AX기술과응용개요,Introduction to AX Technologies and Applications,1.0,1,,major
+2,1,전공선택,111540,선형대수,Linear Algebra,2.0,2,,major
+2,1,전공선택,114267,자료구조,Data Structure,3.0,4,,major
+2,1,전공선택,274322,인공지능,Artificial Intelligence,3.0,4,,major
+2,2,전공선택,109869,인공지능실무,Artificial Intelligence Practices,2.0,3,,major
+2,2,전공선택,114271,알고리즘,Algorithms,3.0,4,,major
+2,2,전공선택,114504,빅데이터분석기초,Basic Big Data Analysis,3.0,4,,major
+2,2,전공선택,114505,빅데이터컴퓨팅기초,Basic Big Data Computing,3.0,4,,major
+3,1,전공선택,102604,데이터베이스,Database,3.0,4,,major
+3,1,전공선택,111363,기계학습,Machine Learning,3.0,4,,major
+3,1,전공선택,111543,소프트웨어와기업가정신,Software and Entrepreneurship,1.0,2,,major
+3,1,전공선택,111581,운영체제(캡스톤디자인),Operating System (Capstone Design),3.0,4,,major
+3,1,전공선택,114506,빅데이터컴퓨팅실무(캡스톤디자인),Big Data Computing Practice (Capstone Design),3.0,4,[DCU마스터],major
+3,2,전공필수,114507,소프트웨어창의설계1(캡스톤디자인),Software Creative Design 1 (Capstone Design),2.0,4,[DCU마스터],major
+3,2,전공필수,114510,창업인턴프로젝트,Startup and Intern Project,2.0,4,,major
+3,2,전공선택,104668,데이터마이닝,Data Mining,3.0,4,,major
+3,2,전공선택,110581,클라우드컴퓨팅,Cloud Computing,3.0,4,,major
+3,2,전공선택,114503,딥러닝,Deep Learning,3.0,4,,major
+4,1,전공필수,111541,소프트웨어기술창업및지적재산권의이해,Understanding of Software Technology Startup and Intellectual Property,1.0,2,,major
+4,1,전공필수,114508,소프트웨어창의설계2(캡스톤디자인),Software Creative Design 2 (Capstone Design),2.0,4,[DCU마스터],major
+4,1,전공선택,106866,소프트웨어공학(캡스톤디자인),Software Engineering(Capstone Design),3.0,4,,major
+4,1,전공선택,114512,풀스택개발,Full Stack Development,3.0,4,,major
+4,2,전공선택,114509,자연어처리,Natural Language Processing,3.0,4,,major
+4,2,전공선택,114511,컴퓨터비전,Computer Vision,3.0,4,,major
+4,2,전공선택,114881,AI산학프로젝트(캡스톤디자인),AI Industry-Academic Project(Capstone Design),2.0,4,,major
+1,0,크로스리스팅,114679,전공영어,English for Major Studies,3.0,3,크로스리스팅(인터내셔널학부),major
+1,1,크로스리스팅,114136,소프트웨어기초(수학/정보),Fundamentals for Software,3.0,4,크로스리스팅(창의융합대학),major

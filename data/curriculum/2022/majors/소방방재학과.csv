@@ -1,0 +1,31 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112667,공학길라잡이(소방방재),Introduction to Engineering,2.0,2,,major
+1,1,전공선택,112680,소방학개론I,Introduction to Fire Protection I,3.0,3,,major
+1,2,전공선택,112674,소방이공기초,Basics in Fire Fighting Science and Engineering,2.0,2,,major
+1,2,전공선택,112677,소방정책론,Fire Service Policy,3.0,3,,major
+1,2,전공선택,112684,소방화학,Fire Chemistry,3.0,3,,major
+2,1,전공선택,112672,소방열역학,Fire Thermodynamics,3.0,3,,major
+2,1,전공선택,112676,소방전기공학,Electricity technology for fire safety,3.0,3,,major
+2,1,전공선택,112682,소방행정법총론,General Fire Administration Law,3.0,3,,major
+2,1,전공선택,113659,소방학개론,Introduction to Fire Protection,3.0,3,,major
+2,2,전공선택,112673,소방유체역학,Fluid mechanics for fire safety,3.0,3,,major
+2,2,전공선택,112686,소화약제학,Fire Extinguishing Agents,3.0,3,,major
+2,2,전공선택,112688,위험물질론,Theory of hazardous materials,3.0,3,,major
+2,2,전공선택,113660,소방법규해설(Ⅱ),Commentary of Fire Protection Laws(Ⅱ),3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,112685,소화설비론,Fire Extinguishing Systems,3.0,3,,major
+3,1,전공선택,112687,위험물시설관리,Theory of hazardous material facilities,3.0,3,,major
+3,1,전공선택,112689,재난관리론,Disaster control and management,3.0,3,,major
+3,1,전공선택,113664,소방설비(Ⅰ)-전기,Fire fighting electrical equipment (I),3.0,3,,major
+3,2,전공선택,112666,건축소방학,Fire safety for buildings,3.0,3,,major
+3,2,전공선택,112675,소방장비실험실습,Experiments with Fire Fighting Equipment,2.0,3,,major
+3,2,전공선택,112690,화재공학,Fire Dynamics,3.0,3,,major
+3,2,전공선택,113665,소방설비(Ⅱ)-기계,Fire fighting Mechanical equipment (II),3.0,3,,major
+4,1,전공선택,112665,CAD&CAE,CAD & CAE,2.0,3,,major
+4,1,전공선택,113662,소방검사실무,Fire inspection,3.0,3,,major
+4,1,전공선택,113663,화재진압실무(캡스톤디자인I),Fire suppression practice (Capstone Design I),3.0,4,,major
+4,2,전공선택,112683,소방행정실무(캡스톤디자인II),Fire administration practice (Capstone Design II),2.0,3,,major
+4,2,전공선택,112691,화재조사론,Practices in Fire Investigation,2.0,2,,major

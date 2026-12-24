@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,110898,글로벌상거래와관습의이해,understanding of global commerce & customs,3.0,3,,major
+1,1,전공선택,142102,무역학개론,Introduction to International Trade,3.0,3,,major
+1,2,전공선택,108939,국제통상의이해,Understanding of International Trade,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,110935,물류학개론,The Principles of Logistics,3.0,3,,major
+2,1,전공선택,108951,국제운송관리기초,International Transport management,3.0,3,,major
+2,1,전공선택,142222,무역실무,Practice in International Trade,3.0,3,,major
+2,1,전공선택,142223,미시경제학,Microeconomics,3.0,3,,major
+2,2,전공선택,101938,무역계약론,International Trade Contract,3.0,3,,major
+2,2,전공선택,107969,국제물류관리론,International logistics management,3.0,3,,major
+2,2,전공선택,110568,신흥시장조사론,Emerging Market Analysis,3.0,3,,major
+2,2,전공선택,142224,거시경제학,Macroeconomics,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,108953,글로벌물류전략,Global Logistics Strategy,3.0,3,,major
+3,1,전공선택,110569,수출입통관과FTA,Export and Import Customs and FTA,3.0,3,,major
+3,1,전공선택,112969,글로벌무역환경론(캡스톤디자인),Global Trade Environments(capstone desigh),3.0,3,,major
+3,1,전공선택,142364,재정학,Public Finance,3.0,3,,major
+3,2,전공선택,104618,무역영어(영어강좌),International Trade English,3.0,3,,major
+3,2,전공선택,104621,무역결제론,International Trade Settlement,3.0,3,[DCU마스터],major
+3,2,전공선택,111265,해외시장조사론(캡스톤디자인),Oversea Market Research(Capstone Design),3.0,3,,major
+3,2,전공선택,340421,무역보험론,International Trade Insurance,3.0,3,,major
+4,1,전공선택,104623,국제무역자료분석론(영어강좌),Empirical Analysis on International Trade,3.0,3,,major
+4,1,전공선택,104624,무역클레임론,Claims in International Trade,3.0,3,[DCU마스터],major
+4,1,전공선택,108952,무역및물류법규,Law in International Trade and Logistics,3.0,3,,major
+4,2,전공선택,104622,국제무역정책,International Trade Policy,3.0,3,,major
+4,2,전공선택,108955,국제마케팅,International Marketing,3.0,3,,major

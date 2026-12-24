@@ -1,0 +1,38 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113335,반려동물학,Companion Animal Science,2.0,2,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113329,반려동물기초실험,Basic Experiment for Companion Animal Science,1.0,2,,major
+1,1,전공선택,113342,일반실험동물의학,General Laboratory Animal Medicine,2.0,2,,major
+1,2,전공필수,113319,동물해부생리학및실습,Animal Anatomy Physiology & Practice,3.0,4,,major
+1,2,전공선택,113306,동물번식학,Animal Reproduction,2.0,2,,major
+1,2,전공선택,113337,세포배양공학및실험,Cell Culture Engineering and Experiments,2.0,3,,major
+2,1,전공필수,113304,동물공중보건학,animal public health,3.0,3,,major
+2,1,전공필수,113316,동물보건행동학및실습,Animal Behavior & Practice,3.0,4,,major
+2,1,전공필수,113318,동물질병학,Animal Disease,3.0,3,,major
+2,1,전공선택,113302,견종학,Dog Breeding,2.0,2,,major
+2,1,전공선택,113341,의학용어학,Medical Terminology,2.0,2,,major
+2,2,전공필수,113309,동물보건내과학및실습,Animal Health Internal Medicine & Practice,3.0,4,,major
+2,2,전공필수,113340,의약품관리학및실습,Pharmaceutical Management & Practice,3.0,4,,major
+2,2,전공선택,113303,동물감염성질병진단및실험,Animal Infectious Disease Diagnostic & Experiment,3.0,4,,major
+2,2,전공선택,113328,반려동물건강학,companion animal health science,3.0,3,,major
+2,2,전공선택,113339,수의생리학,Veterinary Physiology,3.0,3,,major
+3,1,전공필수,113313,동물보건외과학및실습,Animal Health Surgery & Practice,3.0,4,,major
+3,1,전공필수,113315,동물보건임상병리학및실습,Animal Clinical Pathology & Practice,3.0,4,,major
+3,1,전공선택,113317,동물약리학및약물가이드,Animal Pharmacology and Guideline of Animal Drug,2.0,2,,major
+3,1,전공선택,113330,반려동물복지학,companion animal welfare science,3.0,3,,major
+3,1,전공선택,113331,반려동물산업및용품제작(캡스톤디자인),Companion animal industry and product manufacturing (Capstone Design),2.0,3,,major
+3,2,전공필수,113311,동물보건영상학및실습,Animal Health Imaging & Practice,2.0,3,,major
+3,2,전공필수,113314,동물보건응급간호학및실습,Animal Health Emergency Nursing & Practice,2.0,3,,major
+3,2,전공선택,113305,동물매개치료,Animal-mediated therapy,2.0,2,,major
+3,2,전공선택,113320,반려동물간호학,companion animal nursing,3.0,3,,major
+3,2,전공선택,113336,반려동물훈련및실습,Pet Training & Practice,3.0,4,,major
+3,2,전공선택,113338,소동물내분비학,Small Animal Endocrinology,3.0,3,,major
+4,1,전공필수,113307,동물병원실무및실습,Animal hospital practice & practice,3.0,4,,major
+4,1,전공필수,113308,동물병원현장실습,Animal hospital internship,2.0,4,,major
+4,1,전공필수,113310,동물보건복지및법규,"Animal Health, Welfare, and Law",2.0,2,,major
+4,1,전공필수,113312,동물보건영양학,Animal Health and Nutrition,3.0,3,,major
+4,2,전공선택,113334,반려동물일반미용,Pet Beauty,3.0,3,,major
+4,2,전공선택,113343,펫의상및미용실습,Pet costume & Beauty Practice,3.0,4,,major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major

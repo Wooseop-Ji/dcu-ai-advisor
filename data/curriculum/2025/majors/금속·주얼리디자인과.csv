@@ -1,0 +1,42 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,112237,금속재료와기법1-1,Metallic materials and techniques1-1,2.0,4,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112791,귀금속감정과디자인,Gemmology and Design,2.0,4,,major
+1,1,전공선택,113589,재료실습1-1,Material Workshop1-1,2.0,4,,major
+1,1,전공선택,113592,3D디자인1-1(3D design 1-1),,2.0,4,,major
+1,2,전공필수,112238,금속재료와기법1-2,Metallic materials and techniques1-2,2.0,4,,major
+1,2,전공선택,106268,창작장신구2,Creative jewelry2,2.0,4,,major
+1,2,전공선택,112790,3D디자인1-2(3D design),,2.0,4,,major
+1,2,전공선택,112997,재료실습1-2,Material Workshop1-2,2.0,4,,major
+1,2,전공선택,112998,귀금속감정과디자인1-2,Theory of Gem Grading and Design,2.0,4,,major
+2,1,전공필수,106123,재료실습2-1,Material Workshop2-1,2.0,4,,major
+2,1,전공선택,106263,주얼리표현기법2-1,Expression Techniques Jewelry2-1,2.0,4,,major
+2,1,전공선택,112500,3D디자인2-1(3D design 2-1),,2.0,4,,major
+2,1,전공선택,114562,2D디자인2-1(2D DESIGN2-1),,2.0,4,,major
+2,2,전공필수,106130,재료실습2-2,Material Workshop2-2,2.0,4,,major
+2,2,전공선택,106132,주얼리표현기법2-2,Expression Techniques Jewelry2-2,2.0,4,,major
+2,2,전공선택,109992,전례미술의이해,Understanding of Liturgical Art,1.0,1,,major
+2,2,전공선택,112501,3D디자인2-2(3D design 2-2),,2.0,4,,major
+2,2,전공선택,113964,주얼리마케팅,jewelry marketing,1.0,2,,major
+2,2,전공선택,114563,2D디자인2-2(2D DESIGN2-2),,2.0,4,,major
+3,1,전공선택,106135,재료실습3-1,Material Workshop3-1,2.0,4,,major
+3,1,전공선택,106266,주얼리표현기법3-1,Expression Techniques Jewelry3-1,2.0,4,,major
+3,1,전공선택,111478,장식디자인3-1(캡스톤디자인),Ornament Design3-1(Capstone Design),2.0,4,,major
+3,1,전공선택,112395,3D디자인3-1(3D design 3-1),,2.0,4,,major
+3,1,전공선택,114564,2D디자인3-1(2D DESIGN3-1),,2.0,4,,major
+3,1,전공선택,114566,창작장신구3-1,Creative jewelry3-1,2.0,4,,major
+3,2,전공필수,106140,조형디자인3-2,Formative design3-2,2.0,4,[DCU마스터],major
+3,2,전공선택,106143,주얼리표현기법3-2,Expression Techniques Jewelry3-2,2.0,4,,major
+3,2,전공선택,112241,장식디자인3-2(캡스톤디자인),Ornament Design3-2(Capstone Design),2.0,4,,major
+3,2,전공선택,112396,3D디자인3-2(3D design 3-2),,2.0,4,,major
+3,2,전공선택,114565,2D디자인3-2(2D DESIGN3-2),,2.0,4,,major
+4,"1,2",전공선택,108482,금속주얼리현장실습,Metal Jewelry field placement,12.0,40,[현장],major
+4,1,전공선택,106145,조형디자인4-1,Formative Design4-1,2.0,4,[DCU마스터],major
+4,1,전공선택,106148,주얼리표현기법4-1,Expression Techniques Jewelry4-1,2.0,4,,major
+4,1,전공선택,113588,3D디자인4-1(캡스톤디자인)(3D DESIGN4-1(Capstone Design)),,2.0,4,,major
+4,1,전공선택,115248,재료실습4-1(캡스톤디자인),Material Workshop4-1(Capstone Design),2.0,4,,major
+4,2,전공선택,106153,주얼리표현기법4-2,Expression Techniques Jewelry4-2,2.0,4,,major
+4,2,전공선택,112240,디자인포트폴리오(캡스톤디자인),Design Portfolio(capston design),2.0,4,[DCU마스터],major
+4,2,전공선택,113590,재료실습4-2(캡스톤디자인),Material Workshop4-2(Capstone Design),2.0,4,,major

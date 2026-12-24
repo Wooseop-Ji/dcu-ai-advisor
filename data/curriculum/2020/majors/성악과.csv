@@ -1,0 +1,55 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,102880,성악전공실기,Major,2.0,4,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,102566,시창청음,Sight-Singing and Ear-Training,2.0,2,,major
+1,1,전공선택,106563,연주법1-1,Performance1-1,1.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,181121,합창1-1,Chorus 1-1,2.0,4,,major
+1,1,전공선택,381156,음악통론,Introduction to Music,2.0,2,,major
+1,2,전공필수,381128,성악전공실기,Voice Major 1-2,2.0,4,,major
+1,2,전공선택,106564,연주법1-2,Performance1-2,1.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,111026,이태리딕션과가곡,Italian Diction Skills and Art Song,2.0,2,,major
+1,2,전공선택,111147,화성학2,Harmony 2,2.0,2,,major
+1,2,전공선택,181122,합창1-2,Chorus 1-2,2.0,4,,major
+1,2,전공선택,181128,시창청음2,Sight-Singing and Ear-Training 2,2.0,2,,major
+2,1,전공필수,181221,성악전공실기,Voice Major 2-1,2.0,4,,major
+2,1,전공필수,106557,연주법2-1,Performance2-1,1.0,2,,major
+2,1,전공선택,104974,성악클래스1,Vocal Music Class 1,2.0,2,,major
+2,1,전공선택,110915,독일어딕션과가곡,German Diction Skills and Lied,2.0,2,,major
+2,1,전공선택,181223,합창2-1,Chorus 2-1,2.0,4,,major
+2,1,전공선택,181255,시창청음3,Sight-Singing and Ear-Training 3,2.0,2,,major
+2,2,전공필수,181222,성악전공실기,Voice Major 2-2,2.0,4,,major
+2,2,전공필수,106558,연주법2-2,Performance2-2,1.0,2,,major
+2,2,전공선택,104975,성악클래스2,Vocal Music Class 2,2.0,2,,major
+2,2,전공선택,111130,한국가곡클래스,Korean Art Song Class,2.0,2,,major
+2,2,전공선택,181224,합창2-2,Chorus 2-2,2.0,4,,major
+3,1,전공필수,181321,성악전공실기,Voice Major 3-1,2.0,4,,major
+3,1,전공필수,106559,연주법3-1,Performance3-1,1.0,2,,major
+3,1,전공선택,111127,프랑스어딕션과가곡,French Diction Skills and Chanson,2.0,2,,major
+3,1,전공선택,181323,합창3-1,Chorus 3-1,2.0,4,,major
+3,1,교직,103902,음악교과교육론,Theory of Curriculum,3.0,3,,major
+3,2,전공필수,181322,성악전공실기,Voice Major 3-2,2.0,4,,major
+3,2,전공필수,106560,연주법3-2,Performance3-2,1.0,2,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,104141,음악교수법,Teaching Method of Music,3.0,3,,major
+3,2,전공선택,110966,세계의예술가곡,Art Songs in Worldwide,2.0,2,,major
+3,2,전공선택,181324,합창3-2,Chorus 3-2,2.0,4,,major
+3,2,교직,105181,음악교과교재및연구법,Instruction Planning & Teaching Practice,3.0,3,,major
+3,2,교직,105212,음악교과논리및논술,Music Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공필수,181421,성악전공실기,Voice Major 4-1,2.0,4,,major
+4,1,전공선택,104142,합창지도법,Teaching Method in Choral Music,2.0,2,[DCU마스터],major
+4,1,전공선택,104976,동요지도사1,The Children's Song Instructor 1,2.0,2,[DCU마스터],major
+4,1,전공선택,110932,무대연기연출,Stage Acting and Monologue,2.0,2,,major
+4,2,전공필수,181422,성악전공실기,Voice Major 4-2,2.0,4,,major
+4,2,전공선택,104977,동요지도사2,The Children's Song Instructjor 2,2.0,2,,major
+4,2,전공선택,110933,무대종합예술,Integrated Art on Stage,2.0,2,,major
+4,2,전공선택,110964,성가곡클래스,Church music,2.0,2,,major
+4,2,전공선택,111010,오페라클래스,Opera Class,2.0,2,,major
+1,1,크로스리스팅,111146,화성학1,Harmony 1,2.0,2,크로스리스팅(관현악과),major
+3,1,크로스리스팅,185233,서양음악사,History of Western Music,2.0,2,크로스리스팅(피아노과),major
+3,2,크로스리스팅,384366,서양음악사2,History of Western Music 2,2.0,2,크로스리스팅(관현악과),major
+4,1,크로스리스팅,102842,국악개론,Introduction to Traditional Korean Music,2.0,2,크로스리스팅(피아노과),major
+4,1,크로스리스팅,108771,합창·합주지도법,Teaching Method of Chorus & Orchestra,2.0,2,크로스리스팅(관현악과),major
+4,2,크로스리스팅,102838,국악실기,Practice of Korean Classical Music,2.0,2,크로스리스팅(관현악과),major
+4,2,크로스리스팅,104149,음악분석및형식론,Analysis of Music and Musical Form,2.0,2,크로스리스팅(피아노과),major

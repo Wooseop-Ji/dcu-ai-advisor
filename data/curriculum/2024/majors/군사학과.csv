@@ -1,0 +1,37 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112693,간부선발도구1,Officer selection tool Ⅰ,1.0,2,,major
+1,1,전공선택,112700,국어,Korean,2.0,2,,major
+1,1,전공선택,112705,군사체육1,Military sports Ⅰ,1.0,2,,major
+1,1,전공선택,112710,군사학의특성과진로,Characteristic and Career path of Military Science,1.0,1,,major
+1,1,전공선택,113528,한국사1,Korean History 1,1.0,2,,major
+1,2,전공선택,112694,간부선발도구2,Officer selection tool Ⅱ,1.0,2,,major
+1,2,전공선택,112706,군사체육2,Military sports Ⅱ,1.0,2,,major
+1,2,전공선택,112709,군사학개론,Introduction to military studies,3.0,3,,major
+1,2,전공선택,112716,세계전쟁사,World War history,3.0,3,,major
+1,2,전공선택,112717,역량면접1,Competency Interview Ⅰ,1.0,2,,major
+1,2,전공선택,113529,한국사2,Korean History 2,1.0,2,,major
+2,1,전공선택,112701,국제관계론,International Relations Theory,3.0,3,,major
+2,1,전공선택,112707,군사체육3,Military sports Ⅲ,1.0,2,,major
+2,1,전공선택,112712,리더십,Leadership,3.0,3,,major
+2,1,전공선택,112718,역량면접2,Competency Interview Ⅱ,1.0,2,,major
+2,1,전공선택,112720,전쟁론,War Theory,3.0,3,,major
+2,2,전공선택,112695,국가안보론,Theory of National Security,3.0,3,,major
+2,2,전공선택,112704,군사영어,Military English,2.0,2,,major
+2,2,전공선택,112708,군사체육4,Military sports Ⅳ,1.0,2,,major
+2,2,전공선택,112713,무기체계론,Weapons System Theory,3.0,3,,major
+2,2,전공선택,112715,북한학,North Korean studies,3.0,3,,major
+3,1,전공선택,103503,위기관리론,Crisis Management Theories,3.0,3,,major
+3,1,전공선택,112698,국방정책론,Theories of Defense Policy,3.0,3,,major
+3,1,전공선택,112711,동아시아군사안보론,East Asian Military Security Theory,3.0,3,,major
+3,1,전공선택,112723,한국전쟁사,History of the Korean War,3.0,3,,major
+3,2,전공선택,112696,국가정보론,National Information Theory,3.0,3,,major
+3,2,전공선택,112697,국방경제론,Defense Economics Theory,3.0,3,,major
+3,2,전공선택,112699,국방조직관리론,Defense Organization Management Theory,3.0,3,,major
+4,1,전공선택,112703,군사법,Military Laws,2.0,2,,major
+4,1,전공선택,112714,민군관계론,Civil-Military Relation Theory,3.0,3,,major
+4,1,전공선택,112719,역사와국가관( History and Patriotic View),,3.0,3,,major
+4,2,전공선택,112702,군대윤리,Military Ethics,2.0,2,,major
+4,2,전공선택,114529,직업군인실무,Practice of Career Soldiers,2.0,2,,major

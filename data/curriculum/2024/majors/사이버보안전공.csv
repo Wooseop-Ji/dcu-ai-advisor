@@ -1,0 +1,65 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,111532,소프트웨어실무영어,Software Practical English,2.0,3,,school
+1,1,전공필수,112502,소프트웨어길라잡이,Introduction to Software,2.0,2,,school
+1,1,전공필수,111373,이산수학,Discrete Mathematics,2.0,2,,school
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,school
+1,2,전공필수,109988,C프로그래밍,C Programming,2.0,4,,school
+1,2,전공필수,111386,확률과통계,Probability and Statistics,2.0,2,,school
+1,2,전공필수,111533,소프트웨어영어기술문서작성,Software Technical Writing in English,2.0,3,,school
+1,2,전공필수,111535,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,1.0,2,,school
+1,1,크로스리스팅,114136,소프트웨어기초(수학/정보),Fundamentals for Software,3.0,4,크로스리스팅(창의융합대학),school
+2,1,전공필수,110571,자바프로그래밍,Java Programming,2.0,4,,major
+2,1,전공필수,111540,선형대수,Linear Algebra,2.0,2,,major
+2,1,전공필수,111542,소프트웨어영어커뮤니케이션,Software English Communication,1.0,2,,major
+2,1,전공선택,109140,보안프로그래밍,Security Programming,2.0,4,,major
+2,1,전공선택,111538,리눅스,Linux,2.0,4,,major
+2,1,전공선택,111566,보안수학,Security Mathematics,2.0,2,,major
+2,1,전공선택,128323,자료구조,Data Structures,3.0,4,,major
+2,2,전공선택,104572,컴퓨터보안,Computer Security,2.0,2,,major
+2,2,전공선택,111546,시스템프로그래밍,System Programming,2.0,3,,major
+2,2,전공선택,111563,기초암호학,Basic Cryptography,3.0,3,,major
+2,2,전공선택,111565,리버스공학,Reverse Engineering,2.0,3,,major
+2,2,전공선택,347321,컴퓨터구조,Computer Architecture,3.0,3,,major
+3,1,전공필수,111543,소프트웨어와기업가정신,Software and Entrepreneurship,1.0,2,,major
+3,1,전공선택,102604,데이터베이스,Database,3.0,4,,major
+3,1,전공선택,104135,알고리즘,Algorithms,3.0,4,,major
+3,1,전공선택,107458,서버구축및보안실습,Server Hosting and Security Practice,2.0,4,,major
+3,1,전공선택,109089,컴퓨터네트워크,Computer Networks,2.0,3,,major
+3,1,전공선택,109136,시스템인증과보호,System Authentication and Defence,2.0,3,,major
+3,1,전공선택,111567,암호해석,Cryptanalysis,3.0,4,,major
+3,2,전공필수,111544,소프트웨어창의설계1(캡스톤디자인),Software Creative Design 1 (Capstone Design),1.0,2,[DCU마스터],major
+3,2,전공필수,111549,창업인턴프로젝트,Startup and Intern Project,1.0,2,,major
+3,2,전공선택,106369,운영체제,Operating Systems,3.0,4,,major
+3,2,전공선택,106866,소프트웨어공학(캡스톤디자인),Software Engineering(Capstone Design),3.0,4,,major
+3,2,전공선택,109132,컴퓨터포렌식,Computer Forensics,2.0,4,,major
+3,2,전공선택,111564,데이터베이스보안,Database Security,2.0,3,,major
+3,2,전공선택,111569,오토모티브모바일보안,Automotive Mobile Security,2.0,3,,major
+4,1,전공필수,111541,소프트웨어기술창업및지적재산권의이해,Understanding of Software Technology Startup and Intellectual Property,1.0,2,,major
+4,1,전공필수,111545,소프트웨어창의설계2(캡스톤디자인),Software Creative Design 2 (Capstone Design),1.0,2,[DCU마스터],major
+4,1,전공선택,107097,해킹과바이러스,Hacking and Virus,3.0,4,,major
+4,1,전공선택,109138,보안관제시스템실무,Security Control System and Practice,2.0,4,,major
+4,1,전공선택,109144,정보보호관리체계구축,Information Security Management System Construction,2.0,3,,major
+4,1,전공선택,111568,오토모티브네트워크보안,Automotive Network Security,2.0,2,,major
+4,2,전공선택,107105,침입탐지와방지,Intrusion Detection and Prevention,2.0,3,,major
+4,2,전공선택,111539,블랜디드매시업프로젝트(캡스톤디자인),Blended Mesh-up Project (Capstone Design),2.0,4,,major
+1,0,크로스리스팅,114255,컴퓨터보안,Computer Security,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114258,소프트웨어길라잡이,Introduction to Software,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114259,파이썬프로그래밍,Python Programming,3.0,4,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114303,한국어말하기쓰기1,Korean Speaking and Writing1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114260,선형대수,Linear Algebra,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,1,크로스리스팅,114261,소프트웨어영어기술문서작성,Software Technical Writing in English,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,1,크로스리스팅,114262,인공지능,Artificial Intelligence,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114575,한국의사회문화,Korean Society and Culture,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,110573,파이썬프로그래밍,Python Programming,2.0,3,크로스리스팅(AI빅데이터공학과),major
+2,2,크로스리스팅,114264,컴퓨터구조,Computer Architecture,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114266,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,3.0,4,크로스리스팅(인공지능컴퓨터전공),major
+3,1,크로스리스팅,114267,자료구조,Data Structure,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+3,1,크로스리스팅,114268,기계학습,Machine Learning,3.0,4,크로스리스팅(인공지능컴퓨터전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major
+4,1,크로스리스팅,114274,소프트웨어와기업가정신,Software and Entrepreneurship,3.0,3,크로스리스팅(인공지능컴퓨터전공),major

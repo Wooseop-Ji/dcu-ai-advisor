@@ -1,0 +1,36 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,111305,일반화학연습1,General Chemistry Practice 1,1.0,1,,major
+1,1,전공선택,177121,일반화학1,General Chemistry 1,3.0,3,,major
+1,1,전공선택,177152,일반화학실험1,General Chemistry Laboratory 1,1.0,2,,major
+1,2,전공선택,111306,일반화학연습2,General Chemistry Practice 2,1.0,1,,major
+1,2,전공선택,177122,일반화학2,General Chemistry 2,3.0,3,,major
+1,2,전공선택,177255,일반화학실험2,General Chemistry Laboratory 2,1.0,2,,major
+2,1,전공선택,111301,기초분석화학연습,Basic Analytical Chemistry Practice,1.0,1,,major
+2,1,전공선택,111302,기초유기화학연습,Basic Organic Chemistry Practice,1.0,1,,major
+2,1,전공선택,177232,분석화학실험,Analytical Chemistry Laboratory,2.0,4,,major
+2,1,전공선택,477221,기초유기화학,Basic Organic Chemistry,3.0,3,,major
+2,1,전공선택,477225,기초분석화학,Basic Analytical Chemistry,3.0,3,,major
+2,2,전공선택,102726,분석화학,Analytical Chemistry,3.0,3,,major
+2,2,전공선택,108792,기초물리화학,Basic Physical Chemistry,3.0,3,,major
+2,2,전공선택,111303,분석화학연습,Analytical Chemistry Practice,1.0,1,,major
+2,2,전공선택,111304,유기화학연습,Organic Chemistry Practice,1.0,1,,major
+2,2,전공선택,122122,유기화학,Organic Chemistry,3.0,3,,major
+2,2,전공선택,177329,유기화학실험,Organic Chemistry Laboratory,2.0,4,,major
+3,1,전공선택,102376,생유기화학,Bioorganic Chemistry,3.0,3,,major
+3,1,전공선택,177328,물리화학실험,Physical Chemistry Laboratory,2.0,4,,major
+3,1,전공선택,177355,기기분석,Instrumental Analysis,3.0,3,,major
+3,1,전공선택,477223,기초무기화학,Basic Inorganic Chemistry,3.0,3,,major
+3,1,전공선택,477314,물리화학,Physical Chemistry,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,102378,의약화학,Medical Chemistry,3.0,3,,major
+3,2,전공선택,108759,시료준비기술,Techniques in Sample Preparation,3.0,3,,major
+3,2,전공선택,177340,무기화학실험,Inorganic Chemistry Laboratory,2.0,4,,major
+3,2,전공선택,477312,무기화학,Inorganic Chemistry,3.0,3,,major
+4,1,전공선택,101777,재료화학,Material Chemistry,3.0,3,,major
+4,1,전공선택,106819,화학실험설계및응용1(캡스톤디자인),Capstone Design for Life Chemistry 1,2.0,3,,major
+4,1,전공선택,177451,배위화학,Coordination Chemistry,3.0,3,,major
+4,2,전공선택,102730,화장품화학,Cosmetic Chemistry,2.0,2,,major
+4,2,전공선택,110746,화학실험설계및응용2(캡스톤디자인),Capstone Design for Life Chemistry2,2.0,3,,major

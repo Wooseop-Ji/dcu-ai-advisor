@@ -1,0 +1,69 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,112187,미술치료학개론,Introduction to Art Therapy,2.0,2,,major
+1,1,전공필수,113105,심리학개론,Introduction to Psychology,3.0,3,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112191,음악치료학개론,Introduction to Music Therapy,2.0,2,,major
+1,2,전공필수,113253,발달심리학,Developmental Psychology,3.0,3,,major
+1,2,전공선택,112193,클래스기타Ⅰ,Class Guitar Ⅰ,1.0,2,,major
+1,2,전공선택,112195,클래스피아노Ⅰ,Class Piano,1.0,2,,major
+1,2,전공선택,112279,특수아동피아노교육,Piano Pedagogy for Children with Special Needs,2.0,2,,major
+1,2,전공선택,112283,매체연구및실습,Study of Art Medium,2.0,3,,major
+2,1,전공필수,111053,장애아동의이해,Understanding of children with special needs,3.0,3,,major
+2,1,전공필수,113910,음악재활기술( Music Therapy Techniques),,2.0,2,,major
+2,1,전공선택,112194,클래스기타Ⅱ,Class Guitar Ⅱ,1.0,2,,major
+2,1,전공선택,112196,클래스피아노Ⅱ,Class Piano Ⅱ,1.0,2,,major
+2,1,전공선택,113556,부모교육및상담,Education and Counseling for Parents,2.0,2,,major
+2,1,전공선택,197453,미술심리학,Psychology of Art,2.0,2,,major
+2,2,전공선택,112197,클래스피아노Ⅲ,Class Piano Ⅲ,1.0,2,,major
+2,2,전공선택,112996,관찰및실습,Clinical Observation & Practicum,2.0,2,,major
+2,2,전공선택,113367,이상심리학,Abnormal Psychology,3.0,3,,major
+2,2,전공선택,113911,임상작곡기법,Case Composition Skill,1.0,2,,major
+3,1,전공필수,113915,미술재활현장실습Ⅰ,Art Therapy Clinical Practice Ⅰ,2.0,4,미술치료,major
+3,1,전공필수,113921,장애아동미술재활,Art Therapy for Children with Special Needs,2.0,3,미술치료,major
+3,1,전공선택,113912,미술심리진단평가,Psychological Diagnosis and Assessment of Drawings,2.0,2,미술치료,major
+3,1,전공선택,113919,미술표현기법Ⅰ,Art Expression and Techniques Ⅰ,1.0,1.5,미술치료,major
+3,1,전공선택,114533,미술치료사례연구Ⅰ(캡스톤디자인),Case Study of Art Therapy Ⅰ(Capstone Design),1.0,2,미술치료,major
+3,1,전공필수,113924,음악재활실습Ⅰ,Music Therapy Clinical Practice Ⅰ,2.0,4,음악치료,major
+3,1,전공필수,113933,특수아동음악재활,Music Therapy for Children,2.0,3,음악치료,major
+3,1,전공선택,113923,음악재활사례연구,Music Therapy Case Study,1.0,2,음악치료,major
+3,1,전공선택,113928,음악재활임상기법,Music Therapy Case Methods,1.0,2,음악치료,major
+3,1,전공선택,114536,음악재활진단과평가(캡스톤디자인),Music Therapy assessment and Evaluation(Capstone Design),2.0,2,음악치료,major
+3,2,전공필수,114535,청소년미술치료(캡스톤디자인),Art Therapy for the Adolescent(Capstone Design),2.0,3,미술치료,major
+3,2,전공선택,113916,미술재활현장실습Ⅱ,Art Therapy Clinical Practice Ⅱ,2.0,4,미술치료,major
+3,2,전공선택,113918,미술치료사례연구Ⅱ,Art therapy Case Study Ⅱ,1.0,2,미술치료,major
+3,2,전공선택,113920,미술표현기법Ⅱ,Art Expression and Techniques Ⅱ,1.0,1.5,미술치료,major
+3,2,전공필수,113922,성인음악재활,Music Therapy for the Adult,2.0,3,음악치료,major
+3,2,전공선택,113925,음악재활실습Ⅱ,Music Therapy Clinical Practice Ⅱ,2.0,4,음악치료,major
+3,2,전공선택,114537,인간행동과음악(캡스톤디자인),Music & Human Behaviors(Capstone Design),2.0,2,음악치료,major
+4,1,전공선택,113908,예술치료세미나,Arts Therapy Seminar,3.0,4,,major
+4,1,전공선택,112201,미술치료인턴십Ⅰ,Art Therapy Field Internship and Supervision,2.0,4,미술치료,major
+4,1,전공선택,112211,집단미술치료,Group Art Therapy,2.0,3,미술치료,major
+4,1,전공선택,113913,미술재활프로그램개발및평가Ⅰ,Program Research & assessment Methods of Art Therapy,2.0,3,미술치료,major
+4,1,전공선택,112234,즉흥연주,Clinical Improvisation Methods Guitar,2.0,4,음악치료,major
+4,1,전공선택,113926,음악재활인턴십Ⅰ,Music Therapy Field Internship and Supervision Ⅰ,2.0,4,음악치료,major
+4,1,전공선택,113932,집단음악재활,Group Music Therapy,2.0,3,음악치료,major
+4,2,전공선택,366316,상담심리학,Counseling Psychology,3.0,3,,major
+4,2,전공선택,112198,미술심리상담사윤리,Ethics of Art Therapy Counselor,2.0,2,미술치료,major
+4,2,전공선택,114532,미술재활프로그램개발및평가Ⅱ(캡스톤디자인),Development and evaluation of Art rehabilitation Program(Capstone Design),2.0,3,미술치료,major
+4,2,전공선택,114534,미술치료인턴십Ⅱ(캡스톤디자인),Art Therapy Fieldwork Ⅱ(Capstone Design),2.0,4,미술치료,major
+4,2,전공선택,112213,고급즉흥연주(Clinical Improvisation Methods)-(Keyboard)),,2.0,4,음악치료,major
+4,2,전공선택,113927,음악재활인턴십Ⅱ,Music Therapy Field Internship and Supervision Ⅱ,2.0,4,음악치료,major
+4,2,전공선택,113930,음악재활철학,Ethics & Philosophy of music Therapy,2.0,2,음악치료,major
+1,1,크로스리스팅,102603,화성법,Harmony,2.0,2,크로스리스팅(음악학과),major
+1,1,크로스리스팅,106403,의사소통장애개론,Introduction to Communication Disorders,3.0,3,크로스리스팅(언어청각치료학과),major
+1,1,크로스리스팅,108824,시창청음1,Ear Training 1,2.0,2,크로스리스팅(실용음악과),major
+1,1,크로스리스팅,111060,재즈화성학1,Jazz Harmony 1,2.0,2,크로스리스팅(실용음악과),major
+1,1,크로스리스팅,113567,음악이론의이해,an understanding of music theory,2.0,2,크로스리스팅(음악학과),major
+1,2,크로스리스팅,108815,컴퓨터사보법,Computer Notation,2.0,2,크로스리스팅(실용음악과),major
+1,2,크로스리스팅,108825,시창청음2,Ear Training2,2.0,2,크로스리스팅(실용음악과),major
+1,2,크로스리스팅,109099,현대미술감상법,Contemporary Art Appreciation,2.0,2,크로스리스팅(인터미디어아트과),major
+1,2,크로스리스팅,111061,재즈화성학2,Jazz Harmony 2,2.0,2,크로스리스팅(실용음악과),major
+3,1,크로스리스팅,107109,의사소통장애진단평가( Assessment of Language Disorders),,3.0,4,크로스리스팅(언어청각치료학과),major
+3,1,크로스리스팅,107344,아동미술,Creative arts for children,3.0,3,크로스리스팅(아동학과),major
+3,1,크로스리스팅,112171,정신건강사회복지론,Social Work in Mental Health,3.0,3,크로스리스팅(사회복지학과),major
+3,2,크로스리스팅,154361,놀이지도,Play in Early Childhood Education,3.0,3,크로스리스팅(아동학과),major
+4,1,크로스리스팅,154425,아동상담,Counseling for Children,3.0,3,크로스리스팅(아동학과),major
+4,2,크로스리스팅,107665,중독심리학,Understanding of Addictive Behavior,3.0,3,크로스리스팅(심리학과),major
+4,2,크로스리스팅,273423,부모교육,Parent Education,3.0,3,크로스리스팅(아동학과),major

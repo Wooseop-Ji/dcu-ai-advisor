@@ -1,0 +1,37 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108967,외식산업의이해,Understanding of Food Service Industry,3.0,3,,major
+1,1,전공선택,355223,조리과학실습,Fundamental Techniques of Cooking,2.0,4,,major
+1,2,전공선택,110745,음식문화론,Food Culture,2.0,2,,major
+1,2,전공선택,111805,제과디저트실습,Practice of Cake & Dessert,2.0,4,,major
+1,2,전공선택,112112,외식정보와인적관리,Food Service Information and Human Resource Management,2.0,2,,major
+2,1,전공선택,101927,식품조리학,Cooking Science,3.0,3,,major
+2,1,전공선택,102599,한식조리실습,Korean Cooking Practices,2.0,4,,major
+2,1,전공선택,108986,커피바리스타실무,Coffee Barista Practice,2.0,3,,major
+2,1,전공선택,110295,외식프랜차이즈시스템의이해,Understanding of Food Service Franchise System,3.0,3,,major
+2,2,전공선택,103741,서양조리실습,European-style Cooking Pratice,2.0,4,,major
+2,2,전공선택,110296,테이블데코레이션실습,Table Decoration Practice,2.0,3,,major
+2,2,전공선택,110332,외식서비스실무,Food Service Practice,2.0,3,,major
+2,2,전공선택,110742,외식광고홍보실무,Food Service Advertising & PR Practice,2.0,2,,major
+2,2,전공선택,110976,식음료조주학실습,Beverage and cocktail practice,2.0,3,,major
+2,2,전공선택,111804,외식구매관리론,Foodservice Industry Purchasing Management,2.0,2,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,102123,메뉴관리학,Menu Management,3.0,3,,major
+3,1,전공선택,111271,외식슈퍼바이징,Foodservice Supervising,2.0,2,,major
+3,1,전공선택,111272,외식업창업실무,Food Service Business start-up Practice,3.0,3,,major
+3,1,전공선택,112111,외식점포개발실무,Restaurant store development practice,2.0,2,,major
+3,1,전공선택,112114,제빵실습,Baking practice,2.0,4,,major
+3,1,전공선택,113344,외식비즈니스실무영어,Restaurant Business English,2.0,3,,major
+3,2,전공선택,106889,외식메뉴개발실습(캡스톤디자인),Food Service Menu Development Practice(Capstone Design),2.0,4,[DCU마스터],major
+3,2,전공선택,108979,식품위생학,Food Hygiene,2.0,2,,major
+3,2,전공선택,108984,외식마케팅,Food Service Marketing Management,3.0,3,,major
+3,2,전공선택,108987,와인소믈리에실무,Wine Sommelier Practice,2.0,3,[DCU마스터],major
+4,1,전공선택,110314,외식점포관리실무,Practice of Food Service Store Management,2.0,2,,major
+4,1,전공선택,110339,외식산업컨설팅실무,A management consult of the food service industry,3.0,3,[DCU마스터],major
+4,1,전공선택,113866,한식디저트실습(캡스톤디자인),Korean Dessert Practice(Capstone Design),2.0,4,,major
+4,2,전공선택,108485,7:1외식현장실무(7:1 Practice On-site Catering),,12.0,40,[현장] [DCU마스터],major
+4,2,전공선택,112115,취업창업특강,Special lectures on employment and business start-up,2.0,2,,major
+4,2,전공선택,113861,레스토랑시뮬레이션실습,Restaurant Simulation Practice,2.0,4,,major
+1,1,크로스리스팅,438211,관광학원론,Principles of Tourism,3.0,3,크로스리스팅(관광경영학과),major

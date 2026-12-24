@@ -1,0 +1,47 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,106390,교육학개론,Introduction to Education,3.0,3,,major
+1,1,전공선택,171323,교육철학,Educational Philosophy,3.0,3,,major
+1,2,전공선택,103156,교육행정,Educational Administration,3.0,3,,major
+1,2,전공선택,105815,교육심리,Educational Psychology,3.0,3,,major
+1,2,전공선택,171107,평생교육론,Lifelong Education,3.0,3,,major
+2,1,전공선택,104967,평생교육방법론,Methodology of Life-long Education,3.0,3,,major
+2,1,전공선택,104969,교육과정,Theories of Curriculum,3.0,3,,major
+2,1,전공선택,105818,평생교육프로그램개발론,Developing a program of Lifelong Education,3.0,3,,major
+2,1,전공선택,171221,교육사회학,Sociology of Education,3.0,3,,major
+2,1,전공선택,171324,교육공학,Educational Technology,3.0,3,,major
+2,2,전공선택,103155,학교-학급경영,School and Classroom Management,3.0,3,,major
+2,2,전공선택,104968,학교상담론,School Counselling,3.0,3,,major
+2,2,전공선택,171451,교육평가,Educational Evaluation,3.0,3,,major
+2,2,교직,105204,교육학교과논리및논술,Logical Thinking in Education,2.0,2,,major
+3,"1,2",전공선택,105817,평생교육실습,Practicum of Lifelong Education,3.0,6,[현장],major
+3,1,전공선택,102933,교육연구방법,Educational Research Methodology,3.0,3,,major
+3,1,전공선택,102934,인적자원개발,Human Resource Development,3.0,3,,major
+3,1,전공선택,110521,교직사회의이해,Understanding of Teachers Society,3.0,3,,major
+3,1,교직,103881,교육학교과교육론,Theoretical Foundation of Teaching Methods Education,3.0,3,,major
+3,2,전공선택,111415,평생교육경영론(캡스톤디자인),Lifelong Education Management(Capstone Design),3.0,3,[DCU마스터],major
+3,2,전공선택,171411,교수-학습이론,Theories of Learning - Teaching,3.0,3,,major
+3,2,교직,105174,교육학교과교재및연구법,Development & Teaching Methods in Education,3.0,3,[DCU마스터],major
+4,"1,2",전공선택,106394,교실수업현장연구세미나,Research and Seminar of Classroom Instruction,3.0,4,[DCU마스터],major
+4,1,전공선택,110522,다문화사회와국제이해교육,Muticultural Society and Global Education,3.0,3,,major
+4,1,전공선택,171428,청소년교육론,Theories of Youth Education,3.0,3,,major
+4,2,전공선택,105819,원격교육론,Distance Education,3.0,3,,major
+4,2,전공선택,107935,시민교육론,Citizenship education,3.0,3,,major
+1,0,크로스리스팅,114199,글로벌물류전략,Global Logistics Strategy,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,0,크로스리스팅,114258,소프트웨어길라잡이,Introduction to Software,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114303,한국어말하기쓰기1,Korean Speaking and Writing1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114304,한국어어휘문법1,Korean Vocabulary and Grammar1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114305,한국문화1,Korean Culture1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114306,기초한국어,Basic Korean,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114308,한국어말하기쓰기2,Korean Speaking and Writing2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114309,한국어어휘문법2,Korean Vocabulary and Grammar1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114203,글로벌마케팅,Global Marketing,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114575,한국의사회문화,Korean Society and Culture,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114790,진로지도와상담,Career guidance & Counseling,3.0,3,크로스리스팅(국제교육학전공),major

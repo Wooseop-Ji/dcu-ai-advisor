@@ -1,0 +1,31 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,2,전공선택,036002,광고PR개론,Introduction to Theory of Adveritsing and Pr,3.0,3,,school
+1,2,전공선택,335218,매스커뮤니케이션개론,Introduction to Mass Communication Study,3.0,3,,school
+2,1,전공선택,106290,사진영상포트폴리오,Making Photography,3.0,3,,major
+2,1,전공선택,106291,미디어비평과모니터링,Media Criticism and Monitoring,3.0,3,,major
+2,1,전공선택,108676,온라인미디어비즈니스,Online Media Business,3.0,3,,major
+2,1,전공선택,112173,미디어테크놀로지의이해( Understanding of media technologies),,3.0,3,,major
+2,2,전공선택,106292,멀티미디어와디지털사회,Multimedia and Digital Society,3.0,3,,major
+2,2,전공선택,236223,초급영상제작론,Making Broadcasting Contents Part,3.0,4,,major
+2,2,전공선택,236413,온라인저널리즘,Online Journalism,3.0,3,,major
+2,2,전공선택,335319,영화영상론,Visual Literacy and Film Study,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,106293,모바일커뮤니케이션,Mobile Communication,3.0,3,,major
+3,1,전공선택,106294,인터랙티브미디어,Introduction to Culture of Interactive Media,3.0,3,,major
+3,1,전공선택,106878,고급영상제작론(캡스톤디자인),Making Broadcasting Contents Part(Capstone Design),3.0,4,,major
+3,1,전공선택,111401,언론과이야기한국사(캡스톤디자인),Journalism and Korean History,3.0,3,,major
+3,2,전공선택,108667,디지털방송론,Digital Broadcasting,3.0,3,,major
+3,2,전공선택,110920,디지털영상매체제작(캡스톤디자인),Digital Visual Media Production,3.0,4,,major
+3,2,전공선택,111400,실전취재보도론(캡스톤디자인),Executive Reporting and Writing,3.0,3,,major
+3,2,전공선택,236322,대중문화연구,Cultural Studies,3.0,3,,major
+4,1,전공선택,102972,영상미디어의이해,Understanding Visual Media,3.0,3,,major
+4,1,전공선택,112172,디지털콘텐츠와스토리텔링,Digital Content & Stroytelling,3.0,3,,major
+4,1,전공선택,113904,글로컬다문화다큐멘터리제작워크샵,Workshop for Documentary of Glocal and Multiculture,3.0,4,,major
+4,2,전공선택,103720,영상비평론,Criticism of Visual Image,3.0,3,,major
+4,2,전공선택,112347,미디어콘텐츠크리에이티브론,Media Contents Creative,3.0,3,,major
+4,2,전공선택,114365,미디어플랫폼콘텐츠(캡스톤디자인),Media Platform Content,3.0,3,,major
+2,1,크로스리스팅,237211,광고마케팅론,Marketing Communication,3.0,3,크로스리스팅(광고홍보전공),major
+2,2,크로스리스팅,237223,광고기획론,Advertising Planning,3.0,3,크로스리스팅(광고홍보전공),major

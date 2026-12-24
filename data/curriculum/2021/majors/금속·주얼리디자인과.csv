@@ -1,0 +1,43 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공필수,112237,금속재료와기법1-1,Metallic materials and techniques1-1,2.0,4,,major
+1,1,전공선택,105636,기초조형,Basic Design,2.0,4,,major
+1,1,전공선택,106116,창작장신구1,Creative Jewelry1,2.0,4,,major
+1,1,전공선택,112242,주얼리렌더링1-1,Jewelry Rendering 1-1,2.0,4,,major
+1,1,전공선택,112244,주얼리소비심리1,Jewelry consumer Psychology1,2.0,4,,major
+1,2,전공필수,112238,금속재료와기법1-2,Metallic materials and techniques1-2,2.0,4,,major
+1,2,전공선택,106120,주얼리캐드1-2,CAD Jewelry1-2,2.0,4,,major
+1,2,전공선택,106268,창작장신구2,Creative jewelry2,2.0,4,,major
+1,2,전공선택,108896,주얼리렌더링1-2,Jewelry Rendering 1-2,2.0,4,,major
+1,2,전공선택,111775,주얼리소비심리2,Jewelry consumer Psychology2,2.0,4,,major
+2,1,전공필수,112239,금속재료와기법2-1,Metallic materials and techniques2-1,2.0,4,,major
+2,1,전공선택,106263,주얼리표현기법2-1,Expression Techniques Jewelry2-1,2.0,4,,major
+2,1,전공선택,108897,주얼리렌더링2-1,Jewelry Rendering2-1,2.0,4,,major
+2,1,전공선택,112243,주얼리마케팅,jewelry marketing,3.0,3,,major
+2,1,전공선택,112500,3D디자인2-1(3D design 2-1),,2.0,4,,major
+2,2,전공필수,106130,재료실습2-2,Material Workshop2-2,2.0,4,,major
+2,2,전공선택,106132,주얼리표현기법2-2,Expression Techniques Jewelry2-2,2.0,4,,major
+2,2,전공선택,109991,주얼리렌더링2-2,Jewelry Rendering2-2,1.0,2,,major
+2,2,전공선택,109992,전례미술의이해,Understanding of Liturgical Art,1.0,1,,major
+2,2,전공선택,112501,3D디자인2-2(3D design 2-2),,2.0,4,,major
+3,1,전공선택,106135,재료실습3-1,Material Workshop3-1,2.0,4,,major
+3,1,전공선택,106266,주얼리표현기법3-1,Expression Techniques Jewelry3-1,2.0,4,,major
+3,1,전공선택,111478,장식디자인3-1(캡스톤디자인),Ornament Design3-1(Capstone Design),2.0,4,,major
+3,1,전공선택,112245,주얼리일러스트3-1,Jewelry Illustrator3-1,2.0,4,,major
+3,1,전공선택,112395,3D디자인3-1(3D design 3-1),,2.0,4,,major
+3,2,전공필수,106140,조형디자인3-2,Formative design3-2,2.0,4,[DCU마스터],major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,106143,주얼리표현기법3-2,Expression Techniques Jewelry3-2,2.0,4,,major
+3,2,전공선택,108900,주얼리일러스트3-2,Jewelry Illustrator 3-2,2.0,4,,major
+3,2,전공선택,112241,장식디자인3-2(캡스톤디자인),Ornament Design3-2(Capstone Design),2.0,4,,major
+3,2,전공선택,112396,3D디자인3-2(3D design 3-2),,2.0,4,,major
+4,"1,2",전공선택,108482,금속주얼리현장실습,Metal Jewelry field placement,12.0,40,[현장],major
+4,1,전공선택,106145,조형디자인4-1,Formative Design4-1,2.0,4,[DCU마스터],major
+4,1,전공선택,106148,주얼리표현기법4-1,Expression Techniques Jewelry4-1,2.0,4,,major
+4,1,전공선택,113588,3D디자인4-1(캡스톤디자인)(3D DESIGN4-1(Capstone Design)),,2.0,4,,major
+4,2,전공선택,106153,주얼리표현기법4-2,Expression Techniques Jewelry4-2,2.0,4,,major
+4,2,전공선택,112240,디자인포트폴리오(캡스톤디자인),Design Portfolio(capston design),2.0,4,[DCU마스터],major
+4,2,전공선택,113590,재료실습4-2(캡스톤디자인),Material Workshop4-2(Capstone Design),2.0,4,,major
+3,1,크로스리스팅,106113,웹디자인,Web Design,2.0,4,크로스리스팅(시각디자인과),major

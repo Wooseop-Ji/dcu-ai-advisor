@@ -1,0 +1,49 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,111373,이산수학,Discrete Mathematics,2.0,2,,major
+1,1,전공필수,111532,소프트웨어실무영어,Software Practical English,2.0,3,,major
+1,1,전공필수,112502,소프트웨어길라잡이,Introduction to Software,2.0,2,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,109984,데이터사이언스의이해,Introduction to Data Science,3.0,3,,major
+1,2,전공필수,109988,C프로그래밍,C Programming,2.0,4,,major
+1,2,전공필수,111386,확률과통계,Probability and Statistics,2.0,2,,major
+1,2,전공필수,111533,소프트웨어영어기술문서작성,Software Technical Writing in English,2.0,3,,major
+1,2,전공필수,111535,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,1.0,2,,major
+1,2,전공선택,111574,리눅스기초,Basic Linux,2.0,4,,major
+2,1,전공필수,110571,자바프로그래밍,Java Programming,2.0,4,,major
+2,1,전공필수,111540,선형대수,Linear Algebra,2.0,2,,major
+2,1,전공필수,111542,소프트웨어영어커뮤니케이션,Software English Communication,1.0,2,,major
+2,1,전공선택,111584,SW융합개론,Introduction to Software Convergence,3.0,3,,major
+2,1,전공선택,111588,디자인적사고,Design Thinking,2.0,2,,major
+2,2,전공선택,102604,데이터베이스,Database,3.0,4,,major
+2,2,전공선택,106365,웹프로그래밍,Web Programming,2.0,4,,major
+2,2,전공선택,111589,디지털스토리텔링,Digital Storytelling,3.0,4,,major
+2,2,전공선택,111594,오토모티브SW개론,Introduction to Automotive SW,2.0,2,,major
+2,2,전공선택,111600,임베디드리눅스프로그래밍,Embedded Linux Programming,2.0,4,,major
+2,2,전공선택,111603,체감형기술의이해,Introduction to Immersive Technology,2.0,3,,major
+3,1,전공필수,111543,소프트웨어와기업가정신,Software and Entrepreneurship,1.0,2,,major
+3,1,전공선택,111585,게임프로그래밍,Game Programming,2.0,4,,major
+3,1,전공선택,111587,데이터시각화,Data Visualization,2.0,3,,major
+3,1,전공선택,111597,오토모티브데이터마이닝,Automotive Datamining,3.0,4,,major
+3,1,전공선택,111602,차량신호처리,Automotive Signal Processing,2.0,3,,major
+3,1,전공선택,112386,소프트웨어설계분석,Software Design and Analysis,2.0,2,,major
+3,2,전공필수,111549,창업인턴프로젝트,Startup and Intern Project,1.0,2,,major
+3,2,전공필수,111592,소프트웨어창의설계1(캡스톤디자인),Software Creative Design 1(Capstone Design),1.0,2,,major
+3,2,전공선택,111385,차량통신망,Vehicle Communication Network,3.0,3,,major
+3,2,전공선택,111591,소셜미디어와데이터실무,Applied Social Media Data Analysis,3.0,4,,major
+3,2,전공선택,111599,인터렉티브미디어,Interactive Media,2.0,2,,major
+3,2,전공선택,111601,차량비전과OpenCV,Automotive Vision Systems and OpenCV,2.0,4,,major
+3,2,전공선택,128424,컴퓨터그래픽스,Computer Graphics,3.0,3,,major
+4,1,전공필수,111541,소프트웨어기술창업및지적재산권의이해,Understanding of Software Technology Startup and Intellectual Property,1.0,2,,major
+4,1,전공필수,111593,소프트웨어창의설계2(캡스톤디자인),Software Creative Design 2(Capstone Design),1.0,2,,major
+4,1,전공선택,113493,정보시스템구축및관리,Information system development and management,3.0,3,,major
+4,1,전공선택,113876,인포메이션그래픽스디자인(？Information Graphics Design),,3.0,3,,major
+4,2,전공선택,111539,블랜디드매시업프로젝트(캡스톤디자인),Blended Mesh-up Project (Capstone Design),2.0,4,,major
+4,2,전공선택,111596,오토모티브SW플랫폼,Automotive SW Platforms,2.0,4,,major
+4,2,전공선택,113492,게임인공지능,Game Artificial Intelligence,3.0,4,,major
+2,1,크로스리스팅,274322,인공지능,Artificial Intelligence,3.0,4,크로스리스팅(AI빅데이터공학과),major
+2,2,크로스리스팅,109869,인공지능실무,Artificial Intelligence Practices,2.0,3,크로스리스팅(AI빅데이터공학과),major
+3,2,크로스리스팅,114270,인공지능실무,Artificial Intelligence Practice,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+3,2,크로스리스팅,114271,알고리즘,Algorithms,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+4,1,크로스리스팅,114274,소프트웨어와기업가정신,Software and Entrepreneurship,3.0,3,크로스리스팅(인공지능컴퓨터전공),major

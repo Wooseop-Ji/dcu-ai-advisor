@@ -1,0 +1,28 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,114679,전공영어,English for Major Studies,3.0,3,,school
+1,"1,2",전공선택,114680,한국생활에티켓,Korean Culture and Etiquette,2.0,2,,school
+1,2,전공선택,115120,대학생활과전공설계,University Life and Major Design,2.0,2,,school
+1,1,전공선택,114801,경영학원론,Principles of Management,3.0,3,,major
+1,2,전공선택,114802,미래경영과융합기술,Future Management and Convergence Technology,3.0,3,,major
+1,2,전공선택,114803,회계원리,Principles of Accounting,3.0,3,,major
+2,1,전공선택,114805,중급회계1,Intermediate Accounting1,3.0,3,,major
+2,1,전공선택,114806,인적자원관리론,Human Resource Management,3.0,3,,major
+2,1,전공선택,114807,마케팅원론,Principles of Marketing,3.0,3,,major
+2,1,전공선택,115281,창업과기업가정신,Entrepreneurship and New Venture Creation,3.0,3,,major
+2,2,전공선택,114808,조직행동론,Organizational Behavior,3.0,3,,major
+2,2,전공선택,114809,소비자행동론,Consumer Behavior,3.0,3,,major
+2,2,전공선택,114810,재무관리,Financial Management,3.0,3,,major
+2,2,전공선택,115258,AI와비즈니스의사결정,AI and Business Decision Making,3.0,3,,major
+3,1,전공선택,114209,해외투자론,Foreign Investment,3.0,3,,major
+3,1,전공선택,114812,경영분석,Business Analysis,3.0,3,,major
+3,1,전공선택,114813,품질경영,Quality Management,3.0,3,,major
+3,1,전공선택,115263,기업윤리와ESG경영,Business Ethics and ESG Management,3.0,3,,major
+3,2,전공선택,102234,디지털마케팅,Digital Marketing,3.0,3,,major
+3,2,전공선택,114815,중급회계2,Intermediate Accounting2,3.0,3,,major
+3,2,전공선택,114817,생산운영관리,Production and Operations Management,3.0,3,,major
+3,2,전공선택,142453,국제경영론,International Business,3.0,3,,major
+4,1,전공선택,114819,원가관리회계,Cost and Management Accounting,3.0,3,,major
+4,1,전공선택,114820,경영전략론,Business Strategy,3.0,3,,major
+4,1,전공선택,115261,글로벌금융과핀테크,Global Finance and FinTech,3.0,3,,major
+4,2,전공선택,114821,창업과경영실무,Entrepreneurship and Management Practice,3.0,3,,major
+4,2,전공선택,115282,통합마케팅커뮤니케이션,Integrated Marketing Communications,3.0,3,,major

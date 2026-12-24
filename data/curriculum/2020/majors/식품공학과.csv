@@ -1,0 +1,32 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107041,식품산업의이해,Introduction to Food Industry,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,103731,식품학개론,Introduction to Food Science,2.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,103751,기능성식품학,Functional Food,3.0,3,,major
+2,1,전공선택,105437,식품가공학,Food Processing,3.0,3,,major
+2,1,전공선택,124124,유기화학,Organic Chemistry,3.0,3,,major
+2,2,전공선택,104744,식품생화학및실험,Food Biochemistry and Laboratory,3.0,4,,major
+2,2,전공선택,108770,식품재료학,Food Materials,3.0,3,,major
+2,2,전공선택,137223,식품미생물학및실험,Food Microbiology and Laboratory,3.0,4,,major
+2,2,전공선택,437225,식품가공공정학,Food Processing Technology,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,104746,식품화학및실험,Food Chemistry and Laboratory,3.0,4,,major
+3,1,전공선택,108763,식품효소학,Food Enzymology,3.0,3,,major
+3,1,전공선택,111307,HACCP관리학(캡스톤디자인),Practice of HACCP (Capstone Design),2.0,2,,major
+3,1,전공선택,124332,식품발효학,Food Fermentation,3.0,3,,major
+3,1,전공선택,137326,식품분석학및실험,Food Analysis and Laboratory,3.0,4,,major
+3,2,전공선택,110977,식품유전공학,Food Genetic Technology,3.0,3,,major
+3,2,전공선택,111308,바이오기능성식품소재(캡스톤디자인),Bio Functional Food Materials,3.0,3,,major
+3,2,전공선택,111767,식품안전및법규,Food safety and law,2.0,2,,major
+3,2,전공선택,124451,식품공학,Food Engineering,3.0,3,,major
+3,2,전공선택,124469,식품물성학,Food Rheology,3.0,3,,major
+3,2,전공선택,137352,식품위생관리학,Food Sanitation,3.0,3,,major
+4,1,전공선택,103757,영양화학,Food Nutrition and Chemistry,2.0,2,,major
+4,1,전공선택,107089,식품개발학(캡스톤디자인),Food Development(Capstone Design),2.0,2,,major
+4,1,전공선택,110978,식품저장및포장학,Food Preservation and Packaging,3.0,3,,major
+4,1,전공선택,111769,축산식품가공학,Meat and Dairy Technology,2.0,2,,major
+4,2,전공선택,111309,식품생물공학(캡스톤디자인),Food Bioengineering(capstone design),3.0,3,,major
+4,2,전공선택,137452,식품첨가물학,Food Additives,2.0,2,,major
+4,2,전공선택,437214,식품품질관리학,Food Quality Control,2.0,2,,major

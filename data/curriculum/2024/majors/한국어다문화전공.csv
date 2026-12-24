@@ -1,0 +1,27 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,101211,한국어학개론,Introduction to Korean Linguistics,3.0,3,,major
+1,1,전공선택,114048,한국사회의다문화현상이해,Understanding of Multicultural Phenomenon in Korean Society,3.0,3,,major
+1,2,전공필수,114047,한국문화의이해,Understanding Korean Culture,3.0,3,,major
+1,2,전공선택,105759,한국어어문규범,Norm of Korean Language,3.0,3,,major
+1,2,전공선택,105761,한국어교육학개론,Introduction to Korean Language Education,3.0,3,,major
+1,2,전공선택,114044,아시아사회의이해,Understanding of Asian Society,3.0,3,,major
+2,1,전공선택,105762,한국어어휘교육론,Theories in Korean Vocabulary Education,3.0,3,,major
+2,1,전공선택,105792,한국어문법교육론,Theories in Korean Grammar Education,3.0,3,,major
+2,1,전공선택,114042,국제이주와사회통합,International Migration and Social Integration,3.0,3,,major
+2,1,전공선택,114043,다문화사회교육론,Pedagogy for multicultrual society,3.0,3,,major
+2,2,전공필수,114046,이민법제론,Immigration Laws Theory,3.0,3,,major
+2,2,전공선택,105763,한국어발음교육론,Theories in Korean Pronunciation Education,3.0,3,,major
+2,2,전공선택,105795,사회언어학,Social Linguistics,3.0,3,,major
+2,2,전공선택,110911,다문화사회교수방법론( Teaching Method for Multicultural Society ),,3.0,3,,major
+3,1,전공필수,109670,이민정책론,Immigration Policy,3.0,3,,major
+3,1,전공선택,110889,국제이주와노동정책( International Migration & Labor Policy ),,3.0,3,,major
+3,1,전공선택,114050,한국어이해교육론,Teaching Comprehension of Korean Language,3.0,3,,major
+3,1,전공선택,114051,한국어표현교육론,Korean Language Expression,3.0,3,,major
+3,2,전공선택,105786,한국문화교육론,Theories in Korean Culture Education,3.0,3,,major
+3,2,전공선택,114045,이민다문화가족복지론,Migration and Social Welfare of Multicultural Family,3.0,3,,major
+3,2,전공선택,114049,한국어교수방법론,Korean Language Teaching Methods,3.0,3,,major
+4,1,전공선택,105794,한국어교육실습,Practicum in Korean Language Teaching,3.0,4,,major
+4,1,전공선택,105798,외국어습득론,Foreign Language Acquisition,3.0,3,,major
+4,2,전공선택,105765,한국의전통문화,Korean Traditional Culture,3.0,3,,major
+4,2,전공선택,114052,해외동포사회의이해,Understanding of Overseas Korean Societies,3.0,3,,major
+1,1,크로스리스팅,114139,생활과학기초(국어/기술),Basics of Life science(Korean language and technology),3.0,4,크로스리스팅(창의융합대학),major

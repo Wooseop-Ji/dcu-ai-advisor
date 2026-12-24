@@ -1,0 +1,32 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,101966,보육학개론,Child Care and Education,3.0,3,,major
+1,2,전공선택,109659,영유아발달,Infant and early childhood development,3.0,3,,major
+2,1,전공선택,104865,유아언어교육,Language Education for early Childhood,3.0,3,,major
+2,1,전공선택,107345,아동안전관리,Safety guidance for children,3.0,3,,major
+2,1,전공선택,109660,영유아사회정서지도,Guidance for infant and early childhood social-emotional development,3.0,3,,major
+2,2,전공선택,101096,유아수학교육,Mathematics Education for Young Children,3.0,3,,major
+2,2,전공선택,107349,아동음악,Music education for children,3.0,3,,major
+2,2,전공선택,109930,아동문학교육,Literature Education for Children,3.0,3,,major
+2,2,전공선택,154003,유아교육과정,Curriculum for Early Childhood Education,3.0,3,,major
+3,1,전공선택,102874,영유아교수방법론,A Study on the Teaching Method of Infant and Early Childhood,3.0,3,,major
+3,1,전공선택,107344,아동미술,Creative arts for children,3.0,3,,major
+3,1,전공선택,107347,아동관찰및행동연구,Observation on children's behaviors,3.0,3,,major
+3,1,전공선택,109661,아동권리와복지,Child right and welfare,3.0,3,,major
+3,1,전공선택,114473,스마트토이프로젝트(캡스톤디자인),Smart Toy Project (Capstone Design),3.0,4,,major
+3,1,교직,105185,유아교과교육론,Theory of Curriculum for Children,3.0,3,,major
+3,2,전공선택,106886,유아과학교육(캡스톤디자인),Science Studies in Early Childhood Education(Capstone Design),3.0,3,[DCU마스터],major
+3,2,전공선택,108679,아동생활지도,Guidance for Children's Daily Living,3.0,3,,major
+3,2,전공선택,154361,놀이지도,Play in Early Childhood Education,3.0,3,,major
+3,2,전공선택,154459,보육실습,Field Experience in Child Care,3.0,6,,major
+3,2,교직,105208,유아교과논리및논술,Logic and Logical Writing for Education of Young Children,2.0,2,,major
+3,2,교직,111220,유아교과교재및연구법(캡스톤디자인),Material Development and Teaching Methods in Early Childhood Education,3.0,3,,major
+4,1,전공선택,109662,영유아보육프로그램개발과평가,Development and Evaluation of child care programs for infant and early childhood,3.0,3,,major
+4,1,전공선택,112169,유아건강교육(캡스톤디자인),Early Childhood Health Education,3.0,3,,major
+4,1,전공선택,154425,아동상담,Counseling for Children,3.0,3,,major
+4,1,전공선택,454316,유아교육기관운영관리,Administation of Child Programs,3.0,3,,major
+4,2,전공선택,107348,보육교사론,Early childhood teacher education,3.0,3,,major
+4,2,전공선택,107350,특수아동이해,Understanding children with special needs,3.0,3,,major
+4,2,전공선택,273423,부모교육,Parent Education,3.0,3,,major

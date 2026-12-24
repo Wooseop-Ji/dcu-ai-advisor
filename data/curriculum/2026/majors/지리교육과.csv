@@ -1,0 +1,33 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,103768,한국지리야외실습,Fieldworks in Geography of Korea,1.0,2,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,174103,한국지리,Geography of Korea,3.0,3,,major
+1,1,전공선택,111435,지속가능한환경지리교육,Environmental Geography Education for Sustainability,3.0,3,,major
+1,1,전공선택,174126,인문지리학,Human Geography,3.0,3,,major
+1,2,전공선택,104887,지리교육과문제해결,Geographic Education and Problem Solving,3.0,3,,major
+1,2,전공선택,110539,세계지리,World Beography,3.0,3,,major
+1,2,전공선택,174120,자연지리학,Physical Geography,3.0,3,,major
+2,1,전공필수,103769,자연지리야외실습,Fieldworks in Physical Geography,1.0,2,,major
+2,1,전공선택,115232,세계시민과글로벌지역이해:아시아-태평양,Global citizenship and world regions: Asia-Pacific region,3.0,3,,major
+2,1,전공선택,174125,지리교육론,Teaching Methods of Geography,3.0,3,,major
+2,1,전공선택,174225,지형학,Geomorphology,3.0,3,,major
+2,1,전공선택,174251,인구지리학,Population Geography,3.0,3,,major
+2,2,전공선택,111432,미래세대를위한여행지리,Travel Geography for Future Generations,3.0,3,,major
+2,2,전공선택,174211,경제지리학,Economic Geography,3.0,3,,major
+2,2,전공선택,174411,인류와지형환경,Man and Geomophological Environment,3.0,3,,major
+2,2,교직,105206,지리교과논리및논술,Essay Writing on Geographic Education,2.0,2,,major
+3,1,전공필수,111433,인문지리야외실습(캡스톤디자인),Fieldworks in Human Geography(capstone design),1.0,2,,major
+3,1,전공선택,174226,기후학,Climatology,3.0,3,,major
+3,1,전공선택,174326,도시지리학,Urban Geography,3.0,3,,major
+3,1,교직,103887,지리교과교육론,Theories for Geography Education,3.0,3,,major
+3,2,전공선택,101168,토양과생태교육,Soil and Ecological Education,3.0,3,,major
+3,2,전공선택,103010,문화지리학,Cultural Geography,3.0,3,,major
+3,2,전공선택,111434,지도학과GIS,Cartography and GIS,3.0,3,,major
+3,2,교직,105176,지리교과교재및연구법,A Study on the Materials for Geography Education and Teaching,3.0,3,,major
+4,1,전공필수,103772,지리수업및평가,Geography Teaching and Evaluation of Geography,3.0,3,,major
+4,1,전공선택,111430,GST를활용한지역사회문제해결(캡스톤디자인),Community Problem Solving Using GST (Capstone Design),3.0,3,,major
+4,1,전공선택,174426,정치.사회지리학,Political and Social Geography,3.0,3,,major
+4,2,전공선택,111431,교육역량강화를위한지역이해,The Understanding of Region for Improving Educational Competence,3.0,3,,major
+4,2,전공선택,111436,한국의자연및문화유산의이해(캡스톤디자인),Understanding of Korea's nature and culture heritage(capstone design),3.0,3,,major

@@ -1,0 +1,38 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108876,기초의학물리1,Basic Physics in Medicine 1,3.0,3,,major
+1,1,전공선택,108884,의공학개론,Introduction to Biomedical Engineering,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,108874,기초의용화학,Basic Biomedical Chemistry,3.0,3,,major
+1,2,전공선택,108885,의료기기학개론,Introduction to Medical Devices,3.0,3,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,111812,기초의공물리2,Fundamental physics for biomedical engineers 2,3.0,3,,major
+1,2,전공선택,111813,공업수학,Engineering Mathematics,3.0,3,,major
+2,1,전공선택,103555,해부생리학,Anatomy and Physiology,3.0,3,,major
+2,1,전공선택,108875,생체시스템공학,Biosystem Engineering,2.0,2,,major
+2,1,전공선택,110908,기초회로이론및실험,Basic Electric Circuit Fundamentals and Laboratory,3.0,4,,major
+2,1,전공선택,111809,의료용고분자기초,Basic Biomedical Polymer,3.0,3,,major
+2,1,전공선택,111814,기초의공통계,Fundamental statistics for biomedical engineers,3.0,3,,major
+2,2,전공선택,102540,레이저광공학,Laser and Optical Engineering,3.0,3,,major
+2,2,전공선택,108879,전자기학,Electromagnetics,3.0,3,,major
+2,2,전공선택,108889,생체정역학,Biostatics,2.0,2,,major
+2,2,전공선택,111067,전자회로1이론및실험,Electronic Circuits 1 Fundamentals and Laboratory,3.0,4,,major
+2,2,전공선택,111807,의공계측및데이터분석,Biomedical Measurements and Data Analysis,2.0,2,,major
+2,2,전공선택,112263,의약학에서의기능생리학,Functional Physiology for Medicine and Pharmacy,2.0,2,,major
+2,2,전공선택,112274,컴퓨터구조및응용,Computer Architecture and Applications,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,102545,의광학개론,Introduction to Biomedical Optics,3.0,3,,major
+3,1,전공선택,110597,생체역학기초,Basic Principles of biomechanics,2.0,2,,major
+3,1,전공선택,111808,응용전자회로,Applied Electronic Circuits,2.0,2,,major
+3,1,전공선택,111810,의학영상처리,Medical Image Processing,3.0,3,,major
+3,1,전공선택,112372,현대물리와방사선,Modern Physics and Radiation,3.0,3,,major
+3,2,전공선택,102533,의광학응용,Advanced Biomedical Optics,2.0,2,,major
+3,2,전공선택,102552,생체모델링과시뮬레이션,Bio-modeling and Simulations,3.0,3,,major
+3,2,전공선택,108880,센서공학,Sensor Engineering,3.0,3,,major
+3,2,전공선택,108890,생체동역학,Biodynamics,3.0,3,,major
+3,2,전공선택,111313,의광학응용실험(캡스톤디자인),Advanced Biomedical Optics Laboratory (Capstone design),1.0,2,,major
+3,2,전공선택,111811,고급의학영상처리,Advanced Medical Image Processing,3.0,3,,major
+4,1,전공선택,110574,의공학의창의적활용(캡스톤디자인),Creative Application of BioMedical Engineering (Capstone Design),3.0,4,,major
+4,1,전공선택,110599,의료기기프로젝트,Medical Device Project,2.0,3,,major
+4,1,전공선택,111312,스마트헬스기기,Smart Health Device,2.0,2,,major
+4,2,전공선택,111806,의료기기인허가및법규,Medical Device Approval and Laws,1.0,1,,major

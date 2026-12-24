@@ -1,0 +1,31 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113390,기초수학,Introduction to Engineering Mathematics,2.0,3,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113405,프로그래밍기초,Introduction to Programming,2.0,3,,major
+1,2,전공선택,113395,메이커스랩,Makers Lab,2.0,3,,major
+1,2,전공선택,113398,엔지니어링사이언스,Engineering Science,2.0,3,,major
+2,1,전공선택,113387,기계역학,Engineering Mechanics,3.0,4,,major
+2,1,전공선택,113388,기계재료,Materials Engineering,3.0,3,,major
+2,1,전공선택,113391,디지털CAD기초,Digital CAD Fundamentals,3.0,4,,major
+2,1,전공선택,113399,열에너지시스템및SW시뮬레이션,Heat Energy System and SW Simulation,3.0,4,,major
+2,1,전공선택,113401,임베디드시스템,Embedded System,3.0,4,,major
+2,2,전공선택,113385,SW활용기계진동,Mechanical Vibration Using Software,3.0,4,,major
+2,2,전공선택,113394,로보틱스및시뮬레이션,Robotics and Simulation,3.0,4,,major
+2,2,전공선택,113400,유체시스템및SW시뮬레이션,Fluid System and SW Simulation,3.0,4,,major
+2,2,전공선택,315313,기계요소설계,Mechanical Design,3.0,4,,major
+2,2,전공선택,317321,품질관리,Quality Control,3.0,4,,major
+3,1,전공선택,111014,유공압시스템,Hydraulic and Pneumatic System,3.0,4,,major
+3,1,전공선택,112632,실용실험계획법,Practical Experimental Design,3.0,4,,major
+3,1,전공선택,113396,스마트팩토리생산관리,Production Engineering for Smart Factory,3.0,3,,major
+3,1,전공선택,113397,시스템제어및SIMULINK,System Control and Simulink,3.0,4,,major
+3,1,전공선택,114473,스마트토이프로젝트(캡스톤디자인),Smart Toy Project (Capstone Design),3.0,4,,major
+3,2,전공선택,112613,디지털트윈생산시스템,Digital Twin Manufacturing System,3.0,4,,major
+3,2,전공선택,113384,EV모터및SW시뮬레이션,EV Motor and SW Simulation,3.0,4,,major
+3,2,전공선택,113389,기구설계및CAD활용,CAD Application in Machine Design,3.0,4,,major
+3,2,전공선택,113402,전산구조해석,Computational Structural Analysis,3.0,4,,major
+4,1,전공필수,113392,디지털트윈캡스톤디자인I(캡스톤디자인),Digital Twin Capstone Design I,2.0,4,,major
+4,1,전공선택,113403,전산최적설계,Computational Design Optimization,3.0,4,,major
+4,2,전공선택,113393,디지털트윈캡스톤디자인II(캡스톤디자인),Digital Twin Capstone Design II,2.0,4,,major
+4,2,전공선택,113404,정형제조공학,Net Shape Manufacturing,3.0,3,,major

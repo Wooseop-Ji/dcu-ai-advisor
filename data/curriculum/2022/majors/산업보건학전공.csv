@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공선택,112605,환경안전학개론,Introduction to Environmental Safety,3.0,3,,school
+1,1,전공선택,160231,산업보건학개론,Introduction to Industrial Health,3.0,3,,school
+1,2,전공선택,112603,보건안전기초계산,Basic calculation for health and safety,3.0,3,,school
+1,2,전공선택,112604,보건안전통계,Health and safety statistics,3.0,3,,school
+2,1,전공선택,102110,보건화학,Chemistry for Public Health,3.0,3,,major
+2,1,전공선택,102112,보건물리학,Physics for Public Health,3.0,3,,major
+2,1,전공선택,160124,산업위생학,Industrial Hygiene,3.0,3,,major
+2,2,전공선택,160125,산업생리학,Applied Human Physiology,3.0,3,,major
+2,2,전공선택,108925,작업분석및관리,Task Analysis and Management,3.0,3,,major
+2,2,전공선택,160333,산업환기,Industrial Ventilation,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,101907,실내공기질평가및실험,Indoor Air Quality Assessment & Experiments,3.0,4,,major
+3,1,전공선택,101909,인간공학이론및실험,Human Factors Engineering,3.0,4,,major
+3,1,전공선택,102747,기초독성이론및실험동물관리론(영어강좌),Basic Toxicology and Experimental Animal Practice(Lecture in English),3.0,4,,major
+3,1,전공선택,160242,작업환경평가및실험,Occupational Environment Evaluation and Experiments,3.0,4,,major
+3,1,전공선택,160342,국소환기설계,Design of Local Exhaust Ventilation,3.0,3,,major
+3,2,전공선택,101266,위해성평가및실험,Risk Assessment and Experiments,3.0,4,,major
+3,2,전공선택,103523,근골격계질환위험평가,Musculoskeletal Disorders Risk Assessment,3.0,4,,major
+3,2,전공선택,160331,산업독성학및실험,Industrial Toxicology and Experiments,3.0,4,,major
+3,2,전공선택,160332,유해물질분석및실험,Hazardous Materials Analysis,3.0,4,,major
+4,1,전공선택,107661,산업인간공학실무,Industrial Ergonomics Theory and Practice,3.0,3,,major
+4,1,전공선택,160415,산업보건실무,Seminars on Occupational Health,3.0,3,,major
+4,2,전공선택,105733,산업보건핵심취업실무,Professional work of occupational health,3.0,3,[DCU마스터],major
+4,2,전공선택,108924,최산산업보건관리,Advanced Occupational Health Management,3.0,3,,major
+4,2,전공선택,111197,산업현장응급처치학및실습,Emergency Care in Work Place,3.0,4,,major

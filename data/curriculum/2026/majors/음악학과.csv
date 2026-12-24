@@ -1,0 +1,67 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113568,음악전공실기1-1,Music Major 1-1,2.0,4,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,102566,시창청음,Sight-Singing and Ear-Training,2.0,2,,major
+1,1,전공선택,106563,연주법1-1,Performance1-1,1.0,2,,major
+1,1,전공선택,113559,기초피아노클래스1,Basic Piano Class1,2.0,2,,major
+1,1,전공선택,114542,합창·합주1-1,Chorus·Orchestra 1-1,1.0,2,,major
+1,2,전공필수,115124,음악전공실기1-2,Music Major 1-2,1.0,1,,major
+1,2,전공선택,102603,화성법,Harmony,2.0,2,,major
+1,2,전공선택,106566,연주법1-2,Perfomance1-2,1.0,2,,major
+1,2,전공선택,108767,음악통론,Introduction to Music,2.0,2,,major
+1,2,전공선택,113560,기초피아노클래스2,Basic Piano Class2,2.0,2,,major
+1,2,전공선택,113576,이태리가곡과반주,Italian songs and accompaniment,2.0,2,,major
+1,2,전공선택,114543,합창·합주1-2,Chorus·Orchestra 1-2,1.0,2,,major
+1,2,전공선택,114550,현·관오케스트라스터디1-2,Orchestra Study for String and Wind Instrument 1-2,1.0,2,,major
+2,1,전공필수,115125,음악전공실기2-1,Music Major 2-1,1.0,1,,major
+2,1,전공선택,106567,연주법2-1,Perfomance2-1,1.0,2,,major
+2,1,전공선택,114896,세계예술가곡과반주,Art Songs in Worldwide and Accompaniment,2.0,2,,major
+2,1,전공선택,114898,종교가곡과반주,Sacred Songs and Accompaniment,2.0,2,,major
+2,1,전공선택,114901,현·관심포니솔로마스터2-1,Symphony Solo Master Class for Strings and Winds 2-1,1.0,2,,major
+2,1,전공선택,181237,합창2-1,Chorus 2-1,1.0,2,,major
+2,1,전공선택,183242,합주2-1,Orchestra 2-1,1.0,2,,major
+2,2,전공필수,115126,음악전공실기2-2,Music Major 2-2,1.0,1,,major
+2,2,전공선택,102862,피아노반주법,Accompanying,2.0,2,,major
+2,2,전공선택,106568,연주법2-2,Perfomance2-2,1.0,2,,major
+2,2,전공선택,111081,중급피아노지도법,Piano Pedagogy Ⅱ : Intermediate,2.0,2,,major
+2,2,전공선택,112184,교과악기지도법,Music Curriculum Instrument Teaching Method,2.0,2,,major
+2,2,전공선택,114902,현·관심포니솔로마스터2-2,Symphony Solo Master Class for Strings and Winds 2-2,1.0,2,,major
+2,2,전공선택,181238,합창2-2,Chorus 2-2,1.0,2,,major
+2,2,전공선택,183228,화성법2,Harmony 2,2.0,2,,major
+2,2,전공선택,183243,합주2-2,Orchestra 2-2,1.0,2,,major
+3,1,전공필수,115127,음악전공실기3-1,Music Major 3-1,1.0,1,,major
+3,1,전공선택,106569,연주법3-1,Perfomance,1.0,2,,major
+3,1,전공선택,113564,실내악앙상블1,Chamber Music ensemble 1,2.0,2,,major
+3,1,전공선택,114553,현·관합주3-1,String and Wind Ensemble 3-1,1.0,2,,major
+3,1,전공선택,114899,프랑스가곡과반주,French Art Songs and Accompaniment,2.0,2,,major
+3,1,전공선택,181333,합창3-1,Chorus 3-1,1.0,2,,major
+3,1,전공선택,183342,합주3-1,Orchestra 3-1,1.0,2,,major
+3,1,전공선택,381368,서양음악사1,History of Western Music 1,2.0,2,,major
+3,1,교직,103902,음악교과교육론,Theory of Curriculum,3.0,3,,major
+3,2,전공필수,115128,음악전공실기3-2,Music Major 3-2,1.0,1,,major
+3,2,전공선택,104141,음악교수법,Teaching Method of Music,3.0,3,,major
+3,2,전공선택,106570,연주법3-2,Perfomance3-2,1.0,2,,major
+3,2,전공선택,113565,실내악앙상블2,Chamber Music ensemble 2,2.0,2,,major
+3,2,전공선택,114538,오페라클래스와반주,An opera class and accompaniment,1.0,2,,major
+3,2,전공선택,114554,현·관합주3-2,String and Wind Ensemble 3-2,1.0,2,,major
+3,2,전공선택,181335,합창3-2,Chorus 3-2,1.0,2,,major
+3,2,전공선택,183343,합주3-2,Orchestra 3-2,1.0,2,,major
+3,2,전공선택,384366,서양음악사2,History of Western Music 2,2.0,2,,major
+3,2,교직,105181,음악교과교재및연구법,Instruction Planning & Teaching Practice,3.0,3,,major
+3,2,교직,105212,음악교과논리및논술,Music Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공필수,115129,음악전공실기4-1,Music Major 4-1,1.0,1,,major
+4,1,전공선택,108771,합창·합주지도법,Teaching Method of Chorus & Orchestra,2.0,2,,major
+4,1,전공선택,114895,동요지도사2,The Children's Song Instructjor 2,1.0,2,,major
+4,1,전공선택,114900,피아노문헌,Piano Literature,2.0,2,,major
+4,1,전공선택,114903,현·관앙상블문헌및해석4-1,String and Wind Ensemble Repertoire and Interpretation 4-1,1.0,2,,major
+4,1,전공선택,181433,합창4-1,Chorus 4-1,1.0,2,,major
+4,1,전공선택,183441,합주4-1,Orchestra 4-1,1.0,2,,major
+4,2,전공필수,115130,음악전공실기4-2,Music Major 4-2,1.0,1,,major
+4,2,전공선택,104149,음악분석및형식론,Analysis of Music and Musical Form,2.0,2,,major
+4,2,전공선택,111442,음악융합현장실습(캡스톤디자인)Ⅰ,Music Convergence Field Exercise (Capstone design) Ⅰ,2.0,2,,major
+4,2,전공선택,114897,오케스트레이션의이해,Understanding Orchestration,2.0,2,,major
+4,2,전공선택,181434,합창4-2,Chorus 4-2,1.0,2,,major
+4,2,전공선택,183424,합주4-2,Orchestra 4-2,1.0,2,,major
+1,1,크로스리스팅,114597,음악기초(음악감상과비평),Fundamentals of Music(Music Appreciation and criticism),3.0,3,크로스리스팅(창의융합대학),major

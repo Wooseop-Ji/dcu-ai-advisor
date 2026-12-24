@@ -1,0 +1,30 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107289,초급스페인어1,Elementary Spanish 1,3.0,3,,major
+1,1,전공선택,112401,스페인역사와문화,History and Culture of Spain,3.0,3,,major
+1,1,전공선택,112582,스페인어읽기와듣기,Spanish for Beginners,1.0,1,,major
+1,2,전공선택,107290,초급스페인어2,Elementary Spanish 2,3.0,3,,major
+1,2,전공선택,108145,생활스페인어회화,Living Spanish for Beginners,2.0,4,,major
+1,2,전공선택,112402,중남미역사와문화,History and Culture of Latin America,3.0,3,,major
+2,1,전공선택,105107,스페인어문법1,Spanish Grammar 1,3.0,3,,major
+2,1,전공선택,114097,스페인중남미지역연구입문,Introduction to Spain and Latinamerica,3.0,3,,major
+2,1,전공선택,114099,중급스페인어1,Intermediate Spanish 1,3.0,3,,major
+2,1,전공선택,114108,초급스페인어회화1,Elementary Spanish Conversation 1,3.0,4,[원강] [외국],major
+2,2,전공선택,111865,DELE1,DELE1,3.0,3,,major
+2,2,전공선택,110548,스페인어문법2,Spanish Grammar2,2.0,2,,major
+2,2,전공선택,114100,중급스페인어2,Intermediate Spanish 2,3.0,3,,major
+2,2,전공선택,114109,초급스페인어회화2,Elementary Spanish Conversation 2,3.0,4,[원강] [외국],major
+3,1,전공선택,111866,DELE2,DELE2,3.0,3,,major
+3,1,전공선택,108151,중남미국가연구,Seminar on Latin American Countries,3.0,3,,major
+3,1,전공선택,114096,스페인어권문학의이해,Understanding of the Hispanic Literature,3.0,3,,major
+3,1,전공선택,114107,중급스페인어회화,Intermediate Spanish Conversation,3.0,4,[원강] [외국],major
+3,2,전공선택,105072,고급스페인어강독,High Spanish Reading,3.0,3,,major
+3,2,전공선택,105074,고급스페인어회화,Advanced Spanish Conversation,3.0,4,[DCU마스터],major
+3,2,전공선택,111887,중남미시장진출과투자환경,Market entry and investment environment in Latin America,2.0,2,,major
+4,1,전공선택,111867,DELE3,DELE3,3.0,3,[원강] [외국],major
+4,1,전공선택,112403,한·스페인어권국제협력,International cooperation between Korea and Spanish-speaking countries,2.0,2,,major
+4,1,전공선택,111234,중남미개발협력(캡스톤디자인),Latin America Development Cooperation(capstone design),3.0,3,,major
+4,2,전공선택,114098,시사스페인어(캡스톤디자인),Current Spanish,3.0,3,,major
+4,2,전공선택,114095,스페인어권명작의이해,Understanding of Hispanic Masterpieces,2.0,2,,major

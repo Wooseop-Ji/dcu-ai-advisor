@@ -1,0 +1,31 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,109804,서양사개론,Introduction to Western History,3.0,3,,major
+1,1,전공선택,173112,동양사개론,A Survey of Oriental History,3.0,3,,major
+1,1,전공선택,173113,한국사개론,A Survey of Korean History,3.0,3,,major
+1,2,전공선택,173221,서양고대사,Ancient History of West,3.0,3,,major
+1,2,전공선택,173222,동양고대사,Ancient History of Asia,3.0,3,,major
+1,2,전공선택,173253,한국고대사,Ancient History of Korea,3.0,3,,major
+2,1,전공선택,173224,동양중세사,Medieval History of Asia,3.0,3,,major
+2,1,전공선택,173226,서양중세사,Medieval History of Europe,3.0,3,,major
+2,1,전공선택,173256,한국중세사,Medieval History of Korea,3.0,3,,major
+2,2,전공선택,109509,한국근세사,Pre-modern History of Korea,3.0,3,,major
+2,2,전공선택,173104,역사학개론,Introduction to History,3.0,3,,major
+2,2,전공선택,173323,동양근대사,Modern History of Asia,3.0,3,,major
+2,2,전공선택,173325,서양근대사,Modern History of West,3.0,3,,major
+3,1,전공선택,109510,한국근현대사,Modern and Contemporary History of Korea,3.0,3,[DCU마스터],major
+3,1,전공선택,111628,역사교육현장이해,Understanding the history education field,3.0,3,,major
+3,1,전공선택,173455,서양현대사,Contemporary History of West,3.0,3,,major
+3,1,전공선택,173461,동양현대사,Contemporary History of Asia,3.0,3,,major
+3,1,교직,111219,역사교과교육론(캡스톤디자인),Educational Theory of Historical Subject,3.0,3,,major
+3,2,전공선택,109511,한국사사료강독,Classical Chinese Readings in Korean,3.0,3,,major
+3,2,전공선택,109512,한국사교과서연구,Studies on the High School Textbook of Korean History,3.0,3,[DCU마스터],major
+3,2,교직,105175,역사교과교재및연구법,Study of History Teaching Materials and Method of Guidance,3.0,3,,major
+3,2,교직,105205,역사교과논리및논술,Logic and Statement of History,2.0,2,,major
+4,1,전공선택,103623,세계사교과서연구,Study on the Text of the World History,3.0,3,[DCU마스터],major
+4,1,전공선택,107302,한국사연구및지도법,Method of Studying and Teaching of Korean History,3.0,3,,major
+4,1,전공선택,110366,역사과교수법,Teaching Method in History Education,3.0,3,,major
+4,2,전공선택,104885,역사교과교육론특강,A Special Lecture on Theories for History Education,3.0,3,,major
+4,2,전공선택,173355,한국사특강,Special Topics in Korean History,3.0,3,,major

@@ -1,0 +1,75 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107009,간호학개론,Introduction to Nursing Science,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,1,전공선택,111388,글로벌건강,Global Health,2.0,2,,major
+1,2,전공선택,105510,기초간호과학1(해부학),Basic Nursing Science 1 (Anatomy),3.0,3,,major
+1,2,전공선택,107008,정보와사회,Information and Society,2.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공필수,155231,기본간호학1,Fundamentals of Nursing 1,2.0,2,,major
+2,1,전공필수,155232,기본간호학실습1,Fundamentals of Nursing Practice 1,1.0,2,,major
+2,1,전공선택,105512,건강사정실습,Practice for Health Assessment,1.0,2,,major
+2,1,전공선택,105513,기초간호과학2(생리학),Basic Nursing Science 2(Physiology),3.0,3,,major
+2,1,전공선택,106380,보건교과교육론,Theory of Health Education,3.0,3,,major
+2,1,전공선택,108059,기초간호과학3(미생물학),Basic nursing science 3(Microbiology),1.0,1,,major
+2,1,전공선택,155212,행동과학,Behavior Science,2.0,2,,major
+2,1,전공선택,155219,건강사정,Health Assessment,2.0,2,,major
+2,2,전공필수,102384,성인간호학1,Adult Nursing 1,2.0,2,,major
+2,2,전공필수,155233,기본간호학2,Fundamentals of Nursing 2,2.0,2,,major
+2,2,전공필수,155234,기본간호학실습2,Fundamentals of Nursing Practice 2,2.0,4,,major
+2,2,전공선택,105515,기초간호과학4(병태생리학),Basic Nursing Science 4 (physiopathology),2.0,2,,major
+2,2,전공선택,105516,기초간호과학5(약리학),Basic Nursing Science 5 (pharmacology),2.0,2,,major
+2,2,전공선택,105517,기초간호과학6(영양학),Basic Nursing Science 6 (sitology),2.0,2,,major
+2,2,전공선택,155216,의사소통,Communication,2.0,2,,major
+2,2,전공선택,155217,간호과정,Nursing Process,2.0,2,,major
+2,2,전공선택,155502,생명윤리,Bioethics,2.0,2,,major
+3,1,전공필수,111390,성인간호학2,Adult Nursing 2,2.0,2,,major
+3,1,전공필수,155341,성인간호학실습1,Practice of Adult Nursing 1,3.0,9,,major
+3,1,전공필수,155343,모성간호학실습1,Practice of Maternity Nursing 1,1.0,3,,major
+3,1,전공필수,155344,정신간호학실습1,Practice of Psychiatric Nursing 1,1.0,3,,major
+3,1,전공필수,112165,아동간호학실습1(시뮬레이션),Practice of Pediatric Nursing 1(simulation),1.0,2,,major
+3,1,전공필수,155313,아동간호학1,Pediatric Nursing 1,2.0,2,,major
+3,1,전공필수,155315,모성간호학1,Maternity Nursing 1,2.0,2,,major
+3,1,전공필수,155317,정신간호학1,Psychiatric Nursing 1,2.0,2,,major
+3,1,전공필수,155321,지역사회간호학1,Community Health Nursing 1,2.0,2,,major
+3,1,전공선택,105520,간호윤리학,Nursing Ethics,2.0,2,,major
+3,2,전공필수,155325,지역사회간호학실습1,Practice of Community Health Nursing 1,1.0,3,,major
+3,2,전공필수,155351,성인간호학실습2,Practice of Adult Nursing 2,2.0,6,,major
+3,2,전공필수,155352,아동간호학실습2,Practice of Pediatric Nursing 2,1.0,3,,major
+3,2,전공필수,155353,모성간호학실습2,Practice of Maternity Nursing 2,1.0,3,,major
+3,2,전공필수,155354,정신간호학실습2,Practice of Psychiatric Nursing 2,1.0,3,,major
+3,2,전공필수,111391,성인간호학3,Adult nursing 3,2.0,2,,major
+3,2,전공필수,155314,아동간호학2,Pediatric Nursing 2,2.0,2,,major
+3,2,전공필수,155316,모성간호학2,Maternity Nursing 2,2.0,2,,major
+3,2,전공필수,155318,정신간호학2,Psychiatric Nursing 2,2.0,2,,major
+3,2,전공필수,155322,지역사회간호학2,Community Health Nursing 2,2.0,2,,major
+3,2,전공필수,155411,성인간호학4,Adult Nursing 4,2.0,2,,major
+3,2,전공선택,111389,다문화간호,Multiculture Nursing,2.0,2,[DCU마스터],major
+3,2,전공선택,106381,보건교과교재및연구법,Materials and Study Method for Health,3.0,3,,major
+3,2,전공선택,112164,고위험환자간호시뮬레이션,Simulation-based High risk patient care,1.0,2,,major
+3,2,전공선택,112167,응급재난간호,Emergency Disaster Nursing,1.0,1,,major
+4,1,전공필수,108061,지역사회간호학실습2,Practice of community health nursing 2,1.0,3,,major
+4,1,전공필수,108062,지역사회간호학실습3,Practice of community health nursing 3,1.0,3,,major
+4,1,전공필수,155441,성인간호학실습3,Practice of Adult Nursing 3,1.0,3,,major
+4,1,전공필수,155442,아동간호학실습3,Practice of Pediatric Nursing 3,1.0,3,,major
+4,1,전공필수,155444,정신간호학실습3,Practice of Psychiatric Nursing 3,1.0,3,,major
+4,1,전공필수,105523,간호관리학1,Nursing Management 1,2.0,2,,major
+4,1,전공필수,105524,간호연구,Nursing Research,2.0,2,,major
+4,1,전공필수,107500,아동간호학3,Pediatric Nursing 3,1.0,1,,major
+4,1,전공필수,107502,정신간호학3,Psychiatric Nursing 3,1.0,1,,major
+4,1,전공필수,107503,지역사회간호학3,Community Health Nursing 3,1.0,1,,major
+4,1,전공필수,108063,모성간호학3,Maternity nursing 3,1.0,1,,major
+4,1,전공필수,111131,핵심임상간호입문,Clinical Nursing Practice,1.0,2,,major
+4,1,전공필수,112166,여성건강간호실무,Women Health Nursing Simulation Practice,1.0,2,,major
+4,1,전공필수,155412,성인간호학5,Adult Nursing 5,2.0,2,,major
+4,1,전공선택,102385,호스피스·완화간호,Hospice-Palliative Care,2.0,2,,major
+4,2,전공필수,111387,간호연구실제(캡스톤디자인),Nursing Research and Practice(Capstone Design),2.0,2,,major
+4,2,전공필수,105527,간호관리학실습,Practice of Nursing Management,2.0,6,,major
+4,2,전공필수,111114,통합실습,Integrated Clinical Nursing,1.0,3,[DCU마스터],major
+4,2,전공필수,155446,성인간호학실습4,Practice of Adult Nursing 4,2.0,6,,major
+4,2,전공필수,105525,간호관리학2,Nursing Management 2,1.0,1,,major
+4,2,전공필수,107504,성인간호학6( Adult nursing 6 ),,2.0,2,,major
+4,2,전공필수,110289,핵심임상간호실무,Core Clinical Nursing Practice,1.0,2,[DCU마스터],major
+4,2,전공필수,155445,보건의약법규,Health Related Laws,1.0,1,,major
+4,2,전공선택,106677,보건교과논리및논술,Logic and Essay for Health,2.0,2,,major
+4,2,전공선택,107505,노인과건강관리,Healthcare in elderly,2.0,2,,major

@@ -1,0 +1,30 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,113368,미래자동차개론,Introduction to Future Automobile,2.0,2,,major
+1,2,전공선택,112608,CAD및3D프린팅,Computer Aided Design and 3D Printing,3.0,4,,major
+1,2,전공선택,113383,컴퓨터활용기초,Basics of Computer and its Applications,3.0,4,,major
+2,1,전공선택,113364,기계제도실습,Computer Aided Mechanical Drawing,2.0,4,,major
+2,1,전공선택,113372,부품설계기초이론및연습,Solid Mechanics and Labs.,3.0,4,,major
+2,1,전공선택,113375,자동차공학해석및실습,Engineering Mathematics and Labs.,3.0,4,,major
+2,1,전공선택,113871,생산제조공학기초,Fundamentals of Manufacturing processes,3.0,3,,major
+2,2,전공선택,113376,자동차모델링실습,Computer Aided Automobile Modelling,2.0,4,,major
+2,2,전공선택,113379,자동차전기·전자기초,Fundamentals of Automotive Electrical and Electronics,3.0,4,,major
+2,2,전공선택,113382,차량동역학및연습,Vehicle Dynamics,3.0,4,,major
+2,2,전공선택,113872,응용생산제조공학,Advanced Manufacturing processes,3.0,3,,major
+2,2,전공선택,315272,자동차구조및실습,Automotive System and Lab,3.0,4,,major
+3,1,전공선택,112624,CNC가공및CAM실습,Computer Numerical Control and Computer Aided Manufacturing Lab.,3.0,4,,major
+3,1,전공선택,113370,미래차요소설계,Element Design of Future Automobile,3.0,3,,major
+3,1,전공선택,113377,자동차부품역설계공학,Reverse Engineering of Automotive Parts,3.0,4,,major
+3,1,전공선택,113378,자동차센서및액츄에이터,Automotive Sensors and Actuators,3.0,4,,major
+3,2,전공선택,111378,자동차샤시제어,Automotive Chassis Control,3.0,4,,major
+3,2,전공선택,113365,모빌리티플랫폼이론및실습,Mobility Platform Design,3.0,4,,major
+3,2,전공선택,113374,스마트생산시스템및실습,Smart production system and practice,3.0,4,,major
+3,2,전공선택,317223,자동차재료학,Automotive Materials,3.0,3,,major
+4,1,전공선택,113371,미래차캡스톤디자인(캡스톤디자인),Future car capstone design,3.0,4,,major
+4,1,전공선택,113380,자율주행과ADAS이론및실습,Autonomous Driving and ADAS,3.0,4,,major
+4,1,전공선택,113381,전동기와엔진,Motor and Engine,3.0,3,,major
+4,2,전공선택,112614,인공지능및실습,Artificial Intelligence Lab.,3.0,4,,major
+4,2,전공선택,113369,미래차냉난방시스템,Introduction to HVAC System,3.0,3,,major
+1,1,크로스리스팅,114132,공학기초(수학/물리학),Basics of Engineering (Math/Physics),3.0,4,크로스리스팅(창의융합대학),major

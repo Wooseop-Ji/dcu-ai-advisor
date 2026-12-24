@@ -1,0 +1,10 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,110504,대학수학1,Calculus 1,2.0,2,,major
+1,1,전공선택,110505,대학물리1,Undergraduate Physics 1,2.0,2,,major
+1,1,전공선택,112139,프로그래밍기초1,Basic programming 1,2.0,4,,major
+1,2,전공선택,110506,대학수학2,Calculus 2,2.0,2,,major
+1,2,전공선택,110507,대학물리2,Undergraduate Physics 2,2.0,2,,major
+1,2,전공선택,112140,프로그래밍기초2,Basic Programming 2,2.0,4,,major

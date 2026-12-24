@@ -1,0 +1,37 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108210,의류제작의기초,Basic Apparel Making,2.0,4,,major
+1,1,전공선택,110524,패션디자인의이해,Understanding of Fashion Design,3.0,4,,major
+1,1,전공선택,111471,기초표현실습,Basic Representation Practice,2.0,3,,major
+1,1,전공선택,111637,웨어러블UX디자인,UX Designing for Wearables,2.0,4,,major
+1,2,전공선택,101154,패션일러스트레이션,Fashion Illustration,3.0,4,,major
+1,2,전공선택,108211,의복디자인과구성,Apparel Design&Construction,2.0,4,,major
+1,2,전공선택,110525,기초CAD,Basic CAD,2.0,4,,major
+2,1,전공필수,103526,패션디자인,Fashion Design,3.0,4,,major
+2,1,전공선택,105491,여성복메이킹,Women's Apprarel Making,2.0,4,,major
+2,1,전공선택,110526,패브릭아트,Fabric Arts,3.0,4,,major
+2,1,전공선택,110967,세계패션문화사,World Fashion Culture History,3.0,3,,major
+2,2,전공선택,110528,한국전통의복구성,Construction of Korean Costume and Practice,3.0,4,,major
+2,2,전공선택,111111,텍스타일디자인,Textile Design,3.0,4,,major
+2,2,전공선택,111121,패션트렌드앤컬러,Fashion Trend & Color,3.0,4,,major
+3,1,전공선택,105494,남성복제작실습,Patternmaking for Men's Wear,2.0,4,,major
+3,1,전공선택,110530,패션머천다이징(캡스톤디자인),Fashion Merchandising(Capston design),3.0,4,,major
+3,1,전공선택,113582,드레이핑실습(캡스톤디자인),Draping Workshop(Capstone Design),3.0,4,,major
+3,1,전공선택,353507,패션소재기획,Fashion Fabrication,3.0,4,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,108238,테크니컬패턴디자인실습(캡스톤디자인),Practice of Technical Pattern Design,3.0,4,[DCU마스터],major
+3,2,전공선택,106846,패션마케팅(캡스톤디자인),Fashion Marketing(Capstone Design),3.0,3,[DCU마스터],major
+3,2,전공선택,106896,패브릭소재개발(캡스톤디자인),Fabric Development(Capstone Design),3.0,4,,major
+3,2,전공선택,111476,패션컬러리스트(캡스톤디자인),Fashion Colorist(Capstone design),3.0,4,,major
+4,1,전공선택,111472,창작의상워크샵(캡스톤디자인),Creative Draping Workshop(Capstone design),2.0,3,,major
+4,1,전공선택,111474,패션소품디자인(캡스톤디자인),Fashion Goods design(Capston design),3.0,4,,major
+4,1,전공선택,111475,패션스타일링과VMD(캡스톤디자인),Fashion Styling and VMD(Capstone design),2.0,4,,major
+4,2,전공선택,111473,패션기업프로젝트(캡스톤디자인),Fashion Business Project(Capstone design),3.0,4,[DCU마스터],major
+4,2,전공선택,111766,3D어패럴패턴CAD(3D Apparel PatternCAD),,3.0,4,,major
+4,2,전공선택,113583,패션프레젠테이션(캡스톤디자인),Fashion Presentation,2.0,4,[DCU마스터],major
+1,1,크로스리스팅,111128,플라스틱소재,Plastic Materials,2.0,2,크로스리스팅(산업디자인과),major
+1,1,크로스리스팅,111459,2D디자인테크실무(2D Design Tech),,2.0,4,크로스리스팅(디지털디자인과),major
+1,1,크로스리스팅,111668,시과학실무,Vision Science Practice,2.0,2,크로스리스팅(에너지신소재공학전공),major
+1,1,크로스리스팅,111668,시과학실무,Vision Science Practice,2.0,2,크로스리스팅(화학공학전공),major

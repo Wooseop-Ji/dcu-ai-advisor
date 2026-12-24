@@ -1,0 +1,42 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112641,기초공학코딩1,Basic Engineering Coding1,1.0,2,,major
+1,1,전공선택,112643,알기쉬운수학( Easy to Understanding Mathematics),,1.0,2,,major
+1,1,전공선택,113595,공학길라잡이(반도체전자),Introduction to Engineering(Semiconductor andElectronics),2.0,2,,major
+1,2,전공선택,112503,기초공학코딩2,Basic Engineering Coding2,1.0,2,,major
+1,2,전공선택,112642,알기쉬운물리,Easy to Understanding Physics,1.0,2,,major
+1,2,전공선택,113600,반도체공정길라잡이,Semiconductor Fabrication Guidance,1.0,2,,major
+2,1,전공선택,107752,전자전기공학실험1,electronic and electrical engineering lab 1,1.0,2,,major
+2,1,전공선택,113157,공업수학및연습,Engineering Mathematics and Practice,3.0,3,,major
+2,1,전공선택,113603,반도체제조공정기초해석,Basic Analysis of Semiconductor Manufacturing Process,1.0,2,,major
+2,1,전공선택,148211,회로이론,Circuit Theory,3.0,3,,major
+2,1,전공선택,148217,디지털공학,Digital Engineering,3.0,3,,major
+2,1,전공선택,148221,전자기학,Electromagnetic Fields,3.0,3,,major
+2,2,전공선택,102159,전자회로,Electronic Circuits,3.0,3,,major
+2,2,전공선택,107751,전자전기공학실험2,electronic and electrical engineering lab 2,1.0,2,,major
+2,2,전공선택,113601,반도체소자,Semiconductor Devices,3.0,3,,major
+2,2,전공선택,113605,반도체제조공정심화해석,In-depth Analysis of Semiconductor Manufacturing Process,1.0,2,,major
+2,2,전공선택,113613,진공플라즈마공학,Vacuum Plasmas Engineering,3.0,3,,major
+2,2,전공선택,148222,신호및시스템,Signals and Systems,3.0,3,,major
+3,1,전공선택,113599,반도체공정,Semiconductor Fabrication,1.0,2,,major
+3,1,전공선택,113604,반도체제조공정실무해석,Practical Analysis of Semiconductor Manufacturing Process,1.0,2,,major
+3,1,전공선택,113610,응용전자회로,Electronic Circuit Applications,3.0,3,,major
+3,1,전공선택,113611,전자CAD설계,CAD for Electronics Design,2.0,2,,major
+3,1,전공선택,114499,프로젝트Lab1(캡스톤디자인),Project Lab 1(Capstone Design),2.0,2,,major
+3,1,전공선택,114651,센서인터페이스(캡스톤디자인),Sensor Interface(Capstone Design),3.0,3,,major
+3,2,전공선택,113598,반도체검사패키징,Semiconductor Test and Packaging,2.0,2,,major
+3,2,전공선택,113608,아날로그/디지털집적회로,Analog/Digital Integrated Circuits,3.0,3,,major
+3,2,전공선택,114362,프로젝트Lab2(캡스톤디자인),Project Lab2(capstone design),2.0,2,,major
+3,2,전공선택,114652,디지털통신시스템(캡스톤디자인),Digital Communication System(Capstone Design),3.0,3,,major
+3,2,전공선택,114653,제어프로그래밍(캡스톤디자인),Control Programming(Capstone Design),3.0,3,,major
+3,2,전공선택,114655,창의소자설계(캡스톤디자인),Creative Device Design(Capstone Design),1.0,2,,major
+4,1,전공선택,113596,디지털IC설계,Digital IC Design,2.0,2,,major
+4,1,전공선택,113602,반도체장비실무,Semiconductor Equipment in Practice,3.0,3,,major
+4,1,전공선택,113609,아날로그IC설계,Analog IC Design,2.0,2,,major
+4,1,전공선택,114877,시스템반도체응용설계(캡스톤디자인),System Semiconductor Application Design(Capstone Design),2.0,2,,major
+4,2,전공선택,113156,PLC실무,PLC in Practice,2.0,2,,major
+3,2,크로스리스팅,114270,인공지능실무,Artificial Intelligence Practice,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+3,2,크로스리스팅,114271,알고리즘,Algorithms,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+4,1,크로스리스팅,114274,소프트웨어와기업가정신,Software and Entrepreneurship,3.0,3,크로스리스팅(인공지능컴퓨터전공),major

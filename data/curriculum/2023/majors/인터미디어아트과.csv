@@ -1,0 +1,34 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,111100,컴퓨터응용기법( Techniques of Computer),,2.0,3,,major
+1,1,전공선택,112787,일러스트페인팅,Illustration Painting,2.0,3,,major
+1,1,전공선택,190101,기초조형1,Basic of Plastic Art 1,2.0,3,,major
+1,1,전공선택,197123,드로잉1,Drawing 1,2.0,3,,major
+1,2,전공선택,109099,현대미술감상법,Contemporary Art Appreciation,2.0,2,,major
+1,2,전공선택,110921,디지털이미징,Digital Imaging,2.0,3,,major
+1,2,전공선택,112788,일러스트페인팅2,Illustration Painting2,2.0,3,,major
+1,2,전공선택,196152,기초조형2,Introduction to Plastic Art 2,2.0,3,,major
+1,2,전공선택,197154,드로잉2,Drawing 2,2.0,3,,major
+2,1,전공선택,113587,크리에이티브디자인,creative design,2.0,4,,major
+2,1,전공선택,113939,3D디자인기초(3D Design Basic),,2.0,4,,major
+2,1,전공선택,113951,인터랙티브UI/UXⅠ,Interactive UI/UX I,2.0,4,,major
+2,1,전공선택,113959,콘티제작워크숍,Content Creation Workshop,2.0,4,,major
+2,1,전공선택,113960,페인팅테크닉Ⅰ,Painting Technique I,2.0,4,,major
+2,2,전공선택,113940,3D모델링(3D Modeling),,2.0,4,,major
+2,2,전공선택,113945,리서치&경험디자인,Research & Experience Design,2.0,4,,major
+2,2,전공선택,113952,인터랙티브UI/UXⅡ,Interactive UI/UX Ⅱ,2.0,4,,major
+2,2,전공선택,113953,일러스트레이션워크숍,Illustration Workshop,2.0,4,,major
+2,2,전공선택,113961,페인팅테크닉Ⅱ,Painting TechniqueⅡ,2.0,4,,major
+3,1,전공선택,109677,동서양미술사,Art History,2.0,2,,major
+3,1,전공선택,113941,3D애니메이션워크숍(3D Animation Workshop),,2.0,4,,major
+3,1,전공선택,113947,아트북디자인,Artbook Design,2.0,4,,major
+3,1,전공선택,113954,자기주도융합프로젝트I,Self-Directed Convergence Project I,2.0,4,,major
+3,2,전공필수,113958,콘셉트아트워크,Concept ArtWork,2.0,4,,major
+3,2,전공선택,112786,아트마케팅,Art Marketing,2.0,2,,major
+3,2,전공선택,113955,자기주도융합프로젝트Ⅱ,A Self-Directed Convergence Project Ⅱ,2.0,4,,major
+4,1,전공필수,113956,졸업프로젝트I,Graduation ProjectI,2.0,4,,major
+4,1,전공필수,113962,포트폴리오I,Portfolio I,2.0,4,,major
+4,2,전공필수,113957,졸업프로젝트Ⅱ,Graduation Project Ⅱ,2.0,4,,major
+4,2,전공필수,113963,포트폴리오II,Portfolio II,2.0,4,,major

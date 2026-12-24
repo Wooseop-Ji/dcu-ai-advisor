@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112078,관광자원의이해,Tourism and Recreation Resources,3.0,3,[기초모듈],major
+1,1,전공선택,112084,여행사경영,Travel Agency Management,3.0,3,[실무심화모듈A],major
+1,1,전공선택,438211,관광학원론,Principles of Tourism,3.0,3,[기초모듈],major
+1,2,전공선택,112082,스마트관광정보와e-비즈니스,The Theory of Cultural Tourism Information,3.0,3,[공통심화모듈],major
+1,2,전공선택,108397,문화관광론,Cultural Tourism Theory,3.0,3,[기초모듈],major
+1,2,전공선택,112080,리조트산업,Resort Industry,3.0,3,[실무심화모듈B],major
+1,2,전공선택,112086,항공사경영,Airline Management,3.0,3,[실무심화모듈A],major
+2,1,전공선택,106079,서비스경영론,Service Management,3.0,3,,major
+2,1,전공선택,108976,여가관광문화론,Cultural Teories on Leisure and Tourism,3.0,3,,major
+2,1,전공선택,112075,관광마케팅,Tourism Marketing,3.0,3,,major
+2,2,전공선택,112083,식문화경영,Management of Foods Culture,3.0,3,,major
+2,2,전공선택,112085,축제이벤트기획과실무,Introduction to Festival & Event Tourism,3.0,3,,major
+2,2,전공선택,138222,관광법규,Hospitality and Tourism Law,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,112070,MICE산업실무( Convention Industry Management ),,3.0,3,,major
+3,1,전공선택,112072,관광경영전략이론과실제,Strategic Management for Tourism,3.0,3,,major
+3,1,전공선택,112077,관광소비자행동분석,Tourist Behavior,3.0,3,,major
+3,1,전공선택,112079,관광조사이론과실제,Research Methods in Tourism,3.0,3,,major
+3,2,전공선택,107949,비교문화론,Cross- Cultural Study,3.0,3,,major
+3,2,전공선택,112071,관광경영의이해,Tourism Management,3.0,3,,major
+3,2,전공선택,112073,관광계획·개발이론과실제(캡스톤디자인),Tourism Planning and Development,3.0,3,,major
+3,2,전공선택,112076,관광상품기획실무,Tourism Product Development,3.0,3,,major
+3,2,전공선택,112081,사행산업이론과실제,Casino Management,3.0,3,,major
+4,1,전공선택,138423,관광문제세미나,Special Topic in Tourism,3.0,3,,major
+4,2,전공선택,112074,관광레저경영실무(캡스톤디자인),Tourism Leisure Management Practice (Capstone Design),3.0,3,,major

@@ -1,0 +1,49 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,108801,전공실기1,Private Instruction1,2.0,4,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,108809,연주법1,Performance Workshop 1,1.0,2,,major
+1,1,전공선택,108824,시창청음1,Ear Training 1,2.0,2,,major
+1,1,전공선택,108830,실용음악앙상블1,Rhythm Section Ensemble 1,2.0,4,,major
+1,1,전공선택,112391,바디메이킹1,Body Making 1,2.0,4,,major
+1,2,전공필수,115132,전공실기2,Private Instruction2,1.0,1,,major
+1,2,전공선택,108810,연주법2,Performance Workshop2,1.0,2,,major
+1,2,전공선택,108825,시창청음2,Ear Training2,2.0,2,,major
+1,2,전공선택,108834,실용음악앙상블2,Rhythm Section Ensemble 2,2.0,4,,major
+1,2,전공선택,112392,바디메이킹2,Body Making 2,2.0,4,,major
+2,1,전공필수,115133,전공실기3,Private Instruction3,1.0,1,,major
+2,1,전공필수,108811,연주법3,Performance Workshop3,1.0,2,,major
+2,1,전공선택,108815,컴퓨터사보법,Computer Notation,2.0,2,,major
+2,1,전공선택,108835,실용음악앙상블3,Rhythm Section Ensemble 3,2.0,4,,major
+2,1,전공선택,111060,재즈화성학1,Jazz Harmony 1,2.0,2,,major
+2,2,전공필수,115134,전공실기4,Private Instruction4,1.0,1,,major
+2,2,전공필수,108812,연주법4,Performance Workshop4,1.0,2,,major
+2,2,전공선택,108816,미디테크놀러지,MIDI Technology,2.0,2,,major
+2,2,전공선택,108836,실용음악앙상블4,Rhythm Section Ensemble 4,2.0,4,,major
+2,2,전공선택,111061,재즈화성학2,Jazz Harmony 2,2.0,2,,major
+3,1,전공필수,115135,전공실기5,Private Instruction5,1.0,1,,major
+3,1,전공필수,108813,연주법5,Performance Workshop5,1.0,2,,major
+3,1,전공선택,111058,재즈피아노1,Jazz Piano 1,2.0,2,,major
+3,1,전공선택,112393,실용음악앙상블5(캡스톤디자인),Rhythm Section Ensemble 5,2.0,4,,major
+3,1,전공선택,112499,비트메이킹,Beat Making,2.0,2,,major
+3,1,교직,103902,음악교과교육론,Theory of Curriculum,3.0,3,,major
+3,2,전공필수,115136,전공실기6,Private Instruction6,1.0,1,,major
+3,2,전공필수,108814,연주법6,Performance Workshop6,1.0,2,,major
+3,2,전공선택,110913,대중음악사,History of Pop Music,2.0,2,,major
+3,2,전공선택,110937,미디어테크놀로지,Media Technology,2.0,2,,major
+3,2,전공선택,111059,재즈피아노2,Jazz Piano 2,2.0,2,,major
+3,2,전공선택,112394,실용음악앙상블6(캡스톤디자인),Rhythm Section Ensemble 6,2.0,4,,major
+3,2,교직,105181,음악교과교재및연구법,Instruction Planning & Teaching Practice,3.0,3,,major
+3,2,교직,105212,음악교과논리및논술,Music Teaching Theory & Essay Writing,2.0,2,,major
+4,1,전공필수,115137,전공실기7,Private Instruction7,1.0,1,,major
+4,1,전공선택,102842,국악개론,Introduction to Traditional Korean Music,2.0,2,,major
+4,1,전공선택,111052,작사법,Lyric Writing,2.0,2,,major
+4,1,전공선택,111445,스튜디오레코딩워크숍1(캡스톤디자인),Studio Recording Workshop 1(Capstone Design),2.0,4,[DCU마스터],major
+4,2,전공선택,115138,전공실기8,Private Instruction8,1.0,1,,major
+4,2,전공선택,102838,국악실기,Practice of Korean Classical Music,2.0,2,,major
+4,2,전공선택,110936,뮤직비즈니스,Music Business,2.0,2,,major
+4,2,전공선택,111446,스튜디오레코딩워크숍2(캡스톤디자인),Studio Recording Workshop 2(Capstone Design),2.0,4,[DCU마스터],major
+1,1,크로스리스팅,114140,음악기초(음악이론),Fundamentals of Music(Music theory),3.0,3,크로스리스팅(창의융합대학),major
+1,2,크로스리스팅,102603,화성법,Harmony,2.0,2,크로스리스팅(음악학과),major
+2,2,크로스리스팅,102862,피아노반주법,Accompanying,2.0,2,크로스리스팅(음악학과),major

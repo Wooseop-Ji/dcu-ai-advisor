@@ -1,0 +1,56 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,112641,기초공학코딩1,Basic Engineering Coding1,1.0,2,,major
+1,1,전공선택,113406,알기쉬운물리1,basic physics1,1.0,2,,major
+1,1,전공선택,113408,알기쉬운수학1,basic mathematics1,1.0,2,,major
+1,2,전공선택,107738,창의공학설계,creative engineering design,1.0,2,,major
+1,2,전공선택,112503,기초공학코딩2,Basic Engineering Coding2,1.0,2,,major
+1,2,전공선택,113407,알기쉬운물리2,basic physics2,1.0,2,,major
+1,2,전공선택,113409,알기쉬운수학2,basic mathematics2,1.0,2,,major
+2,1,전공필수,112123,전기공학실험1,Electrical Engineering lab 1,1.0,2,,major
+2,1,전공선택,106938,회로이론1,Circuit Theory 1,3.0,3,,major
+2,1,전공선택,106941,전자기학1,Electromagnetics 1,3.0,3,,major
+2,1,전공선택,106944,디지털논리회로,Digital Logic Circuit,3.0,3,,major
+2,1,전공선택,112494,전기및컴퓨터응용1,Electrical and Computer Application1,1.0,2,,major
+2,1,전공선택,148214,공업수학1,Engineering Mathematics 1,3.0,3,,major
+2,2,전공필수,112124,전기공학실험2,Electrical Engineering Lab 2,1.0,2,,major
+2,2,전공선택,106940,공업수학2,Advanced Engineering Mathematics 2,3.0,3,,major
+2,2,전공선택,106945,전자기학2,Electromagnetics 2,3.0,3,,major
+2,2,전공선택,110428,회로이론2,Circuit theory 2,3.0,3,,major
+2,2,전공선택,112495,전기및컴퓨터응용2,Electrical and Computer Application2,1.0,2,,major
+2,2,전공선택,114477,전기기사응용1,Engineer Electricity Application1,2.0,2,,major
+3,1,전공필수,107757,PLC실습,PLC experiment,1.0,2,,major
+3,1,전공선택,103537,자동제어,Automatic Control,3.0,3,,major
+3,1,전공선택,106792,신호및시스템,Signals and Systems,3.0,3,,major
+3,1,전공선택,107759,전기기기1,electric machines 1,3.0,3,,major
+3,1,전공선택,107760,전력공학1,power engineering 1,3.0,3,,major
+3,1,전공선택,112351,전기기사응용2( Engineer Electricity Application2),,1.0,2,,major
+3,1,전공선택,114479,프로젝트Lab1(캡스톤디자인),Project Lab 1(Capstone Design),1.0,2,,major
+3,2,전공선택,107763,전기기기2,electric machies 2,3.0,3,,major
+3,2,전공선택,107764,전력공학2,power engineering 2,3.0,3,,major
+3,2,전공선택,107771,신재생에너지공학,renewable energy engineering,3.0,3,,major
+3,2,전공선택,112125,제어시스템,Control System,3.0,3,,major
+3,2,전공선택,113410,전기기사응용3,Engineer Electricity Application3,1.0,2,,major
+3,2,전공선택,114364,프로젝트Lab2(캡스톤디자인),Project Lab2(Capstone Design),1.0,2,,major
+4,1,전공필수,112121,에너지시스템설계1(캡스톤디자인),Energy System Design 1,1.0,2,,major
+4,1,전공선택,106783,전력전자,Power electronics,3.0,3,,major
+4,1,전공선택,114478,전기기사응용4,Engineer Electricity Application4,1.0,2,,major
+4,1,전공선택,115374,PBL기반사용후배터리충방전프로젝트,PBL-based Used Battery Charge-Discharge Project,3.0,4,,major
+4,2,전공필수,107762,기기및전력전자실습,Electrical Machine and Power Electronics Experiment,1.0,2,,major
+4,2,전공필수,112122,에너지시스템설계2(캡스톤디자인),Energy System Design 2,1.0,2,,major
+4,2,전공선택,110993,에너지관리시스템,Energy Management System,2.0,2,,major
+1,0,크로스리스팅,114255,컴퓨터보안,Computer Security,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114258,소프트웨어길라잡이,Introduction to Software,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114259,파이썬프로그래밍,Python Programming,3.0,4,크로스리스팅(인공지능컴퓨터전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114260,선형대수,Linear Algebra,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,1,크로스리스팅,114261,소프트웨어영어기술문서작성,Software Technical Writing in English,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,1,크로스리스팅,114262,인공지능,Artificial Intelligence,3.0,3,크로스리스팅(인공지능컴퓨터전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114575,한국의사회문화,Korean Society and Culture,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+3,1,크로스리스팅,114266,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,3.0,4,크로스리스팅(인공지능컴퓨터전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major

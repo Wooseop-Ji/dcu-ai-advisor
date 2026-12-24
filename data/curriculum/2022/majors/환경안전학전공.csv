@@ -1,0 +1,30 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공선택,112605,환경안전학개론,Introduction to Environmental Safety,3.0,3,,school
+1,1,전공선택,160231,산업보건학개론,Introduction to Industrial Health,3.0,3,,school
+1,2,전공선택,112603,보건안전기초계산,Basic calculation for health and safety,3.0,3,,school
+1,2,전공선택,112604,보건안전통계,Health and safety statistics,3.0,3,,school
+2,1,전공선택,112490,환경실험1,Environmental experiment 1,2.0,4,,major
+2,1,전공선택,112491,환경양론,Basic Calculation of Envirnmental Engineering,3.0,3,,major
+2,1,전공선택,130123,환경생태학,Environmental Ecology,3.0,3,,major
+2,1,전공선택,130330,대기오염개론,Introduction to Air Pollution,3.0,3,,major
+2,2,전공선택,106197,유체역학,Fluid Mechanics,3.0,3,,major
+2,2,전공선택,112489,환경법과정책,Environmental Law and Policy,2.0,2,,major
+2,2,전공선택,130357,수질화학,Aquatic Chemistry,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,104394,물리화학적수처리,Physical and Chemical Water Treatment,3.0,3,,major
+3,1,전공선택,108724,환경미생물및실험,Environmental Microbiology and Experiments,3.0,4,,major
+3,1,전공선택,111281,자연재해설계,Natural Disaster Plan,3.0,3,,major
+3,1,전공선택,130327,대기오염방지기술,Air Pollution Control Technology,3.0,3,,major
+3,2,전공선택,104397,생물학적수처리,Biological Water Treatment,3.0,3,,major
+3,2,전공선택,104398,연소공학,Combustion Engineering,3.0,3,,major
+3,2,전공선택,111280,"기계,전기,건설안전","Machinery, Electricity and Construction Safety",3.0,4,,major
+3,2,전공선택,112371,환경실험2,Environmental experiment 2,2.0,4,,major
+3,2,전공선택,434422,상하수도공학,Water Supply and Sewerage,3.0,3,,major
+4,1,전공선택,110983,실내공기오염,Indoor Air Pollution,3.0,3,,major
+4,1,전공선택,111282,환경위해안전관리,Environmental Risk Assessment Safety Management,3.0,3,,major
+4,1,전공선택,111283,환경종합설계(캡스톤디자인),Comprehensive Design for Environmental Science(Capstone Design),3.0,4,,major
+4,2,전공선택,111279,AI및빅데이터프로세싱,Artificial Intelligence and Big Data Processing,3.0,3,,major
+4,2,전공선택,111284,환경종합토론(캡스톤디자인),Comprehensive Discussion for Environmental Science(Capstone Design),2.0,2,,major

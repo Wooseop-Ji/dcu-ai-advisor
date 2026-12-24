@@ -1,0 +1,770 @@
+{
+ "year": 2024,
+ "departments": [
+  {
+   "name": "영어학과",
+   "file": "영어학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 39
+  },
+  {
+   "name": "일어일문학과",
+   "file": "일어일문학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 33
+  },
+  {
+   "name": "글로벌항공서비스학과",
+   "file": "글로벌항공서비스학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 40
+  },
+  {
+   "name": "글로벌문화콘텐츠학과",
+   "file": "글로벌문화콘텐츠학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 36
+  },
+  {
+   "name": "부동산학과",
+   "file": "부동산학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 28
+  },
+  {
+   "name": "경영학과",
+   "file": "경영학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 51
+  },
+  {
+   "name": "회계세무학과",
+   "file": "회계세무학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 50
+  },
+  {
+   "name": "호텔관광학과",
+   "file": "호텔관광학과",
+   "college": "글로벌비즈니스대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 28
+  },
+  {
+   "name": "신학전공",
+   "file": "신학전공",
+   "college": "신학대학",
+   "school": "신학부",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 57
+  },
+  {
+   "name": "식품영양학과",
+   "file": "식품영양학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 38
+  },
+  {
+   "name": "보건안전학과",
+   "file": "보건안전학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 33
+  },
+  {
+   "name": "원예·식품학과",
+   "file": "원예·식품학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 27
+  },
+  {
+   "name": "외식조리제과제빵학과",
+   "file": "외식조리제과제빵학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 36
+  },
+  {
+   "name": "제약공학과",
+   "file": "제약공학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 50
+  },
+  {
+   "name": "언어청각치료학과",
+   "file": "언어청각치료학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 37
+  },
+  {
+   "name": "반려동물보건학과",
+   "file": "반려동물보건학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 37
+  },
+  {
+   "name": "방사선학과",
+   "file": "방사선학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 51
+  },
+  {
+   "name": "물리치료학과",
+   "file": "물리치료학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 66
+  },
+  {
+   "name": "의료공학과",
+   "file": "의료공학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 43
+  },
+  {
+   "name": "안경광학과",
+   "file": "안경광학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 49
+  },
+  {
+   "name": "국제의료경영학과",
+   "file": "국제의료경영학과",
+   "college": "바이오메디대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 49
+  },
+  {
+   "name": "기계공학과",
+   "file": "기계공학과",
+   "college": "공과대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 31
+  },
+  {
+   "name": "미래자동차공학과",
+   "file": "미래자동차공학과",
+   "college": "공과대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 29
+  },
+  {
+   "name": "전기공학과",
+   "file": "전기공학과",
+   "college": "공과대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 55
+  },
+  {
+   "name": "건축공학과",
+   "file": "건축공학과",
+   "college": "공과대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 44
+  },
+  {
+   "name": "배터리공학과",
+   "file": "배터리공학과",
+   "college": "공과대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 33
+  },
+  {
+   "name": "소방방재학과",
+   "file": "소방방재학과",
+   "college": "공과대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 31
+  },
+  {
+   "name": "반도체전자공학과",
+   "file": "반도체전자공학과",
+   "college": "반도체대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 54
+  },
+  {
+   "name": "로봇공학과",
+   "file": "로봇공학과",
+   "college": "반도체대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 48
+  },
+  {
+   "name": "컴퓨터공학전공",
+   "file": "컴퓨터공학전공",
+   "college": "소프트웨어융합대학",
+   "school": "컴퓨터소프트웨어학부",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 74
+  },
+  {
+   "name": "IT운영관리전공",
+   "file": "IT운영관리전공",
+   "college": "소프트웨어융합대학",
+   "school": "컴퓨터소프트웨어학부",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 52
+  },
+  {
+   "name": "사이버보안전공",
+   "file": "사이버보안전공",
+   "college": "소프트웨어융합대학",
+   "school": "컴퓨터소프트웨어학부",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 64
+  },
+  {
+   "name": "게임공학전공",
+   "file": "게임공학전공",
+   "college": "소프트웨어융합대학",
+   "school": "컴퓨터소프트웨어학부",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 46
+  },
+  {
+   "name": "AI빅데이터공학과",
+   "file": "AI빅데이터공학과",
+   "college": "소프트웨어융합대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 63
+  },
+  {
+   "name": "소프트웨어융합학과",
+   "file": "소프트웨어융합학과",
+   "college": "소프트웨어융합대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 130,
+   "courses": 49
+  },
+  {
+   "name": "간호학과",
+   "file": "간호학과",
+   "college": "간호대학",
+   "school": "",
+   "field": "자연공학",
+   "graduation_credits": 140,
+   "courses": 77
+  },
+  {
+   "name": "문헌정보학과",
+   "file": "문헌정보학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 27
+  },
+  {
+   "name": "심리학과",
+   "file": "심리학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 37
+  },
+  {
+   "name": "아동학과",
+   "file": "아동학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 46
+  },
+  {
+   "name": "사회복지학과",
+   "file": "사회복지학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 27
+  },
+  {
+   "name": "언론영상전공",
+   "file": "언론영상전공",
+   "college": "사회과학대학",
+   "school": "미디어영상광고홍보학부",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 43
+  },
+  {
+   "name": "광고홍보전공",
+   "file": "광고홍보전공",
+   "college": "사회과학대학",
+   "school": "미디어영상광고홍보학부",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 44
+  },
+  {
+   "name": "공무원·공기업학과",
+   "file": "공무원·공기업학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 34
+  },
+  {
+   "name": "경찰행정학과",
+   "file": "경찰행정학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 27
+  },
+  {
+   "name": "군사학과",
+   "file": "군사학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 120,
+   "courses": 36
+  },
+  {
+   "name": "생활체육학과",
+   "file": "생활체육학과",
+   "college": "사회과학대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 65
+  },
+  {
+   "name": "교육학과",
+   "file": "교육학과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 46
+  },
+  {
+   "name": "국어교육과",
+   "file": "국어교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 33
+  },
+  {
+   "name": "영어교육과",
+   "file": "영어교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 31
+  },
+  {
+   "name": "수학교육과",
+   "file": "수학교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 34
+  },
+  {
+   "name": "역사교육과",
+   "file": "역사교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 31
+  },
+  {
+   "name": "지리교육과",
+   "file": "지리교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 32
+  },
+  {
+   "name": "유아교육과",
+   "file": "유아교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 140,
+   "courses": 31
+  },
+  {
+   "name": "체육교육과",
+   "file": "체육교육과",
+   "college": "사범대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 140,
+   "courses": 50
+  },
+  {
+   "name": "음악학과",
+   "file": "음악학과",
+   "college": "음악·공연예술대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 62
+  },
+  {
+   "name": "실용음악과",
+   "file": "실용음악과",
+   "college": "음악·공연예술대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 64
+  },
+  {
+   "name": "예술치료학과",
+   "file": "예술치료학과",
+   "college": "음악·공연예술대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 81
+  },
+  {
+   "name": "시각디자인과",
+   "file": "시각디자인과",
+   "college": "디자인대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 58
+  },
+  {
+   "name": "산업디자인과",
+   "file": "산업디자인과",
+   "college": "디자인대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 50
+  },
+  {
+   "name": "디지털디자인과",
+   "file": "디지털디자인과",
+   "college": "디자인대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 62
+  },
+  {
+   "name": "패션디자인과",
+   "file": "패션디자인과",
+   "college": "디자인대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 30
+  },
+  {
+   "name": "인터미디어아트과",
+   "file": "인터미디어아트과",
+   "college": "디자인대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 42
+  },
+  {
+   "name": "금속·주얼리디자인과",
+   "file": "금속·주얼리디자인과",
+   "college": "디자인대학",
+   "school": "",
+   "field": "예체능",
+   "graduation_credits": 120,
+   "courses": 42
+  },
+  {
+   "name": "경찰탐정학과",
+   "file": "경찰탐정학과",
+   "college": "유스티노자유대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "복지서비스학과",
+   "file": "복지서비스학과",
+   "college": "유스티노자유대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "부동산경영학과",
+   "file": "부동산경영학과",
+   "college": "유스티노자유대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "상담심리학과",
+   "file": "상담심리학과",
+   "college": "유스티노자유대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "창업경영학과",
+   "file": "창업경영학과",
+   "college": "유스티노자유대학",
+   "school": "",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "뷰티케어전공",
+   "file": "뷰티케어전공",
+   "college": "경북미래라이프대학",
+   "school": "라이프케어학부",
+   "field": "자연공학",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "건강식품관리전공",
+   "file": "건강식품관리전공",
+   "college": "경북미래라이프대학",
+   "school": "라이프케어학부",
+   "field": "자연공학",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "원예치료전공",
+   "file": "원예치료전공",
+   "college": "경북미래라이프대학",
+   "school": "라이프케어학부",
+   "field": "자연공학",
+   "graduation_credits": 110,
+   "courses": 25
+  },
+  {
+   "name": "한국어다문화전공",
+   "file": "한국어다문화전공",
+   "college": "경북미래라이프대학",
+   "school": "라이프케어학부",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 26
+  },
+  {
+   "name": "에너지부품소재전공",
+   "file": "에너지부품소재전공",
+   "college": "경북미래라이프대학",
+   "school": "첨단산업학부",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 31
+  },
+  {
+   "name": "미래자동차부품전공",
+   "file": "미래자동차부품전공",
+   "college": "경북미래라이프대학",
+   "school": "첨단산업학부",
+   "field": "자연공학",
+   "graduation_credits": 120,
+   "courses": 31
+  },
+  {
+   "name": "글로벌비즈니스전공",
+   "file": "글로벌비즈니스전공",
+   "college": "단과대학없음",
+   "school": "인터내셔널학부",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 81
+  },
+  {
+   "name": "의료보건과학전공",
+   "file": "의료보건과학전공",
+   "college": "단과대학없음",
+   "school": "인터내셔널학부",
+   "field": "자연공학",
+   "graduation_credits": 110,
+   "courses": 103
+  },
+  {
+   "name": "인공지능컴퓨터전공",
+   "file": "인공지능컴퓨터전공",
+   "college": "단과대학없음",
+   "school": "인터내셔널학부",
+   "field": "자연공학",
+   "graduation_credits": 110,
+   "courses": 79
+  },
+  {
+   "name": "미디어·디자인전공",
+   "file": "미디어·디자인전공",
+   "college": "단과대학없음",
+   "school": "인터내셔널학부",
+   "field": "예체능",
+   "graduation_credits": 110,
+   "courses": 86
+  },
+  {
+   "name": "한국학전공",
+   "file": "한국학전공",
+   "college": "단과대학없음",
+   "school": "인터내셔널학부",
+   "field": "인문사회",
+   "graduation_credits": 110,
+   "courses": 79
+  }
+ ],
+ "skipped": [
+  {
+   "name": "자율전공학부",
+   "reason": "졸업학점 기준표에 행이 없음"
+  },
+  {
+   "name": "국제한국어전공",
+   "reason": "졸업학점 기준표에 행이 없음"
+  },
+  {
+   "name": "철학전공",
+   "reason": "편람 과목표가 없거나 0과목뿐"
+  },
+  {
+   "name": "건축학과",
+   "reason": "졸업학점 160 (4년제 외 과정은 아직 지원하지 않음)"
+  },
+  {
+   "name": "의예과",
+   "reason": "졸업학점 70 (4년제 외 과정은 아직 지원하지 않음)"
+  },
+  {
+   "name": "의학과",
+   "reason": "졸업학점 160 (4년제 외 과정은 아직 지원하지 않음)"
+  },
+  {
+   "name": "약학전공",
+   "reason": "졸업학점 230 (4년제 외 과정은 아직 지원하지 않음)"
+  },
+  {
+   "name": "제약학전공",
+   "reason": "졸업학점 230 (4년제 외 과정은 아직 지원하지 않음)"
+  },
+  {
+   "name": "창의융합대학",
+   "reason": "편람 과목표가 없거나 0과목뿐"
+  },
+  {
+   "name": "통합사회교육전공",
+   "reason": "졸업학점 기준표에 행이 없음"
+  },
+  {
+   "name": "모빌리티디지털전환전공",
+   "reason": "졸업학점 기준표에 행이 없음"
+  },
+  {
+   "name": "친환경배터리전공",
+   "reason": "졸업학점 기준표에 행이 없음"
+  },
+  {
+   "name": "미래자동차혁신부품전공",
+   "reason": "졸업학점 기준표에 행이 없음"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공필수,112609,공학길라잡이(기계자동차),Introduction to Engineering (Mechanical & Automotive),2.0,3,,school
+1,2,전공선택,112608,CAD및3D프린팅,Computer Aided Design and 3D Printing,3.0,4,,school
+1,2,전공선택,112610,공학프로그래밍기초,Engineering Programming Basics,2.0,4,,school
+2,1,전공선택,108165,기초전기회로및실습,Introduction to Electric Circuits and Lab,3.0,4,,major
+2,1,전공선택,111362,공학수학,Engineering Mathematics,3.0,3,,major
+2,1,전공선택,112623,컴퓨터응용설계,Computer Aided Design,2.0,4,,major
+2,1,전공선택,112629,스마트생산제조공학,Smart manufacturing processes,3.0,3,,major
+2,2,전공선택,112611,고체역학,Solid Mechanics,3.0,3,,major
+2,2,전공선택,112626,디지털제어장치및실습,Digital Control Devices and its Lab,3.0,4,,major
+2,2,전공선택,112630,시스템동역학,Vehicle Dynamics,3.0,4,,major
+2,2,전공선택,112633,열유체역학,Heat and Fluid Mechanics,3.0,4,,major
+3,1,전공선택,111014,유공압시스템,Hydraulic and Pneumatic System,3.0,4,,major
+3,1,전공선택,112627,로봇응용설계,Applied Robot Design,3.0,4,,major
+3,1,전공선택,112631,시스템제어,System Control,3.0,4,,major
+3,1,전공선택,112634,품질관리및실습,Quality Control and Lab,3.0,4,,major
+3,1,전공선택,315313,기계요소설계,Mechanical Design,3.0,4,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,102397,센서와신호처리및실습,Sensor and Signal Processing & Lab,3.0,4,,major
+3,2,전공선택,112624,CNC가공및CAM실습,Computer Numerical Control and Computer Aided Manufacturing Lab.,3.0,4,,major
+3,2,전공선택,112628,산업응용기계역학,Mechanics in Industrial Applications,3.0,4,,major
+3,2,전공선택,112632,실용실험계획법,Practical Experimental Design,3.0,4,,major
+3,2,전공선택,316322,로보틱스,Robotics,3.0,3,,major
+4,1,전공선택,108185,생산자동화시스템및실습,Factory Automation System and Lab,3.0,4,,major
+4,1,전공선택,112614,인공지능및실습,Artificial Intelligence Lab.,3.0,4,,major
+4,1,전공선택,112625,ROS로봇프로그래밍,ROS Robot Programming,3.0,4,,major
+4,2,전공선택,111098,캡스톤종합설계(캡스톤디자인),Capstone Design(Capstone Design),3.0,4,[DCU마스터],major
+2,2,크로스리스팅,112120,토이디자인랩,Toy Design Lab,3.0,4,크로스리스팅(기계공학전공),major
+2,2,크로스리스팅,112616,자동차생산공학,Automotive Production Engineering,3.0,3,크로스리스팅(미래자동차공학전공),major
+2,2,크로스리스팅,112637,전기구동기의기초및실습,Introduction to Electric Actuator and Lab,3.0,4,크로스리스팅(기계공학전공),major
+2,2,크로스리스팅,315274,자동차구조,Automotive System,2.0,2,크로스리스팅(미래자동차공학전공),major
+3,1,크로스리스팅,108170,자동차재료,Automotive Materials,3.0,3,크로스리스팅(미래자동차공학전공),major
+3,1,크로스리스팅,108187,기계재료학,Engineering Materials,3.0,3,크로스리스팅(기계공학전공),major
+3,1,크로스리스팅,111124,품질공학및실습,Quality Engineering and Lab,3.0,4,크로스리스팅(기계공학전공),major
+3,1,크로스리스팅,112617,자동차품질관리및실습,Automotive Quality Control and Lab,3.0,4,크로스리스팅(미래자동차공학전공),major
+3,1,크로스리스팅,112622,차량진동학,Vehicle Vibration,3.0,4,크로스리스팅(미래자동차공학전공),major
+3,1,크로스리스팅,112624,CNC가공및CAM실습,Computer Numerical Control and Computer Aided Manufacturing Lab.,3.0,4,크로스리스팅(기계공학전공),major
+3,1,크로스리스팅,315263,유체역학,Fluid Mechanics,3.0,4,크로스리스팅(기계공학전공),major
+3,1,크로스리스팅,315313,기계요소설계,Mechanical Design,3.0,4,크로스리스팅(미래자동차공학전공),major
+3,1,크로스리스팅,315321,진동학,Mechanical Vibration,3.0,4,크로스리스팅(기계공학전공),major
+3,2,크로스리스팅,105417,가상공학설계및시뮬레이션,Virtual Engineering Design and Simulation,3.0,4,크로스리스팅(기계공학전공),major
+3,2,크로스리스팅,112613,디지털트윈생산시스템,Digital Twin Manufacturing System,3.0,4,크로스리스팅(미래자동차공학전공),major
+3,2,크로스리스팅,112614,인공지능및실습,Artificial Intelligence Lab.,3.0,4,크로스리스팅(미래자동차공학전공),major
+3,2,크로스리스팅,112615,자동차동력장치,Automotive Power Train,3.0,3,크로스리스팅(미래자동차공학전공),major
+3,2,크로스리스팅,112618,자동차피로내구설계,Automotive Fatigue and Durability Design,3.0,3,크로스리스팅(미래자동차공학전공),major
+3,2,크로스리스팅,112620,전기자동차부품역설계,Reverse Engineering of Electric Vehicle Parts,3.0,4,크로스리스팅(미래자동차공학전공),major
+3,2,크로스리스팅,112635,소성가공,Metal Forming,3.0,3,크로스리스팅(기계공학전공),major
+3,2,크로스리스팅,112636,유한요소해석및실습,Finite Element Analysis and Lab,3.0,4,크로스리스팅(기계공학전공),major
+3,2,크로스리스팅,315313,기계요소설계,Mechanical Design,3.0,4,크로스리스팅(기계공학전공),major
+3,2,크로스리스팅,315341,자동제어및실습,Automatic Control and Lab,3.0,4,크로스리스팅(기계공학전공) [DCU마스터],major
+4,1,크로스리스팅,112613,디지털트윈생산시스템,Digital Twin Manufacturing System,3.0,4,크로스리스팅(기계공학전공),major
+4,1,크로스리스팅,112619,자율주행차(ADAS)이론및실습(캡스톤디자인),Autonomous Vehicle(ADAS) Theory and Experiment(Capstone Design),3.0,4,크로스리스팅(미래자동차공학전공),major
+4,1,크로스리스팅,112638,전기구동기의제어및실습,Electric Actuator and its Control with Lab,3.0,4,크로스리스팅(기계공학전공),major
+4,2,크로스리스팅,111098,캡스톤종합설계(캡스톤디자인),Capstone Design(Capstone Design),3.0,4,크로스리스팅(미래자동차공학전공),major
+4,2,크로스리스팅,111098,캡스톤종합설계(캡스톤디자인),Capstone Design(Capstone Design),3.0,4,크로스리스팅(기계공학전공),major

@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,102810,원예,Horticulture,3.0,3,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,2,전공선택,327413,원예치료,Horticultural Therapy,3.0,3,,major
+2,1,전공선택,102813,생리,Plant Physiology,3.0,3,,major
+2,1,전공선택,108138,작물,Crop,3.0,3,,major
+2,1,전공선택,122464,실험통계학,Experimental Statistics,3.0,3,,major
+2,1,전공선택,126223,화훼장식및실습,Floral decoration and practice,3.0,4,,major
+2,2,전공선택,102811,영양및토양,Plant Nutition and Soil Management,3.0,3,,major
+2,2,전공선택,107036,재배원론,Introduction to Crop Production,3.0,3,,major
+2,2,전공선택,108137,원예학실습,Horticultural Practice,3.0,4,,major
+2,2,전공선택,112273,범죄심리와원예치료,Crime psychology and horticultural therapy,3.0,3,,major
+2,2,전공선택,322441,관상수목학,Dendrology,3.0,3,,major
+2,2,전공선택,327337,식물형태및동정,Plant Morphology & Identification,3.0,4,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,102815,육종,Plant Breeding,3.0,3,,major
+3,1,전공선택,106813,채소학,Olericulture,3.0,3,,major
+3,1,전공선택,108140,유기농업,Organic Horticulture,3.0,3,[DCU마스터],major
+3,1,전공선택,108693,디자인및제작론,Design and Manufacturing,3.0,4,,major
+3,1,전공선택,110914,도시농업,UrbanAgriculture,3.0,3,,major
+3,2,전공선택,104207,생명공학및실습,Biotechnology and Practice,3.0,4,,major
+3,2,전공선택,108139,시설원예및식물공장,Horticultural Understructure and Plant Factory,3.0,3,,major
+3,2,전공선택,108694,유통및경영,Agricultural distribution and management,3.0,3,,major
+4,1,전공선택,106815,과수학,Pomology,3.0,3,[DCU마스터],major
+4,1,전공선택,108143,화훼학,Ornamental Horticulture,3.0,3,,major
+4,2,전공선택,108141,원예작물수확물생리학,Postharvest Technology of Horticultural Crops,3.0,3,,major
+4,2,전공선택,108142,허브및아로마테라피,Herb and Aromatherapy,3.0,4,,major

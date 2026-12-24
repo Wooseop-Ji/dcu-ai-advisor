@@ -1,0 +1,29 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,106090,정치외교학의특성과진로,Characteristics and Course of Political Science and Diplomacy,3.0,3,,major
+1,1,전공선택,433211,정치학의이해,Introduction to Political Science,3.0,3,,major
+1,2,전공선택,104129,공무원영어,English for a Public Officer,3.0,3,,major
+1,2,전공선택,333215,국제관계의이해,Introduction to International Relations,3.0,3,,major
+2,1,전공선택,109016,정치사회이론과공동체윤리,Political and Social Theory and Community Ethics,3.0,3,,major
+2,1,전공선택,109017,민주정치의이해,Political Communication and Affair,3.0,3,,major
+2,1,전공선택,109019,조사방법길라잡이,Introduction to Research Method,3.0,3,,major
+2,1,전공선택,109030,동아시아의이해,East Asian Studies,3.0,3,,major
+2,2,전공선택,109018,국제기구의이해,International Organization,3.0,3,,major
+2,2,전공선택,109027,글로컬리더십,Glocal Leadership,3.0,3,,major
+2,2,전공선택,110720,한국정치의이해,Korean Politics,3.0,3,,major
+2,2,전공선택,433422,유럽정치의이해,Introduction to European Politics,3.0,3,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,110721,세계평화와지역협력,Global Peace and Regional Cooperation,3.0,3,,major
+3,1,전공선택,110723,IT정치와리더십,IT Politics and Leadership,3.0,3,,major
+3,1,전공선택,111274,글로컬갈등관리(캡스톤디자인),Glocal Conflict Management(Capstone design),3.0,3,,major
+3,1,전공선택,111275,비교정치의이해(캡스톤디자인),Comparative Politics(Capstone design),3.0,3,,major
+3,2,전공선택,107494,세계화와지방정치(캡스톤디자인),Globalization and Local Politics (Capstone design),3.0,3,,major
+3,2,전공선택,109029,글로컬협상,Glocal Negotiation,3.0,3,,major
+3,2,전공선택,110725,미국정치의이해,American Politics,3.0,3,,major
+3,2,전공선택,111273,국제정치경제론(캡스톤디자인),Internation Political Economy(Capstone design),3.0,3,,major
+4,1,전공선택,110719,외교안보정책의이해,Foreign and Security Policy,3.0,3,,major
+4,1,전공선택,110726,중국정치의이해,Chinese Politics,3.0,3,,major
+4,2,전공선택,109026,글로벌시사상식,Political Communication and Affair,3.0,3,,major
+4,2,전공선택,110727,개발도상국정치,Politics of Developing countries,3.0,3,,major

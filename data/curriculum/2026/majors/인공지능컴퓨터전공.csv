@@ -1,0 +1,28 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,114679,전공영어,English for Major Studies,3.0,3,,school
+1,"1,2",전공선택,114680,한국생활에티켓,Korean Culture and Etiquette,2.0,2,,school
+1,2,전공선택,115120,대학생활과전공설계,University Life and Major Design,2.0,2,,school
+1,"1,2",전공선택,114248,소프트웨어실무영어,Software Practical English,3.0,3,,major
+1,"1,2",전공선택,114249,이산수학,Discrete Mathematics,3.0,3,,major
+1,"1,2",전공선택,114250,C프로그래밍,C Programming,3.0,4,,major
+1,"1,2",전공선택,114255,컴퓨터보안,Computer Security,3.0,3,,major
+1,"1,2",전공선택,114258,소프트웨어길라잡이,Introduction to Software,3.0,3,,major
+1,"1,2",전공선택,114259,파이썬프로그래밍,Python Programming,3.0,4,,major
+2,1,전공선택,114260,선형대수,Linear Algebra,3.0,3,,major
+2,1,전공선택,114261,소프트웨어영어기술문서작성,Software Technical Writing in English,3.0,3,,major
+2,1,전공선택,114262,인공지능,Artificial Intelligence,3.0,3,,major
+2,2,전공선택,114263,운영체제,Operating System,3.0,3,,major
+2,2,전공선택,114264,컴퓨터구조,Computer Architecture,3.0,3,,major
+2,2,전공선택,114265,리눅스,Linux,3.0,4,,major
+3,1,전공선택,114266,오픈소스소프트웨어개발및활용,Development and Application of Open Source Software,3.0,4,,major
+3,1,전공선택,114267,자료구조,Data Structure,3.0,3,,major
+3,1,전공선택,114268,기계학습,Machine Learning,3.0,4,,major
+3,2,전공선택,114269,자바프로그래밍,Java Programming,3.0,4,,major
+3,2,전공선택,114270,인공지능실무,Artificial Intelligence Practice,3.0,3,,major
+3,2,전공선택,114271,알고리즘,Algorithms,3.0,3,,major
+4,1,전공선택,114272,컴퓨터네트워크,Computer Networks,3.0,3,,major
+4,1,전공선택,114273,데이터베이스,Database,3.0,3,,major
+4,1,전공선택,114274,소프트웨어와기업가정신,Software and Entrepreneurship,3.0,3,,major
+4,2,전공선택,114275,딥러닝프로그래밍,Deep Learning Programming,3.0,4,,major
+4,2,전공선택,114276,웹/XML프로그래밍,Web/XML Programing,3.0,4,,major
+4,2,전공선택,114277,소프트웨어공학,Software Engineering,3.0,3,,major

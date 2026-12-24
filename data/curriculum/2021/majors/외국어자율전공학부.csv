@@ -1,0 +1,159 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+1,1,전공선택,105690,기초영어회화1,Basic English Conversation 1,1.0,2,영어 [기초모듈],major
+1,1,전공선택,111848,기초영어강독1,Basic English Reading Comprehension 1,2.0,2,영어 [기초모듈],major
+1,1,전공선택,111850,기초영어듣기,Basic English Listening Comprehension,2.0,2,영어 [기초모듈],major
+1,2,전공선택,111849,기초영어강독2,Basic English Reading Comprehension 2,2.0,2,영어 [기초모듈],major
+1,2,전공선택,112284,글로벌문화에티켓,Global Culture Etiquette,2.0,2,영어 [기초모듈],major
+2,1,전공선택,103097,영어문장연습,Practice in English Sentence Structure,2.0,2,영어,major
+2,1,전공선택,108119,비즈니스영어입문,Business English,3.0,3,영어,major
+2,1,전공선택,111851,기초영어문법,Basic English Grammar,2.0,2,영어,major
+2,1,전공선택,111856,에니메이션영어,Anime English,3.0,3,영어,major
+2,1,전공선택,111857,영미사회와문화,British and American Society and Culture,3.0,3,영어,major
+2,1,전공선택,111861,영어회화연습1,English Conversation Practice 1,1.0,2,영어,major
+2,1,전공선택,111863,일상·업무영어의이해,Understanding Daily life and Workplace English,3.0,3,영어,major
+2,2,전공선택,103450,영문법의이해,Understanding English Grammar,3.0,3,영어,major
+2,2,전공선택,104308,영어청취연습,English Listening,3.0,3,영어,major
+2,2,전공선택,105693,기초영어회화2,Basic English Conversation 2,1.0,2,영어,major
+2,2,전공선택,107114,실무협상영어,Business Negotiation in English,3.0,3,영어,major
+2,2,전공선택,107588,영어프레젠테이션기법,English Presentation skill,2.0,2,영어,major
+2,2,전공선택,111847,기초시사영어,Basic English on Current Affairs,3.0,3,영어,major
+2,2,전공선택,111862,영어회화연습2,English Conversation Practice 2,1.0,2,영어,major
+2,2,전공선택,111864,호텔·관광영어,Hotel and Tourism English,2.0,2,영어,major
+3,1,전공선택,101233,실무영어회화1,English Conversation for Business 1,1.0,2,영어,major
+3,1,전공선택,102325,영어발달사,History of the English Language,3.0,3,영어,major
+3,1,전공선택,111233,비즈니스컨벤션영어(캡스톤디자인),Business Convention English,3.0,3,영어,major
+3,2,전공선택,101234,실무영어회화2,English Conversation for Business 2,1.0,2,영어,major
+3,2,전공선택,111852,뉴스미디어영어의이해,Understanding News Media English,3.0,3,영어,major
+3,2,전공선택,111855,어린이영어지도법(캡스톤디자인),English Teaching Methodology for Children (Capstone Design),3.0,3,영어,major
+4,1,전공선택,102528,비즈니스영어회화,English Conversation for Business,1.0,2,영어,major
+4,1,전공선택,106168,실용영어번역,Practical English Translation,3.0,3,영어,major
+4,1,전공선택,111853,비즈니스영어문서작성,Business Writing in English,3.0,3,영어,major
+4,2,전공선택,111846,기업취업영어,Job Preparation English,3.0,3,영어,major
+4,2,전공선택,111854,비즈니스영어이메일작성법,Business English E-mail Writing,3.0,3,영어,major
+4,2,전공선택,111860,영어토론연습,Discussion and Debates in English,1.0,2,영어,major
+1,1,전공선택,111870,기초스페인어1,Elementary Spanish 1,2.0,2,스페인어 [기초모듈],major
+1,1,전공선택,111880,스페인어읽기와듣기,Spanish for Beginners,2.0,2,스페인어 [기초모듈],major
+1,2,전공선택,101193,생활스페인어회화,Drill in Living Spanish,1.0,2,스페인어 [기초모듈],major
+1,2,전공선택,111871,기초스페인어2,Elementary Spanish2,2.0,2,스페인어 [기초모듈],major
+2,1,전공선택,105107,스페인어문법1,Spanish Grammar 1,3.0,3,스페인어,major
+2,1,전공선택,112401,스페인역사와문화,History and Culture of Spain,3.0,3,스페인어,major
+2,1,전공선택,405213,초급스페인어회화1,Elementary Spanish Conversation 1,2.0,4,스페인어,major
+2,1,전공선택,405224,초급스페인어작문,Elementary Spanish Composition,2.0,2,스페인어,major
+2,1,전공선택,405225,초급스페인어강독,Elementary Spanish Reading,2.0,2,스페인어,major
+2,2,전공선택,107291,DELE1,DELE1,1.0,2,스페인어,major
+2,2,전공선택,112402,중남미역사와문화,History and Culture of Latin America,3.0,3,스페인어,major
+2,2,전공선택,101229,중급스페인어강독,Intermediate Spanish Reading,2.0,2,스페인어,major
+2,2,전공선택,110548,스페인어문법2,Spanish Grammar2,2.0,2,스페인어,major
+2,2,전공선택,405223,초급스페인어회화2,Elementary Spanish Conversation 2,2.0,4,스페인어,major
+2,2,전공선택,405314,중급스페인어작문,Intermediate Spanish Composition,2.0,2,스페인어,major
+3,1,전공선택,105073,DELE2,DELE 2,2.0,3,스페인어,major
+3,1,전공선택,112399,스페인어권문학개론(스페인),Literature in Spanish Countries(spain),2.0,2,스페인어,major
+3,1,전공선택,108151,중남미국가연구,Seminar on Latin American Countries,3.0,3,스페인어,major
+3,1,전공선택,405324,고급스페인어작문,Advanced Spanish Composition,2.0,2,스페인어,major
+3,1,전공선택,415509,스페인어학개론,Hispanic Linguistics,3.0,3,스페인어,major
+3,1,전공선택,415511,중급스페인어회화,Intermediate Spanish Conversation,2.0,4,스페인어,major
+3,2,전공선택,112403,한·스페인어권국제협력,International cooperation between Korea and Spanish-speaking countries,2.0,2,스페인어,major
+3,2,전공선택,105072,고급스페인어강독,High Spanish Reading,3.0,3,스페인어,major
+3,2,전공선택,105074,고급스페인어회화,Advanced Spanish Conversation,3.0,4,스페인어,major
+3,2,전공선택,112400,스페인어권문학개론(중남미),Literature in Spanish Countries(latin America),2.0,2,스페인어,major
+4,1,전공선택,105075,DELE3,DELE 3,2.0,3,스페인어,major
+4,1,전공선택,107293,중남미문학특강,Topics in Latin American Literature,2.0,2,스페인어,major
+4,1,전공선택,111234,중남미개발협력(캡스톤디자인),Latin America Development Cooperation(capstone design),3.0,3,스페인어,major
+4,1,전공선택,111891,프리젠테이션스페인어,Spanish Presentations,2.0,2,스페인어,major
+4,2,전공선택,105411,영화속의중남미,Latin America in films,2.0,2,스페인어,major
+4,2,전공선택,112335,시사스페인어(캡스톤디자인),Current Spanish,2.0,2,스페인어,major
+4,2,전공선택,105079,스페인문학특강,Special Lecture About Spanish Literature,2.0,2,스페인어,major
+1,1,전공선택,111895,기초중국어1,Basic Chinese 1,2.0,2,중국어 [기초모듈],major
+1,1,전공선택,111897,기초중국어회화1,Basic Oral Chinese 1,1.0,2,중국어 [기초모듈],major
+1,2,전공선택,111896,기초중국어2,Basic Chinese 2,2.0,2,중국어 [기초모듈],major
+1,2,전공선택,111898,기초중국어회화2,Basic Oral Chinese 2,1.0,2,중국어 [기초모듈],major
+2,1,전공선택,111235,실용중국어독해,Practical Chinese Reading Comprehension,2.0,2,중국어,major
+2,1,전공선택,111238,중국어중급회화1,Intermediate Chinese Conversation 1,2.0,4,중국어,major
+2,1,전공선택,111923,한자의이해,Understanding Chinese Characters,1.0,1,중국어,major
+2,1,전공선택,112409,중급중국어1,Intermediate Modern Chinese 1,2.0,2,중국어,major
+2,1,전공선택,407326,중국현대사회와문화,Topics in Contemporary Chinese Culture,2.0,2,중국어,major
+2,2,전공선택,110796,HSK연습,practice of HSK test,3.0,3,중국어,major
+2,2,전공선택,111239,중국어중급회화2,Intermediate Chinese Conversation 2,2.0,4,중국어,major
+2,2,전공선택,112407,중국어쓰기1,Chinese writing 1,3.0,3,중국어,major
+2,2,전공선택,112410,중급중국어2,Intermediate Modern Chinese 2,2.0,2,중국어,major
+3,1,전공선택,107391,비즈니스중국어1,Business Chinese 1,3.0,3,중국어,major
+3,1,전공선택,107224,중국어학개론,Introduction to Chinese Linguistics,3.0,3,중국어,major
+3,1,전공선택,109278,중국어고급회화1,Advanced Chinese Conversation 1,2.0,4,중국어,major
+3,1,전공선택,109282,중국어문법1,Chinese Grammar 1,2.0,2,중국어,major
+3,1,전공선택,110678,고급중국어1,Advanced Chinese Language 1,2.0,2,중국어,major
+3,1,전공선택,112404,고급중국어듣기1,Advanced Chinese Listening 1,3.0,3,중국어,major
+3,1,전공선택,112408,중국어쓰기2,Chinese Writing 2,3.0,3,중국어,major
+3,2,전공선택,107394,비즈니스중국어2,Business Chinese 2,3.0,3,중국어,major
+3,2,전공선택,107804,중국문학개론,Introduction to Chinese Literature,3.0,3,중국어,major
+3,2,전공선택,109280,중국어고급회화2,Advanced Chinese Conversation 2,2.0,4,중국어,major
+3,2,전공선택,109285,중국어문법2,Chinese Grammar 2,2.0,2,중국어,major
+3,2,전공선택,110679,고급중국어2,Advanced Chinese Language 2,2.0,2,중국어,major
+3,2,전공선택,112405,고급중국어듣기2,Advanced Chinese Listening 2,3.0,3,중국어,major
+4,1,전공선택,110672,시사·실무통역연습,Current and Practical Interpretation Exercises,3.0,3,중국어,major
+4,1,전공선택,110674,중국문학과중국인,Chinese Literature and Chinese People,2.0,2,중국어,major
+4,1,전공선택,112406,영상으로보는중국,China that you can watch through videos.,2.0,2,중국어,major
+4,2,전공선택,111909,실용문연습,Practical Practice,2.0,2,중국어,major
+4,2,전공선택,111919,중국어방송듣기,Listening to Chinese Radio,3.0,3,중국어,major
+1,1,전공선택,111925,기본일본어1,Basic Japanese 1,2.0,2,일본어 [기초모듈],major
+1,1,전공선택,111946,일본어청취1,Japanese listening 1,2.0,2,일본어 [기초모듈],major
+1,2,전공선택,111926,기본일본어2,Basic Japanese 2,2.0,2,일본어 [기초모듈],major
+1,2,전공선택,111948,일본어회화입문,Introduction to Japanese Conversation,1.0,2,일본어 [기초모듈],major
+2,1,전공선택,102067,초급일본어독해,Primary Grade Japanese Readings,3.0,3,일본어,major
+2,1,전공선택,104276,일본어듣기,Primary Grade Japanese Hearing,2.0,2,일본어,major
+2,1,전공선택,112369,일본어어휘1( Japanese Vocabulary 1),,2.0,2,일본어,major
+2,1,전공선택,112414,일본어문법,Japanese Grammar,2.0,2,일본어,major
+2,1,전공선택,308512,초급일본어회화,Elementary Japanese Conversation,2.0,4,일본어,major
+2,2,전공선택,102072,일본어작문,Japanese Composition,2.0,2,일본어,major
+2,2,전공선택,112411,JLPTN3공략,Master JLPT N3,3.0,3,일본어,major
+2,2,전공선택,112416,일본한자2,Japanese Kanji 2,2.0,2,일본어,major
+2,2,전공선택,308513,중급일본어회화,Intermediate Japanese Conversation,2.0,4,일본어,major
+3,1,전공선택,107998,JLPTN2공략,Master JLPT N2,2.0,2,일본어,major
+3,1,전공선택,108000,초급비즈니스일본어회화,Elementary business conversation in japanese,2.0,4,일본어,major
+3,1,전공선택,112370,일본어어휘2( Japanese Vocabulary 2),,2.0,2,일본어,major
+3,1,전공선택,112412,실전일본어듣기( Japanese listening practice),,3.0,3,일본어,major
+3,1,전공선택,408317,중급일본어독해,Advanced Japanese Reading Comprehension,2.0,2,일본어,major
+3,2,전공선택,103576,시사일본어,Current News in Japanese,2.0,4,일본어,major
+3,2,전공선택,108013,중급비즈니스일본어회화,Intermediate business conversation in japanese,2.0,4,일본어,major
+3,2,전공선택,111245,일본대중문화의이해,The Understandings of Japanese Pop Culture,2.0,2,일본어,major
+3,2,전공선택,112368,JLPTN1공략,Master JLPT N1,3.0,3,일본어,major
+3,2,전공선택,112415,일본어번역,Japanese translation,3.0,3,일본어,major
+3,2,전공선택,408327,고급일본어독해,Higher Japanese Reading Comprehension,2.0,2,일본어,major
+4,1,전공선택,104281,일본어문서작성법,Document Making Method in Japanese,2.0,4,일본어,major
+4,1,전공선택,111250,일본어통역,Japanese Interpretation,3.0,3,일본어,major
+4,1,전공선택,112413,인턴십일본어,Internship Japanese,2.0,4,일본어,major
+4,2,전공선택,111046,일본어학개론,Introduction to Japanese Linguistics,2.0,2,일본어,major
+4,2,전공선택,112336,미디어일본어,Media Japanese,2.0,2,일본어,major
+4,2,전공선택,308514,고급일본어회화,High Grade Japanese Conversation,2.0,4,일본어,major
+1,1,전공선택,111959,기초러시아어문법,Basic Russian Grammar,3.0,3,러시아어 [기초모듈],major
+1,2,전공선택,111960,기초러시아어회화1,Basic Russian Dailog 1,2.0,4,러시아어 [기초모듈],major
+1,2,전공선택,111962,러시아어문법,Russian Grammar,2.0,2,러시아어 [기초모듈],major
+2,1,전공선택,111966,러시아어연습1,Exercise in russian1,3.0,4,러시아어,major
+2,1,전공선택,111958,기초러시아어강독1,Basic Russian Reading 1,2.0,2,러시아어,major
+2,1,전공선택,111969,러시아어청취연습1,Exercise of hearing russian 1,1.0,2,러시아어,major
+2,1,전공선택,111971,러시아어회화연습1,Exercise of Russian Conversation 1,2.0,4,러시아어,major
+2,2,전공선택,111967,러시아어연습2,Exercise in russian2,2.0,4,러시아어,major
+2,2,전공선택,111957,관광통역러시아어,Russian for Interpretation and Tourism,3.0,3,러시아어,major
+2,2,전공선택,111961,기초러시아어회화2,Basic Russian Dailog2,2.0,4,러시아어,major
+2,2,전공선택,111965,러시아어번역2,Russian Translation2,3.0,3,러시아어,major
+2,2,전공선택,111970,러시아어청취연습2,Exercise of hearing russian2,1.0,2,러시아어,major
+2,2,전공선택,111972,러시아어회화연습2,Exercise of Russian Conversation2,2.0,4,러시아어,major
+3,1,전공선택,111968,러시아어연습3,Exercise in russian3,2.0,4,러시아어,major
+3,1,전공선택,112417,러시아중앙아시아문화1,The Culture of Russia and Central Asia1,3.0,3,러시아어,major
+3,1,전공선택,111978,비즈니스러시아어1,Business Russian1,3.0,3,러시아어,major
+3,1,전공선택,111982,온라인미디어러시아어,Online Media Russian,3.0,3,러시아어,major
+3,1,전공선택,111984,토르플,Torfl,3.0,3,러시아어,major
+3,2,전공선택,112419,러시아중앙아시아역사1,The History of Russian and Central Asia1,3.0,3,러시아어,major
+3,2,전공선택,108415,의료러시아어,Russian for Medicare,3.0,3,러시아어,major
+3,2,전공선택,111963,러시아어문서작성법,Russian Documentation,3.0,3,러시아어,major
+3,2,전공선택,111964,러시아어번역1,Russian Translation1,3.0,3,러시아어,major
+3,2,전공선택,111979,비즈니스러시아어2,Business Russian2,3.0,3,러시아어,major
+3,2,전공선택,111980,실무러시아어회화1,Practical Russian Dialog1,2.0,4,러시아어,major
+3,2,전공선택,111985,플렉스,Flex,2.0,2,러시아어,major
+4,1,전공선택,111981,실무러시아어회화2,Practical Russian Dialog2,2.0,4,러시아어,major
+4,1,전공선택,111983,자격증러시아어실습,Russian for Certificate,3.0,3,러시아어,major
+4,2,전공선택,112418,러시아중앙아시아문화2,The Culture of Russia and Central Asia2,3.0,3,러시아어,major
+4,2,전공선택,112421,러시아중앙아시아역사2,The History of Russian and Central Asia2,3.0,3,러시아어,major

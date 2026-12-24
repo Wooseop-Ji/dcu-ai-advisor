@@ -1,0 +1,67 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+1,1,전공필수,113633,대가진로길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,102606,물리치료학개론,Introductory to Physical Therapy,3.0,3,,major
+1,1,전공선택,104636,인체해부학1,Human Anatomy 1,2.0,2,,major
+1,1,전공선택,104637,인체해부학1실습,Laboratory Course in Human Anatomy 1,1.0,2,,major
+1,2,전공선택,102612,인체해부학2,Human Anatomy 2,3.0,3,,major
+1,2,전공선택,111053,장애아동의이해,Understanding of children with special needs,3.0,3,,major
+2,1,전공선택,103579,신경과학1,Neuroscience 1,3.0,3,,major
+2,1,전공선택,105418,인체생리학,Human Physiology,3.0,3,,major
+2,1,전공선택,106312,물리적인자치료학,Physical Agents,2.0,2,,major
+2,1,전공선택,106313,물리적인자치료학실습,Laboratory Course in Physical Agents,1.0,2,,major
+2,1,전공선택,106577,기초생체역학,Basic Biomechanics,3.0,3,,major
+2,2,전공선택,103580,신경과학2,Neuroscience 2,3.0,3,,major
+2,2,전공선택,104649,임상운동학,Clinical Kinesiology,3.0,3,,major
+2,2,전공선택,106314,근골격계질환학,Disorders of Musculoskeletal System,3.0,3,,major
+2,2,전공선택,106317,물리적인자치료중재,Application of Physical Agents,2.0,2,,major
+2,2,전공선택,106318,물리적인자치료중재실습,Laboratory Course in Application of Physical Agents,1.0,2,,major
+2,2,전공선택,111011,운동생리학,Exercise Physiology,2.0,2,,major
+3,1,전공선택,102637,심호흡계물리치료학,Cardiopulmonary Physical Therapy,3.0,3,,major
+3,1,전공선택,104653,기초운동치료학,Basic Therapeutic Exercise,2.0,2,,major
+3,1,전공선택,104654,기초운동치료학실습,Laboratory Course in Basic Therapeutic Exercise,1.0,2,,major
+3,1,전공선택,106316,측정및평가실습,Laboratory Course in measurement and Evaluation,1.0,2,,major
+3,1,전공선택,106320,근골격계진단과평가,Physical Examination in Musculoskeletal System,2.0,2,,major
+3,1,전공선택,106328,근골격계진단과평가실습,Laboratory Course in Physical Examination in Musculoskeletal System,1.0,2,,major
+3,1,전공선택,106329,신경계진단과평가,Assessment and Evaluation in Neurological System,2.0,2,,major
+3,1,전공선택,106330,신경계진단과평가실습,Laboratory Course in Assessment and Evaluation in Neurological System,1.0,2,,major
+3,1,전공선택,106578,측정및평가,Measurement and Evaluation,2.0,2,,major
+3,2,전공선택,102638,스포츠물리치료학,Sports Physical Therapy,2.0,2,,major
+3,2,전공선택,104660,정형도수치료학,Orthopedic Manual Therapy,2.0,2,[DCU마스터],major
+3,2,전공선택,104661,정형도수치료학실습,Laboratory Course in Orthopedic Manual Therapy,1.0,2,[DCU마스터],major
+3,2,전공선택,104662,아동물리치료학,Pediatric Physical Therapy,2.0,2,[DCU마스터],major
+3,2,전공선택,104663,아동물리치료학실습,Laboratory Course in Pediatric Physical Therapy,1.0,2,[DCU마스터],major
+3,2,전공선택,105433,스포츠물리치료학실습,Laboratory Course in Sports Physical Therapy,1.0,2,,major
+3,2,전공선택,106331,근골격계물리치료학실습,Laboratory Course in Musculoskeletal Physical Therapy,1.0,2,,major
+3,2,전공선택,106332,근골격계물리치료학,Musculoskeletal Physical Therapy,2.0,2,,major
+3,2,전공선택,106333,신경계물리치료학,Neurological Physical Therapy,2.0,2,[DCU마스터],major
+3,2,전공선택,106334,신경계물리치료학실습,Laboratory Course in Neurogical Physical Therapy,1.0,2,[DCU마스터],major
+3,2,전공선택,106579,보조기학및의지학,Orthotics and Prosthetics,2.0,2,,major
+4,1,전공선택,104665,공중보건학,Public Health,3.0,3,,major
+4,1,전공선택,107616,의료법규및행정,Medical law and administration,3.0,3,,major
+4,1,전공선택,114867,물리치료사임상실습,Physical Therapist Clinical Practicum,9.0,18,[현장] [DCU마스터],major
+4,2,전공선택,106315,피부계물리치료학,Integumentary Physical Therapy,2.0,2,,major
+4,2,전공선택,106999,물리치료행정,Physical Therapy Administration and Management,2.0,2,,major
+4,2,전공선택,107620,질환별물리치료학,Physical therapy intervention for various health conditions,2.0,2,,major
+4,2,전공선택,107624,임상의사결정,Clinical Decision Making,2.0,2,,major
+1,0,크로스리스팅,114199,글로벌물류전략,Global Logistics Strategy,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,0,크로스리스팅,114200,글로벌비즈니스상거래와문화,Global Business Commerce and Culture,3.0,3,크로스리스팅(글로벌비즈니스전공),major
+1,0,크로스리스팅,114220,의료윤리,Medical Ethics,3.0,3,크로스리스팅(의료보건과학전공),major
+1,0,크로스리스팅,114225,스마트헬스케어,Smart Healthcare,3.0,3,크로스리스팅(의료보건과학전공),major
+1,0,크로스리스팅,114226,공중보건학,Public Health,3.0,3,크로스리스팅(의료보건과학전공),major
+1,0,크로스리스팅,114227,임상의학용어,Clinical Medical Terminology,3.0,3,크로스리스팅(의료보건과학전공),major
+1,0,크로스리스팅,114228,임상해부생리학,Clinical Anatomy and Physiology,3.0,3,크로스리스팅(의료보건과학전공),major
+1,0,크로스리스팅,114229,재활치료학,Rehabilitation Therapeutics,3.0,3,크로스리스팅(의료보건과학전공),major
+1,0,크로스리스팅,114283,미디어커뮤니케이션의기초,Introduction to Media and Communication Theory,3.0,3,크로스리스팅(미디어·디자인전공),major
+1,0,크로스리스팅,114303,한국어말하기쓰기1,Korean Speaking and Writing1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114304,한국어어휘문법1,Korean Vocabulary and Grammar1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114305,한국문화1,Korean Culture1,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114306,기초한국어,Basic Korean,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114310,한국문화2,Korean Culture2,3.0,4,크로스리스팅(한국학전공),major
+1,0,크로스리스팅,114311,생활한국어,Practical Korean,3.0,4,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114573,기초전공한국어1,Basic Korean for Major1,3.0,3,크로스리스팅(한국학전공),major
+2,1,크로스리스팅,114575,한국의사회문화,Korean Society and Culture,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,114574,기초전공한국어2,Basic Korean for Major2,3.0,3,크로스리스팅(한국학전공),major
+2,2,크로스리스팅,114628,물리치료학,Physical Therapy,3.0,3,크로스리스팅(재활치료전공),major
+3,1,크로스리스팅,114318,한국어의사소통,Korean Communication,3.0,3,크로스리스팅(한국학전공),major

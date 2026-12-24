@@ -1,0 +1,37 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,"1,2",전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,school
+1,"1,2",전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,school
+1,1,전공필수,112647,공학길라잡이(신소재화학)I,Introduction to Engineering (Advanced Materials and Chemical)Ⅰ,2.0,2,,school
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,school
+1,1,전공필수,107693,일반화학실험Ⅰ,general chemistry laboratory Ⅰ,1.0,2,,school
+1,1,전공필수,111033,일반물리실험Ⅰ,General Physics Laboratory Ⅰ,1.0,2,,school
+1,2,전공필수,107697,일반화학실험Ⅱ,general chemistry laboratory Ⅱ,1.0,2,,school
+1,2,전공필수,111034,일반물리실험Ⅱ,General Physics Laboratory Ⅱ,1.0,2,,school
+1,2,전공필수,112648,공학길라잡이(신소재화학)Ⅱ,Introduction to Engineering (Advanced Materials and Chemical)Ⅱ,2.0,2,,school
+2,1,전공선택,110951,분석화학I,Analytical Chemistry I,3.0,3,,major
+2,1,전공선택,111015,유기합성실험I,Organic Synthesis Laboratory I,1.0,2,,major
+2,1,전공선택,111017,유기화학I,Organic Chemistry I,3.0,3,,major
+2,1,전공선택,111142,화공수학I,Mathematics in Chemical Engineering I,2.0,2,,major
+2,1,전공선택,111144,화공양론,Chemical Engineering Calculations,3.0,3,,major
+2,1,전공선택,112663,화학공학개론I,Introducing to Chemical Engineering I,3.0,3,,major
+2,2,전공선택,110952,분석화학II,Analytical Chemistry II,3.0,3,,major
+2,2,전공선택,111016,유기합성실험II,Organic Synthesis Laboratory II,1.0,2,,major
+2,2,전공선택,111018,유기화학II,Organic Chemistry II,3.0,3,,major
+2,2,전공선택,111143,화공수학II,Mathematics in Chemical Engineering II,2.0,2,,major
+2,2,전공선택,111145,화공열역학,Chemical Thermodynamics,3.0,3,,major
+2,2,전공선택,112664,화학공학개론II,Introducing to Chemical Engineering II,3.0,3,,major
+3,1,전공선택,106207,반응공학,chemical reaction engineering,3.0,3,,major
+3,1,전공선택,110809,고분자공학I,Polymer Engineering I,3.0,3,,major
+3,1,전공선택,111150,화학공정실험I,Chemical Process Laboratory I,1.0,2,,major
+3,1,전공선택,112384,바이오신소재,Advanced Biomaterials,3.0,3,,major
+3,2,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,2,전공선택,106204,공업화학,Industrial Chemistry,3.0,3,,major
+3,2,전공선택,107714,공정제어및설계,process control and design,3.0,3,,major
+3,2,전공선택,110810,고분자공학II,Polymer Engineering II,3.0,3,,major
+3,2,전공선택,110811,고분자실험,Polymer Laboratory,1.0,2,,major
+3,2,전공선택,111151,화학공정실험II,Chemical Process Laboratory II,1.0,2,,major
+3,2,전공선택,111360,광전소자및실습(캡스톤디자인),Photoelectric Cell and Laboratory (Capstone Design),3.0,4,,major
+4,1,전공선택,112365,정보전자소자및실습(캡스톤디자인),Electronics-Information Device and Laboratory (Capstone Design),3.0,4,,major
+4,1,전공선택,112366,화학전지I(이차전지),Electrochemical Cell I (Secondary Cell),3.0,3,,major
+4,2,전공선택,112364,나노재료공학및실습(캡스톤디자인),Nanomaterials Engineering and Laboratory (Capstone Design),2.0,3,,major
+4,2,전공선택,112367,화학전지II(수소연료전지),Electrochemical Cell II (Hydrogen Fuel Cell),2.0,2,,major

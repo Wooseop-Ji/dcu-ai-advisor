@@ -1,0 +1,35 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,107374,초급러시아어회화1,Elementary russian conversation 1,1.0,2,,major
+1,1,전공선택,101235,초급러시아어문법1,Elementary Russian Grammar 1,3.0,3,,major
+1,1,전공선택,107370,러시아어발음억양1,Russian Pronunciation and Intonation 1,1.0,1,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,107375,초급러시아어회화2,Elementary russian conversation 2,1.0,2,,major
+1,2,전공선택,101237,초급러시아어문법2,Elementary Russian Grammar 2,3.0,3,,major
+1,2,전공선택,107372,러시아어발음억양2,Russian pronunciation and intonation,1.0,1,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,101241,중급러시아어회화1,Intermediate Russian Conversation 1,1.0,2,,major
+2,1,전공선택,110600,러시아문화1,Russian Culture1,3.0,3,,major
+2,1,전공선택,111262,중급러시아어문법1,Intermediate Russian Grammar 1,3.0,3,,major
+2,1,전공선택,467512,러시아어작문1,Russian Writing 1,3.0,3,,major
+2,2,전공선택,101246,중급러시아어회화2,Intermediate Russian Conversation 2,1.0,2,,major
+2,2,전공선택,110601,러시아문화2,Russian Culture2,3.0,3,,major
+2,2,전공선택,111263,중급러시아어문법2,Intermediate Russian Grammar 2,3.0,3,,major
+2,2,전공선택,467226,러시아관광지리,Russian Geography,3.0,3,,major
+2,2,전공선택,467513,러시아어작문2,Russian Writing 2,3.0,3,,major
+3,1,전공필수,467521,고급러시아어회화1,Advanced Russian Conversation 1,1.0,2,,major
+3,1,전공필수,111198,진로와취업을위한전공별직업윤리,Professional Ethic for Employment,1.0,1,,major
+3,1,전공선택,104296,러시아어학개론,Introduction to Russian Linguistic,3.0,3,,major
+3,1,전공선택,104303,러시아어강독1,Russian Reading 1,3.0,3,,major
+3,1,전공선택,110602,러시아역사1,Russian History1,2.0,2,,major
+3,1,전공선택,110606,토르플기초1,TOREL for Beginners 1,3.0,3,,major
+3,2,전공필수,467522,고급러시아어회화2,Advanced Russian Conversation 2,1.0,2,,major
+3,2,전공선택,101247,관광러시아어,Russian for Tourism,3.0,3,,major
+3,2,전공선택,104305,러시아어강독2,Russian Reading 2,3.0,3,,major
+3,2,전공선택,110603,러시아역사2,Russian History2,2.0,2,,major
+3,2,전공선택,110607,토르플기초2,TOREL for Beginners 2,3.0,3,,major
+4,1,전공선택,109525,중앙아시아정치와경제,The Politics and Economy of The Central Asia,3.0,3,,major
+4,1,전공선택,111259,고급러시아어문법1,Advanced Russian Grammar 1,3.0,3,,major
+4,1,전공선택,111261,비즈니스러시아어,Russian for Business,3.0,3,,major
+4,2,전공선택,109675,중앙아시아의문화와예술,Culture and Art in Central Asia,3.0,3,,major
+4,2,전공선택,111260,고급러시아어문법2,Advanced Russian Grammar 2,3.0,3,,major

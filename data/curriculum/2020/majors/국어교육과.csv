@@ -1,0 +1,33 @@
+﻿year,semester,category,code,name,name_en,credits,hours,note,source
+1,1,전공필수,107279,대가길라잡이,Freshmen Seminar,1.0,1,,major
+1,1,전공선택,109492,동양고전과스토리텔링,The Asian Classics and Storytelling,2.0,2,,major
+1,1,전공선택,109493,한국문학과문화콘텐츠,Korean Literature and Cultural Contents,2.0,2,,major
+1,1,전공선택,109514,국어교육론,Theories in Teaching Korean,2.0,2,,major
+1,1,전공선택,110017,자기학습설계(Ⅰ),Self-Direct Learning Design(Ⅰ),1.0,1,,major
+1,2,전공선택,104804,국문학개론,Introduction to Korean Literature,3.0,3,,major
+1,2,전공선택,104808,국어학개론,Introduction to Korean Linguistics,3.0,3,,major
+1,2,전공선택,104812,문학교육론,Theories in Teaching Literature,3.0,3,,major
+1,2,전공선택,109489,매체국어교육론,Korean Language Education and Media Language,2.0,2,,major
+1,2,전공선택,110736,자기학습설계(Ⅱ),Self-Direct Learning Design(Ⅱ),1.0,1,,major
+2,1,전공선택,104809,국문학사,History of Korean Literature,3.0,3,,major
+2,1,전공선택,104810,이해교육론,Theories in Teaching Comprehension,3.0,3,,major
+2,1,전공선택,104816,한국어음운론,Korean Phonology,3.0,3,,major
+2,1,전공선택,104822,한국현대소설론,Studies in Modern Korean Novel,3.0,3,,major
+2,2,전공선택,104814,고전시가지도론,Theories in Teaching Classical Korean Poetry,3.0,3,,major
+2,2,전공선택,104820,국어문법론,Studies in Korean Grammer,3.0,3,,major
+2,2,전공선택,104825,표현교육론,Theories in Teaching Korean Language Expression,3.0,3,,major
+2,2,전공선택,105742,한국현대문학사,History of Modren Korean Literature,3.0,3,,major
+3,1,전공선택,104823,중세국어문법론,A Study on Middle Korean,3.0,3,,major
+3,1,전공선택,111416,고전소설교육론(캡스톤디자인),Theory of Korean Classical Novels,3.0,3,,major
+3,1,전공선택,111417,작가론과인성교육(캡스톤디자인),A Study on Creative Writers and Humanity Education,3.0,3,[DCU마스터],major
+3,1,교직,112262,국어교과교육론(캡스톤디자인),Korean Teaching Theory(Capstone Design),3.0,3,,major
+3,2,전공선택,104818,희곡교육론,Theories in Teaching Korean Drama,3.0,3,,major
+3,2,전공선택,104821,구비문학지도론,Theories in Teaching Korean Folkores,3.0,3,[DCU마스터],major
+3,2,전공선택,104827,국어사,History of Korean Language,3.0,3,[DCU마스터],major
+3,2,교직,104553,국어교과논리및논술,Korean Logic and Essay,2.0,2,,major
+3,2,교직,111218,국어교과교재및연구법(캡스톤디자인),Studies in Korean Teaching Materials & Pedagogy,3.0,3,,major
+4,1,전공선택,104811,한국어의미론,Korean Semantics,3.0,3,,major
+4,1,전공선택,104813,한국현대시론,Studies in Modern Korean Poetry,3.0,3,,major
+4,1,전공선택,104817,작문교육론,Theories and Practice of Writing,3.0,3,,major
+4,1,전공선택,109508,수필교육론,Theories in Teaching Korean Essays,2.0,2,,major
+4,2,전공선택,109494,광고와언어학,Advertisement and Linguistics,2.0,2,,major

@@ -1,0 +1,14 @@
+# 배포에 올리지 않는 파일. 개인 이수내역과 비밀 설정은 절대 올리지 않는다.
+.env
+.env.*
+data/user
+data/raw
+.git
+.venv
+.pytest_cache
+__pycache__
+.vercel
+tests
+docs
+eval
+scripts
